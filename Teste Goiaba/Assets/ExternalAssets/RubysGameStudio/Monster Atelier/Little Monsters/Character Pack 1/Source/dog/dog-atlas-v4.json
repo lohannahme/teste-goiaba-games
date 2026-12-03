@@ -1,0 +1,1868 @@
+{
+  "version": 4,
+  "character": "dog",
+  "image": "dog-atlas-v4.png",
+  "cell": 320,
+  "columns": 8,
+  "rows": 8,
+  "pivot": [
+    160,
+    272
+  ],
+  "minimumPadding": 16,
+  "animations": [
+    {
+      "name": "idle",
+      "row": 0,
+      "count": 6,
+      "sequence": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        4,
+        3,
+        2,
+        1
+      ],
+      "fps": 4,
+      "loop": true,
+      "holdLast": false,
+      "frames": [
+        {
+          "frame": 0,
+          "source": "dog-base-v1-source.png",
+          "sourceRect": [
+            0,
+            0,
+            249,
+            229
+          ],
+          "body": {
+            "left": 53,
+            "right": 230,
+            "top": 34,
+            "bottom": 211,
+            "artLeft": 52,
+            "artRight": 231,
+            "centerX": 144,
+            "headWidth": 155,
+            "bodyHeight": 178
+          },
+          "scale": 0.8539325842696629,
+          "offset": [
+            37.03370786516854,
+            91.82022471910113
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 1,
+          "source": "dog-base-v1-source.png",
+          "sourceRect": [
+            249,
+            0,
+            228,
+            229
+          ],
+          "body": {
+            "left": 34,
+            "right": 210,
+            "top": 35,
+            "bottom": 211,
+            "artLeft": 33,
+            "artRight": 210,
+            "centerX": 123,
+            "headWidth": 157,
+            "bodyHeight": 177
+          },
+          "scale": 0.8539325842696629,
+          "offset": [
+            54.96629213483146,
+            91.82022471910113
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 2,
+          "source": "dog-base-v1-source.png",
+          "sourceRect": [
+            477,
+            0,
+            228,
+            229
+          ],
+          "body": {
+            "left": 32,
+            "right": 208,
+            "top": 33,
+            "bottom": 211,
+            "artLeft": 32,
+            "artRight": 208,
+            "centerX": 121.5,
+            "headWidth": 160,
+            "bodyHeight": 179
+          },
+          "scale": 0.8539325842696629,
+          "offset": [
+            56.247191011235955,
+            91.82022471910113
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 3,
+          "source": "dog-base-v1-source.png",
+          "sourceRect": [
+            705,
+            0,
+            221,
+            229
+          ],
+          "body": {
+            "left": 23,
+            "right": 198,
+            "top": 32,
+            "bottom": 210,
+            "artLeft": 23,
+            "artRight": 199,
+            "centerX": 112.5,
+            "headWidth": 160,
+            "bodyHeight": 179
+          },
+          "scale": 0.8539325842696629,
+          "offset": [
+            63.932584269662925,
+            92.6741573033708
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 4,
+          "source": "dog-base-v1-source.png",
+          "sourceRect": [
+            926,
+            0,
+            220,
+            229
+          ],
+          "body": {
+            "left": 21,
+            "right": 197,
+            "top": 35,
+            "bottom": 211,
+            "artLeft": 20,
+            "artRight": 198,
+            "centerX": 110,
+            "headWidth": 158,
+            "bodyHeight": 177
+          },
+          "scale": 0.8539325842696629,
+          "offset": [
+            66.06741573033707,
+            91.82022471910113
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 5,
+          "source": "dog-base-v1-source.png",
+          "sourceRect": [
+            1146,
+            0,
+            228,
+            229
+          ],
+          "body": {
+            "left": 22,
+            "right": 198,
+            "top": 36,
+            "bottom": 211,
+            "artLeft": 21,
+            "artRight": 199,
+            "centerX": 112,
+            "headWidth": 156,
+            "bodyHeight": 176
+          },
+          "scale": 0.8539325842696629,
+          "offset": [
+            64.35955056179776,
+            91.82022471910113
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        }
+      ]
+    },
+    {
+      "name": "happy",
+      "row": 1,
+      "count": 6,
+      "sequence": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 8,
+      "loop": true,
+      "holdLast": false,
+      "frames": [
+        {
+          "frame": 0,
+          "source": "dog-base-v1-source.png",
+          "sourceRect": [
+            0,
+            229,
+            248,
+            229
+          ],
+          "body": {
+            "left": 52,
+            "right": 228,
+            "top": 38,
+            "bottom": 206,
+            "artLeft": 52,
+            "artRight": 229,
+            "centerX": 142,
+            "headWidth": 157,
+            "bodyHeight": 169
+          },
+          "scale": 0.8941176470588236,
+          "offset": [
+            33.035294117647055,
+            86.91764705882353
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 1,
+          "source": "dog-base-v1-source.png",
+          "sourceRect": [
+            248,
+            229,
+            225,
+            229
+          ],
+          "body": {
+            "left": 27,
+            "right": 203,
+            "top": 37,
+            "bottom": 206,
+            "artLeft": 26,
+            "artRight": 203,
+            "centerX": 117.5,
+            "headWidth": 162,
+            "bodyHeight": 170
+          },
+          "scale": 0.8941176470588236,
+          "offset": [
+            54.94117647058823,
+            86.91764705882353
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 2,
+          "source": "dog-base-v1-source.png",
+          "sourceRect": [
+            473,
+            229,
+            219,
+            229
+          ],
+          "body": {
+            "left": 23,
+            "right": 198,
+            "top": 30,
+            "bottom": 200,
+            "artLeft": 22,
+            "artRight": 198,
+            "centerX": 115.5,
+            "headWidth": 162,
+            "bodyHeight": 171
+          },
+          "scale": 0.8941176470588236,
+          "offset": [
+            56.72941176470587,
+            86.9176470588235
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 3,
+          "source": "dog-base-v1-source.png",
+          "sourceRect": [
+            692,
+            229,
+            221,
+            229
+          ],
+          "body": {
+            "left": 21,
+            "right": 194,
+            "top": 24,
+            "bottom": 184,
+            "artLeft": 20,
+            "artRight": 195,
+            "centerX": 113,
+            "headWidth": 159,
+            "bodyHeight": 161
+          },
+          "scale": 0.8941176470588236,
+          "offset": [
+            58.96470588235293,
+            86.91764705882352
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 4,
+          "source": "dog-base-v1-source.png",
+          "sourceRect": [
+            913,
+            229,
+            228,
+            229
+          ],
+          "body": {
+            "left": 25,
+            "right": 203,
+            "top": 36,
+            "bottom": 207,
+            "artLeft": 24,
+            "artRight": 204,
+            "centerX": 115,
+            "headWidth": 163,
+            "bodyHeight": 172
+          },
+          "scale": 0.8941176470588236,
+          "offset": [
+            57.17647058823529,
+            86.91764705882352
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 5,
+          "source": "dog-base-v1-source.png",
+          "sourceRect": [
+            1141,
+            229,
+            233,
+            229
+          ],
+          "body": {
+            "left": 23,
+            "right": 201,
+            "top": 40,
+            "bottom": 206,
+            "artLeft": 23,
+            "artRight": 201,
+            "centerX": 113.5,
+            "headWidth": 157,
+            "bodyHeight": 167
+          },
+          "scale": 0.8941176470588236,
+          "offset": [
+            58.51764705882353,
+            86.91764705882353
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        }
+      ]
+    },
+    {
+      "name": "cry",
+      "row": 2,
+      "count": 6,
+      "sequence": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 6,
+      "loop": true,
+      "holdLast": false,
+      "frames": [
+        {
+          "frame": 0,
+          "source": "dog-base-v1-source.png",
+          "sourceRect": [
+            0,
+            458,
+            248,
+            229
+          ],
+          "body": {
+            "left": 51,
+            "right": 228,
+            "top": 32,
+            "bottom": 199,
+            "artLeft": 51,
+            "artRight": 229,
+            "centerX": 141,
+            "headWidth": 157,
+            "bodyHeight": 168
+          },
+          "scale": 0.9047619047619048,
+          "offset": [
+            32.42857142857143,
+            91.95238095238096
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 1,
+          "source": "dog-base-v1-source.png",
+          "sourceRect": [
+            248,
+            458,
+            222,
+            229
+          ],
+          "body": {
+            "left": 23,
+            "right": 198,
+            "top": 33,
+            "bottom": 199,
+            "artLeft": 22,
+            "artRight": 200,
+            "centerX": 111.5,
+            "headWidth": 156,
+            "bodyHeight": 167
+          },
+          "scale": 0.9047619047619048,
+          "offset": [
+            59.11904761904762,
+            91.95238095238096
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 2,
+          "source": "dog-base-v1-source.png",
+          "sourceRect": [
+            470,
+            458,
+            218,
+            229
+          ],
+          "body": {
+            "left": 21,
+            "right": 194,
+            "top": 33,
+            "bottom": 200,
+            "artLeft": 21,
+            "artRight": 195,
+            "centerX": 108.5,
+            "headWidth": 155,
+            "bodyHeight": 168
+          },
+          "scale": 0.9047619047619048,
+          "offset": [
+            61.83333333333333,
+            91.04761904761904
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 3,
+          "source": "dog-base-v1-source.png",
+          "sourceRect": [
+            688,
+            458,
+            231,
+            229
+          ],
+          "body": {
+            "left": 21,
+            "right": 200,
+            "top": 32,
+            "bottom": 201,
+            "artLeft": 21,
+            "artRight": 211,
+            "centerX": 112.5,
+            "headWidth": 166,
+            "bodyHeight": 170
+          },
+          "scale": 0.9047619047619048,
+          "offset": [
+            58.21428571428571,
+            90.14285714285714
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 4,
+          "source": "dog-base-v1-source.png",
+          "sourceRect": [
+            919,
+            458,
+            225,
+            229
+          ],
+          "body": {
+            "left": 19,
+            "right": 201,
+            "top": 33,
+            "bottom": 198,
+            "artLeft": 19,
+            "artRight": 201,
+            "centerX": 111,
+            "headWidth": 163,
+            "bodyHeight": 166
+          },
+          "scale": 0.9047619047619048,
+          "offset": [
+            59.57142857142857,
+            92.85714285714286
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 5,
+          "source": "dog-base-v1-source.png",
+          "sourceRect": [
+            1144,
+            458,
+            230,
+            229
+          ],
+          "body": {
+            "left": 23,
+            "right": 200,
+            "top": 33,
+            "bottom": 201,
+            "artLeft": 22,
+            "artRight": 200,
+            "centerX": 113,
+            "headWidth": 157,
+            "bodyHeight": 169
+          },
+          "scale": 0.9047619047619048,
+          "offset": [
+            57.76190476190476,
+            90.14285714285714
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        }
+      ]
+    },
+    {
+      "name": "walk",
+      "row": 3,
+      "count": 8,
+      "sequence": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 10,
+      "loop": true,
+      "holdLast": false,
+      "frames": [
+        {
+          "frame": 0,
+          "source": "dog-idle.png",
+          "sourceRect": [
+            0,
+            0,
+            320,
+            320
+          ],
+          "scale": 1,
+          "offset": [
+            0,
+            0
+          ],
+          "pivot": [
+            160,
+            272
+          ],
+          "body": {
+            "bottom": 272,
+            "centerX": 160
+          },
+          "rigPose": {
+            "near": {
+              "x": 4.5,
+              "y": 0,
+              "stance": true
+            },
+            "far": {
+              "x": -4.5,
+              "y": 0,
+              "stance": false
+            },
+            "bob": 0,
+            "hem": 0
+          }
+        },
+        {
+          "frame": 1,
+          "source": "dog-idle.png",
+          "sourceRect": [
+            0,
+            0,
+            320,
+            320
+          ],
+          "scale": 1,
+          "offset": [
+            0,
+            0
+          ],
+          "pivot": [
+            160,
+            272
+          ],
+          "body": {
+            "bottom": 272,
+            "centerX": 160
+          },
+          "rigPose": {
+            "near": {
+              "x": 2.25,
+              "y": 0,
+              "stance": true
+            },
+            "far": {
+              "x": -3.1819805153394642,
+              "y": 2.474873734152916,
+              "stance": false
+            },
+            "bob": 0.44999999999999996,
+            "hem": 0
+          }
+        },
+        {
+          "frame": 2,
+          "source": "dog-idle.png",
+          "sourceRect": [
+            0,
+            0,
+            320,
+            320
+          ],
+          "scale": 1,
+          "offset": [
+            0,
+            0
+          ],
+          "pivot": [
+            160,
+            272
+          ],
+          "body": {
+            "bottom": 272,
+            "centerX": 160
+          },
+          "rigPose": {
+            "near": {
+              "x": 0,
+              "y": 0,
+              "stance": true
+            },
+            "far": {
+              "x": -2.755455298081545e-16,
+              "y": 3.5,
+              "stance": false
+            },
+            "bob": 0.9,
+            "hem": 0
+          }
+        },
+        {
+          "frame": 3,
+          "source": "dog-idle.png",
+          "sourceRect": [
+            0,
+            0,
+            320,
+            320
+          ],
+          "scale": 1,
+          "offset": [
+            0,
+            0
+          ],
+          "pivot": [
+            160,
+            272
+          ],
+          "body": {
+            "bottom": 272,
+            "centerX": 160
+          },
+          "rigPose": {
+            "near": {
+              "x": -2.25,
+              "y": 0,
+              "stance": true
+            },
+            "far": {
+              "x": 3.181980515339464,
+              "y": 2.4748737341529163,
+              "stance": false
+            },
+            "bob": 0.4500000000000001,
+            "hem": 0
+          }
+        },
+        {
+          "frame": 4,
+          "source": "dog-idle.png",
+          "sourceRect": [
+            0,
+            0,
+            320,
+            320
+          ],
+          "scale": 1,
+          "offset": [
+            0,
+            0
+          ],
+          "pivot": [
+            160,
+            272
+          ],
+          "body": {
+            "bottom": 272,
+            "centerX": 160
+          },
+          "rigPose": {
+            "near": {
+              "x": -4.5,
+              "y": 0,
+              "stance": false
+            },
+            "far": {
+              "x": 4.5,
+              "y": 0,
+              "stance": true
+            },
+            "bob": 0,
+            "hem": 0
+          }
+        },
+        {
+          "frame": 5,
+          "source": "dog-idle.png",
+          "sourceRect": [
+            0,
+            0,
+            320,
+            320
+          ],
+          "scale": 1,
+          "offset": [
+            0,
+            0
+          ],
+          "pivot": [
+            160,
+            272
+          ],
+          "body": {
+            "bottom": 272,
+            "centerX": 160
+          },
+          "rigPose": {
+            "near": {
+              "x": -3.1819805153394642,
+              "y": 2.474873734152916,
+              "stance": false
+            },
+            "far": {
+              "x": 2.25,
+              "y": 0,
+              "stance": true
+            },
+            "bob": 0.44999999999999984,
+            "hem": 0
+          }
+        },
+        {
+          "frame": 6,
+          "source": "dog-idle.png",
+          "sourceRect": [
+            0,
+            0,
+            320,
+            320
+          ],
+          "scale": 1,
+          "offset": [
+            0,
+            0
+          ],
+          "pivot": [
+            160,
+            272
+          ],
+          "body": {
+            "bottom": 272,
+            "centerX": 160
+          },
+          "rigPose": {
+            "near": {
+              "x": -2.755455298081545e-16,
+              "y": 3.5,
+              "stance": false
+            },
+            "far": {
+              "x": 0,
+              "y": 0,
+              "stance": true
+            },
+            "bob": 0.9,
+            "hem": 0
+          }
+        },
+        {
+          "frame": 7,
+          "source": "dog-idle.png",
+          "sourceRect": [
+            0,
+            0,
+            320,
+            320
+          ],
+          "scale": 1,
+          "offset": [
+            0,
+            0
+          ],
+          "pivot": [
+            160,
+            272
+          ],
+          "body": {
+            "bottom": 272,
+            "centerX": 160
+          },
+          "rigPose": {
+            "near": {
+              "x": 3.181980515339464,
+              "y": 2.4748737341529163,
+              "stance": false
+            },
+            "far": {
+              "x": -2.25,
+              "y": 0,
+              "stance": true
+            },
+            "bob": 0.45000000000000023,
+            "hem": 0
+          }
+        }
+      ],
+      "implementation": "fixed-idle-rig",
+      "rig": {
+        "near": {
+          "bounds": [
+            121,
+            162
+          ],
+          "hip": 248,
+          "ankle": 258,
+          "stride": 4.5,
+          "lift": 3.5
+        },
+        "far": {
+          "bounds": [
+            162,
+            204
+          ],
+          "hip": 248,
+          "ankle": 258,
+          "stride": 4.5,
+          "lift": 3.5
+        }
+      }
+    },
+    {
+      "name": "attack",
+      "row": 4,
+      "count": 6,
+      "sequence": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 8,
+      "loop": true,
+      "holdLast": false,
+      "frames": [
+        {
+          "frame": 0,
+          "source": "dog-base-v1-source.png",
+          "sourceRect": [
+            0,
+            687,
+            245,
+            229
+          ],
+          "body": {
+            "left": 46,
+            "right": 222,
+            "top": 19,
+            "bottom": 192,
+            "artLeft": 45,
+            "artRight": 223,
+            "centerX": 135,
+            "headWidth": 163,
+            "bodyHeight": 174
+          },
+          "scale": 0.8837209302325582,
+          "offset": [
+            40.69767441860465,
+            102.32558139534882
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 1,
+          "source": "dog-base-v1-source.png",
+          "sourceRect": [
+            245,
+            687,
+            226,
+            229
+          ],
+          "body": {
+            "left": 23,
+            "right": 205,
+            "top": 21,
+            "bottom": 192,
+            "artLeft": 22,
+            "artRight": 205,
+            "centerX": 114.5,
+            "headWidth": 165,
+            "bodyHeight": 172
+          },
+          "scale": 0.8837209302325582,
+          "offset": [
+            58.81395348837209,
+            102.32558139534882
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 2,
+          "source": "dog-base-v1-source.png",
+          "sourceRect": [
+            471,
+            687,
+            222,
+            229
+          ],
+          "body": {
+            "left": 19,
+            "right": 204,
+            "top": 19,
+            "bottom": 193,
+            "artLeft": 19,
+            "artRight": 205,
+            "centerX": 112,
+            "headWidth": 169,
+            "bodyHeight": 175
+          },
+          "scale": 0.8837209302325582,
+          "offset": [
+            61.02325581395348,
+            101.44186046511626
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 3,
+          "source": "dog-base-v1-source.png",
+          "sourceRect": [
+            693,
+            687,
+            226,
+            229
+          ],
+          "body": {
+            "left": 16,
+            "right": 205,
+            "top": 20,
+            "bottom": 189,
+            "artLeft": 15,
+            "artRight": 206,
+            "centerX": 110.5,
+            "headWidth": 168,
+            "bodyHeight": 170
+          },
+          "scale": 0.8837209302325582,
+          "offset": [
+            62.34883720930232,
+            104.97674418604652
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 4,
+          "source": "dog-base-v1-source.png",
+          "sourceRect": [
+            919,
+            687,
+            224,
+            229
+          ],
+          "body": {
+            "left": 18,
+            "right": 202,
+            "top": 21,
+            "bottom": 188,
+            "artLeft": 18,
+            "artRight": 203,
+            "centerX": 110.5,
+            "headWidth": 171,
+            "bodyHeight": 168
+          },
+          "scale": 0.8837209302325582,
+          "offset": [
+            62.34883720930232,
+            105.86046511627907
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 5,
+          "source": "dog-base-v1-source.png",
+          "sourceRect": [
+            1143,
+            687,
+            231,
+            229
+          ],
+          "body": {
+            "left": 21,
+            "right": 200,
+            "top": 21,
+            "bottom": 192,
+            "artLeft": 20,
+            "artRight": 201,
+            "centerX": 110.5,
+            "headWidth": 163,
+            "bodyHeight": 172
+          },
+          "scale": 0.8837209302325582,
+          "offset": [
+            62.34883720930232,
+            102.32558139534882
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        }
+      ]
+    },
+    {
+      "name": "jump",
+      "row": 5,
+      "count": 6,
+      "sequence": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 7,
+      "loop": true,
+      "holdLast": false,
+      "frames": [
+        {
+          "frame": 0,
+          "source": "dog-base-v1-source.png",
+          "sourceRect": [
+            0,
+            916,
+            245,
+            229
+          ],
+          "body": {
+            "left": 53,
+            "right": 223,
+            "top": 41,
+            "bottom": 203,
+            "artLeft": 52,
+            "artRight": 223,
+            "centerX": 138.5,
+            "headWidth": 149,
+            "bodyHeight": 163
+          },
+          "scale": 0.9047619047619048,
+          "offset": [
+            34.69047619047619,
+            88.33333333333334
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 1,
+          "source": "dog-base-v1-source.png",
+          "sourceRect": [
+            245,
+            916,
+            225,
+            229
+          ],
+          "body": {
+            "left": 25,
+            "right": 199,
+            "top": 21,
+            "bottom": 191,
+            "artLeft": 24,
+            "artRight": 200,
+            "centerX": 114.5,
+            "headWidth": 156,
+            "bodyHeight": 171
+          },
+          "scale": 0.9047619047619048,
+          "offset": [
+            56.4047619047619,
+            88.33333333333331
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 2,
+          "source": "dog-base-v1-source.png",
+          "sourceRect": [
+            470,
+            916,
+            218,
+            229
+          ],
+          "body": {
+            "left": 23,
+            "right": 195,
+            "top": 6,
+            "bottom": 166,
+            "artLeft": 23,
+            "artRight": 195,
+            "centerX": 111,
+            "headWidth": 156,
+            "bodyHeight": 161
+          },
+          "scale": 0.9047619047619048,
+          "offset": [
+            59.57142857142857,
+            88.33333333333331
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 3,
+          "source": "dog-base-v1-source.png",
+          "sourceRect": [
+            688,
+            916,
+            220,
+            229
+          ],
+          "body": {
+            "left": 23,
+            "right": 190,
+            "top": 0,
+            "bottom": 152,
+            "artLeft": 22,
+            "artRight": 191,
+            "centerX": 111,
+            "headWidth": 148,
+            "bodyHeight": 153
+          },
+          "scale": 0.9047619047619048,
+          "offset": [
+            59.57142857142857,
+            88.33333333333334
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 4,
+          "source": "dog-base-v1-source.png",
+          "sourceRect": [
+            908,
+            916,
+            227,
+            229
+          ],
+          "body": {
+            "left": 28,
+            "right": 201,
+            "top": 13,
+            "bottom": 180,
+            "artLeft": 27,
+            "artRight": 202,
+            "centerX": 114,
+            "headWidth": 163,
+            "bodyHeight": 168
+          },
+          "scale": 0.9047619047619048,
+          "offset": [
+            56.85714285714286,
+            88.33333333333333
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 5,
+          "source": "dog-base-v1-source.png",
+          "sourceRect": [
+            1135,
+            916,
+            239,
+            229
+          ],
+          "body": {
+            "left": 25,
+            "right": 204,
+            "top": 36,
+            "bottom": 203,
+            "artLeft": 24,
+            "artRight": 206,
+            "centerX": 115.5,
+            "headWidth": 161,
+            "bodyHeight": 168
+          },
+          "scale": 0.9047619047619048,
+          "offset": [
+            55.5,
+            88.33333333333334
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        }
+      ]
+    },
+    {
+      "name": "hit",
+      "row": 6,
+      "count": 8,
+      "sequence": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 12,
+      "loop": true,
+      "holdLast": false,
+      "frames": [
+        {
+          "frame": 0,
+          "source": "dog-combat-v3-source.png",
+          "sourceRect": [
+            0,
+            0,
+            323,
+            312
+          ],
+          "body": {
+            "left": 62,
+            "right": 282,
+            "top": 62,
+            "bottom": 281,
+            "artLeft": 61,
+            "artRight": 283,
+            "centerX": 174,
+            "headWidth": 197,
+            "bodyHeight": 220
+          },
+          "scale": 0.6909090909090909,
+          "offset": [
+            39.78181818181818,
+            77.85454545454544
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 1,
+          "source": "dog-combat-v3-source.png",
+          "sourceRect": [
+            323,
+            0,
+            300,
+            312
+          ],
+          "body": {
+            "left": 38,
+            "right": 259,
+            "top": 61,
+            "bottom": 282,
+            "artLeft": 38,
+            "artRight": 259,
+            "centerX": 151,
+            "headWidth": 199,
+            "bodyHeight": 222
+          },
+          "scale": 0.6909090909090909,
+          "offset": [
+            55.67272727272727,
+            77.16363636363636
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 2,
+          "source": "dog-combat-v3-source.png",
+          "sourceRect": [
+            623,
+            0,
+            306,
+            312
+          ],
+          "body": {
+            "left": 40,
+            "right": 261,
+            "top": 61,
+            "bottom": 283,
+            "artLeft": 40,
+            "artRight": 261,
+            "centerX": 154,
+            "headWidth": 201,
+            "bodyHeight": 223
+          },
+          "scale": 0.6909090909090909,
+          "offset": [
+            53.599999999999994,
+            76.47272727272727
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 3,
+          "source": "dog-combat-v3-source.png",
+          "sourceRect": [
+            929,
+            0,
+            333,
+            312
+          ],
+          "body": {
+            "left": 34,
+            "right": 253,
+            "top": 56,
+            "bottom": 272,
+            "artLeft": 33,
+            "artRight": 254,
+            "centerX": 150.5,
+            "headWidth": 194,
+            "bodyHeight": 217
+          },
+          "scale": 0.6909090909090909,
+          "offset": [
+            56.018181818181816,
+            84.07272727272726
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 4,
+          "source": "dog-combat-v3-source.png",
+          "sourceRect": [
+            0,
+            312,
+            318,
+            311
+          ],
+          "body": {
+            "left": 55,
+            "right": 274,
+            "top": 48,
+            "bottom": 269,
+            "artLeft": 55,
+            "artRight": 275,
+            "centerX": 166.5,
+            "headWidth": 196,
+            "bodyHeight": 222
+          },
+          "scale": 0.6909090909090909,
+          "offset": [
+            44.96363636363637,
+            86.14545454545456
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 5,
+          "source": "dog-combat-v3-source.png",
+          "sourceRect": [
+            318,
+            312,
+            306,
+            311
+          ],
+          "body": {
+            "left": 42,
+            "right": 261,
+            "top": 48,
+            "bottom": 267,
+            "artLeft": 42,
+            "artRight": 262,
+            "centerX": 153.5,
+            "headWidth": 196,
+            "bodyHeight": 220
+          },
+          "scale": 0.6909090909090909,
+          "offset": [
+            53.94545454545454,
+            87.52727272727273
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 6,
+          "source": "dog-combat-v3-source.png",
+          "sourceRect": [
+            624,
+            312,
+            313,
+            311
+          ],
+          "body": {
+            "left": 44,
+            "right": 264,
+            "top": 47,
+            "bottom": 267,
+            "artLeft": 43,
+            "artRight": 265,
+            "centerX": 156,
+            "headWidth": 197,
+            "bodyHeight": 221
+          },
+          "scale": 0.6909090909090909,
+          "offset": [
+            52.21818181818182,
+            87.52727272727273
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 7,
+          "source": "dog-combat-v3-source.png",
+          "sourceRect": [
+            937,
+            312,
+            325,
+            311
+          ],
+          "body": {
+            "left": 42,
+            "right": 261,
+            "top": 47,
+            "bottom": 267,
+            "artLeft": 41,
+            "artRight": 262,
+            "centerX": 154,
+            "headWidth": 195,
+            "bodyHeight": 221
+          },
+          "scale": 0.6909090909090909,
+          "offset": [
+            53.599999999999994,
+            87.52727272727273
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        }
+      ]
+    },
+    {
+      "name": "death",
+      "row": 7,
+      "count": 8,
+      "sequence": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 8,
+      "loop": false,
+      "holdLast": true,
+      "frames": [
+        {
+          "frame": 0,
+          "source": "dog-combat-v3-source.png",
+          "sourceRect": [
+            0,
+            623,
+            322,
+            312
+          ],
+          "body": {
+            "left": 60,
+            "right": 281,
+            "top": 44,
+            "bottom": 265,
+            "artLeft": 59,
+            "artRight": 282,
+            "centerX": 172,
+            "headWidth": 197,
+            "bodyHeight": 222
+          },
+          "scale": 0.6846846846846847,
+          "offset": [
+            42.234234234234236,
+            90.55855855855856
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 1,
+          "source": "dog-combat-v3-source.png",
+          "sourceRect": [
+            322,
+            623,
+            304,
+            312
+          ],
+          "body": {
+            "left": 38,
+            "right": 258,
+            "top": 40,
+            "bottom": 265,
+            "artLeft": 38,
+            "artRight": 259,
+            "centerX": 150.5,
+            "headWidth": 202,
+            "bodyHeight": 226
+          },
+          "scale": 0.6846846846846847,
+          "offset": [
+            56.95495495495496,
+            90.55855855855856
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 2,
+          "source": "dog-combat-v3-source.png",
+          "sourceRect": [
+            626,
+            623,
+            314,
+            312
+          ],
+          "body": {
+            "left": 45,
+            "right": 271,
+            "top": 50,
+            "bottom": 266,
+            "artLeft": 44,
+            "artRight": 272,
+            "centerX": 156.5,
+            "headWidth": 204,
+            "bodyHeight": 217
+          },
+          "scale": 0.6846846846846847,
+          "offset": [
+            52.846846846846844,
+            89.87387387387386
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 3,
+          "source": "dog-combat-v3-source.png",
+          "sourceRect": [
+            940,
+            623,
+            322,
+            312
+          ],
+          "body": {
+            "left": 42,
+            "right": 281,
+            "top": 76,
+            "bottom": 273,
+            "artLeft": 41,
+            "artRight": 282,
+            "centerX": 165,
+            "headWidth": 202,
+            "bodyHeight": 198
+          },
+          "scale": 0.6846846846846847,
+          "offset": [
+            47.02702702702703,
+            85.0810810810811
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 4,
+          "source": "dog-combat-v3-source.png",
+          "sourceRect": [
+            0,
+            935,
+            325,
+            311
+          ],
+          "body": {
+            "left": 57,
+            "right": 294,
+            "top": 79,
+            "bottom": 262,
+            "artLeft": 56,
+            "artRight": 294,
+            "centerX": 189.5,
+            "headWidth": 192,
+            "bodyHeight": 184
+          },
+          "scale": 0.6846846846846847,
+          "offset": [
+            30.252252252252248,
+            92.61261261261262
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 5,
+          "source": "dog-combat-v3-source.png",
+          "sourceRect": [
+            325,
+            935,
+            306,
+            311
+          ],
+          "body": {
+            "left": 30,
+            "right": 274,
+            "top": 92,
+            "bottom": 260,
+            "artLeft": 30,
+            "artRight": 274,
+            "centerX": 169.5,
+            "headWidth": 190,
+            "bodyHeight": 169
+          },
+          "scale": 0.6846846846846847,
+          "offset": [
+            43.94594594594595,
+            93.98198198198199
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 6,
+          "source": "dog-combat-v3-source.png",
+          "sourceRect": [
+            631,
+            935,
+            311,
+            311
+          ],
+          "body": {
+            "left": 32,
+            "right": 281,
+            "top": 97,
+            "bottom": 248,
+            "artLeft": 31,
+            "artRight": 282,
+            "centerX": 173.5,
+            "headWidth": 188,
+            "bodyHeight": 152
+          },
+          "scale": 0.6846846846846847,
+          "offset": [
+            41.207207207207205,
+            102.19819819819818
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 7,
+          "source": "dog-combat-v3-source.png",
+          "sourceRect": [
+            942,
+            935,
+            320,
+            311
+          ],
+          "body": {
+            "left": 29,
+            "right": 289,
+            "top": 99,
+            "bottom": 249,
+            "artLeft": 28,
+            "artRight": 290,
+            "centerX": 176.5,
+            "headWidth": 187,
+            "bodyHeight": 151
+          },
+          "scale": 0.6846846846846847,
+          "offset": [
+            39.153153153153156,
+            101.51351351351352
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        }
+      ]
+    }
+  ]
+}

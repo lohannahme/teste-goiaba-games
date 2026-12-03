@@ -1,0 +1,1835 @@
+{
+  "version": 4,
+  "character": "ghost",
+  "image": "ghost-atlas-v4.png",
+  "cell": 320,
+  "columns": 8,
+  "rows": 8,
+  "pivot": [
+    160,
+    272
+  ],
+  "minimumPadding": 16,
+  "animations": [
+    {
+      "name": "idle",
+      "row": 0,
+      "count": 6,
+      "sequence": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        4,
+        3,
+        2,
+        1
+      ],
+      "fps": 4,
+      "loop": true,
+      "holdLast": false,
+      "frames": [
+        {
+          "frame": 0,
+          "source": "ghost-sheet.png",
+          "sourceRect": [
+            0,
+            0,
+            213,
+            211
+          ],
+          "body": {
+            "left": 23,
+            "right": 187,
+            "top": 28,
+            "bottom": 203,
+            "artLeft": 23,
+            "artRight": 188,
+            "centerX": 114,
+            "headWidth": 127,
+            "bodyHeight": 176
+          },
+          "scale": 0.8786127167630058,
+          "offset": [
+            59.838150289017335,
+            93.64161849710982
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 1,
+          "source": "ghost-sheet.png",
+          "sourceRect": [
+            213,
+            0,
+            209,
+            211
+          ],
+          "body": {
+            "left": 24,
+            "right": 181,
+            "top": 24,
+            "bottom": 197,
+            "artLeft": 23,
+            "artRight": 183,
+            "centerX": 107,
+            "headWidth": 125,
+            "bodyHeight": 174
+          },
+          "scale": 0.8786127167630058,
+          "offset": [
+            65.98843930635839,
+            98.91329479768785
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 2,
+          "source": "ghost-sheet.png",
+          "sourceRect": [
+            422,
+            0,
+            205,
+            211
+          ],
+          "body": {
+            "left": 26,
+            "right": 178,
+            "top": 17,
+            "bottom": 188,
+            "artLeft": 25,
+            "artRight": 178,
+            "centerX": 103,
+            "headWidth": 125,
+            "bodyHeight": 172
+          },
+          "scale": 0.8786127167630058,
+          "offset": [
+            69.5028901734104,
+            106.82080924855492
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 3,
+          "source": "ghost-sheet.png",
+          "sourceRect": [
+            627,
+            0,
+            208,
+            211
+          ],
+          "body": {
+            "left": 26,
+            "right": 182,
+            "top": 25,
+            "bottom": 197,
+            "artLeft": 25,
+            "artRight": 183,
+            "centerX": 104.5,
+            "headWidth": 126,
+            "bodyHeight": 173
+          },
+          "scale": 0.8786127167630058,
+          "offset": [
+            68.18497109826589,
+            98.91329479768785
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 4,
+          "source": "ghost-sheet.png",
+          "sourceRect": [
+            835,
+            0,
+            204,
+            211
+          ],
+          "body": {
+            "left": 24,
+            "right": 179,
+            "top": 32,
+            "bottom": 203,
+            "artLeft": 24,
+            "artRight": 180,
+            "centerX": 104,
+            "headWidth": 127,
+            "bodyHeight": 172
+          },
+          "scale": 0.8786127167630058,
+          "offset": [
+            68.6242774566474,
+            93.64161849710982
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 5,
+          "source": "ghost-sheet.png",
+          "sourceRect": [
+            1039,
+            0,
+            208,
+            211
+          ],
+          "body": {
+            "left": 22,
+            "right": 180,
+            "top": 29,
+            "bottom": 201,
+            "artLeft": 22,
+            "artRight": 181,
+            "centerX": 109.5,
+            "headWidth": 128,
+            "bodyHeight": 173
+          },
+          "scale": 0.8786127167630058,
+          "offset": [
+            63.79190751445087,
+            95.39884393063585
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        }
+      ]
+    },
+    {
+      "name": "happy",
+      "row": 1,
+      "count": 6,
+      "sequence": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 8,
+      "loop": true,
+      "holdLast": false,
+      "frames": [
+        {
+          "frame": 0,
+          "source": "ghost-sheet.png",
+          "sourceRect": [
+            0,
+            211,
+            211,
+            239
+          ],
+          "body": {
+            "left": 28,
+            "right": 182,
+            "top": 57,
+            "bottom": 219,
+            "artLeft": 28,
+            "artRight": 183,
+            "centerX": 112,
+            "headWidth": 125,
+            "bodyHeight": 163
+          },
+          "scale": 0.9156626506024096,
+          "offset": [
+            57.445783132530124,
+            70.55421686746989
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 1,
+          "source": "ghost-sheet.png",
+          "sourceRect": [
+            211,
+            211,
+            212,
+            239
+          ],
+          "body": {
+            "left": 28,
+            "right": 181,
+            "top": 51,
+            "bottom": 216,
+            "artLeft": 27,
+            "artRight": 188,
+            "centerX": 103.5,
+            "headWidth": 128,
+            "bodyHeight": 166
+          },
+          "scale": 0.9156626506024096,
+          "offset": [
+            65.2289156626506,
+            70.55421686746989
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 2,
+          "source": "ghost-sheet.png",
+          "sourceRect": [
+            423,
+            211,
+            202,
+            239
+          ],
+          "body": {
+            "left": 24,
+            "right": 176,
+            "top": 31,
+            "bottom": 187,
+            "artLeft": 23,
+            "artRight": 180,
+            "centerX": 93,
+            "headWidth": 126,
+            "bodyHeight": 157
+          },
+          "scale": 0.9156626506024096,
+          "offset": [
+            74.8433734939759,
+            70.55421686746989
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 3,
+          "source": "ghost-sheet.png",
+          "sourceRect": [
+            625,
+            211,
+            201,
+            239
+          ],
+          "body": {
+            "left": 21,
+            "right": 178,
+            "top": 15,
+            "bottom": 175,
+            "artLeft": 20,
+            "artRight": 184,
+            "centerX": 102.5,
+            "headWidth": 122,
+            "bodyHeight": 161
+          },
+          "scale": 0.9156626506024096,
+          "offset": [
+            66.14457831325302,
+            70.55421686746988
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 4,
+          "source": "ghost-sheet.png",
+          "sourceRect": [
+            826,
+            211,
+            219,
+            239
+          ],
+          "body": {
+            "left": 35,
+            "right": 186,
+            "top": 52,
+            "bottom": 220,
+            "artLeft": 15,
+            "artRight": 195,
+            "centerX": 106,
+            "headWidth": 126,
+            "bodyHeight": 169
+          },
+          "scale": 0.9156626506024096,
+          "offset": [
+            62.93975903614458,
+            70.5542168674699
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 5,
+          "source": "ghost-sheet.png",
+          "sourceRect": [
+            1045,
+            211,
+            202,
+            239
+          ],
+          "body": {
+            "left": 24,
+            "right": 172,
+            "top": 53,
+            "bottom": 218,
+            "artLeft": 23,
+            "artRight": 172,
+            "centerX": 100,
+            "headWidth": 127,
+            "bodyHeight": 166
+          },
+          "scale": 0.9156626506024096,
+          "offset": [
+            68.43373493975903,
+            70.55421686746989
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        }
+      ]
+    },
+    {
+      "name": "cry",
+      "row": 2,
+      "count": 6,
+      "sequence": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 6,
+      "loop": true,
+      "holdLast": false,
+      "frames": [
+        {
+          "frame": 0,
+          "source": "ghost-sheet.png",
+          "sourceRect": [
+            0,
+            450,
+            211,
+            206
+          ],
+          "body": {
+            "left": 30,
+            "right": 180,
+            "top": 24,
+            "bottom": 191,
+            "artLeft": 29,
+            "artRight": 181,
+            "centerX": 110.5,
+            "headWidth": 126,
+            "bodyHeight": 168
+          },
+          "scale": 0.8735632183908046,
+          "offset": [
+            63.47126436781609,
+            105.14942528735631
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 1,
+          "source": "ghost-sheet.png",
+          "sourceRect": [
+            211,
+            450,
+            203,
+            206
+          ],
+          "body": {
+            "left": 29,
+            "right": 177,
+            "top": 22,
+            "bottom": 191,
+            "artLeft": 29,
+            "artRight": 177,
+            "centerX": 105,
+            "headWidth": 129,
+            "bodyHeight": 170
+          },
+          "scale": 0.8735632183908046,
+          "offset": [
+            68.27586206896551,
+            105.14942528735631
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 2,
+          "source": "ghost-sheet.png",
+          "sourceRect": [
+            414,
+            450,
+            204,
+            206
+          ],
+          "body": {
+            "left": 25,
+            "right": 182,
+            "top": 19,
+            "bottom": 192,
+            "artLeft": 24,
+            "artRight": 183,
+            "centerX": 107,
+            "headWidth": 133,
+            "bodyHeight": 174
+          },
+          "scale": 0.8735632183908046,
+          "offset": [
+            66.52873563218391,
+            104.27586206896552
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 3,
+          "source": "ghost-sheet.png",
+          "sourceRect": [
+            618,
+            450,
+            226,
+            206
+          ],
+          "body": {
+            "left": 35,
+            "right": 193,
+            "top": 18,
+            "bottom": 194,
+            "artLeft": 20,
+            "artRight": 212,
+            "centerX": 108.5,
+            "headWidth": 130,
+            "bodyHeight": 177
+          },
+          "scale": 0.8735632183908046,
+          "offset": [
+            65.2183908045977,
+            102.5287356321839
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 4,
+          "source": "ghost-sheet.png",
+          "sourceRect": [
+            844,
+            450,
+            203,
+            206
+          ],
+          "body": {
+            "left": 15,
+            "right": 159,
+            "top": 22,
+            "bottom": 195,
+            "artLeft": 13,
+            "artRight": 185,
+            "centerX": 90.5,
+            "headWidth": 128,
+            "bodyHeight": 174
+          },
+          "scale": 0.8735632183908046,
+          "offset": [
+            80.94252873563218,
+            101.65517241379308
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 5,
+          "source": "ghost-sheet.png",
+          "sourceRect": [
+            1047,
+            450,
+            200,
+            206
+          ],
+          "body": {
+            "left": 18,
+            "right": 168,
+            "top": 25,
+            "bottom": 192,
+            "artLeft": 17,
+            "artRight": 168,
+            "centerX": 99,
+            "headWidth": 126,
+            "bodyHeight": 168
+          },
+          "scale": 0.8735632183908046,
+          "offset": [
+            73.51724137931033,
+            104.27586206896552
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        }
+      ]
+    },
+    {
+      "name": "walk",
+      "row": 3,
+      "count": 8,
+      "sequence": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 10,
+      "loop": true,
+      "holdLast": false,
+      "frames": [
+        {
+          "frame": 0,
+          "source": "ghost-idle.png",
+          "sourceRect": [
+            0,
+            0,
+            320,
+            320
+          ],
+          "scale": 1,
+          "offset": [
+            0,
+            0
+          ],
+          "pivot": [
+            160,
+            272
+          ],
+          "body": {
+            "bottom": 272,
+            "centerX": 160
+          },
+          "rigPose": {
+            "near": {
+              "x": 0,
+              "y": 0
+            },
+            "far": {
+              "x": 0,
+              "y": 0
+            },
+            "bob": 0,
+            "hem": 0
+          }
+        },
+        {
+          "frame": 1,
+          "source": "ghost-idle.png",
+          "sourceRect": [
+            0,
+            0,
+            320,
+            320
+          ],
+          "scale": 1,
+          "offset": [
+            0,
+            0
+          ],
+          "pivot": [
+            160,
+            272
+          ],
+          "body": {
+            "bottom": 272,
+            "centerX": 160
+          },
+          "rigPose": {
+            "near": {
+              "x": 0,
+              "y": 0
+            },
+            "far": {
+              "x": 0,
+              "y": 0
+            },
+            "bob": 0.4686291501015239,
+            "hem": 0.6363961030678927
+          }
+        },
+        {
+          "frame": 2,
+          "source": "ghost-idle.png",
+          "sourceRect": [
+            0,
+            0,
+            320,
+            320
+          ],
+          "scale": 1,
+          "offset": [
+            0,
+            0
+          ],
+          "pivot": [
+            160,
+            272
+          ],
+          "body": {
+            "bottom": 272,
+            "centerX": 160
+          },
+          "rigPose": {
+            "near": {
+              "x": 0,
+              "y": 0
+            },
+            "far": {
+              "x": 0,
+              "y": 0
+            },
+            "bob": 1.5999999999999999,
+            "hem": 0.9
+          }
+        },
+        {
+          "frame": 3,
+          "source": "ghost-idle.png",
+          "sourceRect": [
+            0,
+            0,
+            320,
+            320
+          ],
+          "scale": 1,
+          "offset": [
+            0,
+            0
+          ],
+          "pivot": [
+            160,
+            272
+          ],
+          "body": {
+            "bottom": 272,
+            "centerX": 160
+          },
+          "rigPose": {
+            "near": {
+              "x": 0,
+              "y": 0
+            },
+            "far": {
+              "x": 0,
+              "y": 0
+            },
+            "bob": 2.731370849898476,
+            "hem": 0.6363961030678928
+          }
+        },
+        {
+          "frame": 4,
+          "source": "ghost-idle.png",
+          "sourceRect": [
+            0,
+            0,
+            320,
+            320
+          ],
+          "scale": 1,
+          "offset": [
+            0,
+            0
+          ],
+          "pivot": [
+            160,
+            272
+          ],
+          "body": {
+            "bottom": 272,
+            "centerX": 160
+          },
+          "rigPose": {
+            "near": {
+              "x": 0,
+              "y": 0
+            },
+            "far": {
+              "x": 0,
+              "y": 0
+            },
+            "bob": 3.2,
+            "hem": 1.1021821192326179e-16
+          }
+        },
+        {
+          "frame": 5,
+          "source": "ghost-idle.png",
+          "sourceRect": [
+            0,
+            0,
+            320,
+            320
+          ],
+          "scale": 1,
+          "offset": [
+            0,
+            0
+          ],
+          "pivot": [
+            160,
+            272
+          ],
+          "body": {
+            "bottom": 272,
+            "centerX": 160
+          },
+          "rigPose": {
+            "near": {
+              "x": 0,
+              "y": 0
+            },
+            "far": {
+              "x": 0,
+              "y": 0
+            },
+            "bob": 2.7313708498984766,
+            "hem": -0.6363961030678927
+          }
+        },
+        {
+          "frame": 6,
+          "source": "ghost-idle.png",
+          "sourceRect": [
+            0,
+            0,
+            320,
+            320
+          ],
+          "scale": 1,
+          "offset": [
+            0,
+            0
+          ],
+          "pivot": [
+            160,
+            272
+          ],
+          "body": {
+            "bottom": 272,
+            "centerX": 160
+          },
+          "rigPose": {
+            "near": {
+              "x": 0,
+              "y": 0
+            },
+            "far": {
+              "x": 0,
+              "y": 0
+            },
+            "bob": 1.6000000000000005,
+            "hem": -0.9
+          }
+        },
+        {
+          "frame": 7,
+          "source": "ghost-idle.png",
+          "sourceRect": [
+            0,
+            0,
+            320,
+            320
+          ],
+          "scale": 1,
+          "offset": [
+            0,
+            0
+          ],
+          "pivot": [
+            160,
+            272
+          ],
+          "body": {
+            "bottom": 272,
+            "centerX": 160
+          },
+          "rigPose": {
+            "near": {
+              "x": 0,
+              "y": 0
+            },
+            "far": {
+              "x": 0,
+              "y": 0
+            },
+            "bob": 0.4686291501015243,
+            "hem": -0.636396103067893
+          }
+        }
+      ],
+      "implementation": "fixed-idle-rig",
+      "rig": {
+        "hover": true,
+        "hemStart": 250,
+        "hemEnd": 268
+      }
+    },
+    {
+      "name": "attack",
+      "row": 4,
+      "count": 6,
+      "sequence": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 8,
+      "loop": true,
+      "holdLast": false,
+      "frames": [
+        {
+          "frame": 0,
+          "source": "ghost-sheet.png",
+          "sourceRect": [
+            0,
+            853,
+            202,
+            192
+          ],
+          "body": {
+            "left": 26,
+            "right": 176,
+            "top": 15,
+            "bottom": 179,
+            "artLeft": 24,
+            "artRight": 177,
+            "centerX": 101.5,
+            "headWidth": 124,
+            "bodyHeight": 165
+          },
+          "scale": 0.9325153374233128,
+          "offset": [
+            65.34969325153375,
+            105.079754601227
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 1,
+          "source": "ghost-sheet.png",
+          "sourceRect": [
+            202,
+            853,
+            204,
+            192
+          ],
+          "body": {
+            "left": 24,
+            "right": 175,
+            "top": 15,
+            "bottom": 177,
+            "artLeft": 23,
+            "artRight": 184,
+            "centerX": 97,
+            "headWidth": 125,
+            "bodyHeight": 163
+          },
+          "scale": 0.9325153374233128,
+          "offset": [
+            69.54601226993866,
+            106.94478527607362
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 2,
+          "source": "ghost-sheet.png",
+          "sourceRect": [
+            406,
+            853,
+            202,
+            192
+          ],
+          "body": {
+            "left": 20,
+            "right": 167,
+            "top": 19,
+            "bottom": 176,
+            "artLeft": 18,
+            "artRight": 191,
+            "centerX": 94.5,
+            "headWidth": 125,
+            "bodyHeight": 158
+          },
+          "scale": 0.9325153374233128,
+          "offset": [
+            71.87730061349694,
+            107.87730061349694
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 3,
+          "source": "ghost-sheet.png",
+          "sourceRect": [
+            608,
+            853,
+            232,
+            192
+          ],
+          "body": {
+            "left": 13,
+            "right": 170,
+            "top": 17,
+            "bottom": 177,
+            "artLeft": 10,
+            "artRight": 223,
+            "centerX": 93.5,
+            "headWidth": 124,
+            "bodyHeight": 161
+          },
+          "scale": 0.9325153374233128,
+          "offset": [
+            72.80981595092025,
+            106.94478527607362
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 4,
+          "source": "ghost-sheet.png",
+          "sourceRect": [
+            840,
+            853,
+            211,
+            192
+          ],
+          "body": {
+            "left": 9,
+            "right": 150,
+            "top": 19,
+            "bottom": 178,
+            "artLeft": 7,
+            "artRight": 194,
+            "centerX": 80.5,
+            "headWidth": 124,
+            "bodyHeight": 160
+          },
+          "scale": 0.9325153374233128,
+          "offset": [
+            84.93251533742331,
+            106.01226993865032
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 5,
+          "source": "ghost-sheet.png",
+          "sourceRect": [
+            1051,
+            853,
+            196,
+            192
+          ],
+          "body": {
+            "left": 16,
+            "right": 166,
+            "top": 18,
+            "bottom": 180,
+            "artLeft": 15,
+            "artRight": 166,
+            "centerX": 92,
+            "headWidth": 129,
+            "bodyHeight": 163
+          },
+          "scale": 0.9325153374233128,
+          "offset": [
+            74.20858895705521,
+            104.1472392638037
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        }
+      ]
+    },
+    {
+      "name": "jump",
+      "row": 5,
+      "count": 6,
+      "sequence": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 7,
+      "loop": true,
+      "holdLast": false,
+      "frames": [
+        {
+          "frame": 0,
+          "source": "ghost-sheet.png",
+          "sourceRect": [
+            0,
+            1045,
+            203,
+            216
+          ],
+          "body": {
+            "left": 28,
+            "right": 181,
+            "top": 66,
+            "bottom": 205,
+            "artLeft": 27,
+            "artRight": 181,
+            "centerX": 112.5,
+            "headWidth": 125,
+            "bodyHeight": 140
+          },
+          "scale": 1.0704225352112675,
+          "offset": [
+            39.5774647887324,
+            51.49295774647891
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 1,
+          "source": "ghost-sheet.png",
+          "sourceRect": [
+            203,
+            1045,
+            221,
+            216
+          ],
+          "body": {
+            "left": 49,
+            "right": 194,
+            "top": 43,
+            "bottom": 186,
+            "artLeft": 21,
+            "artRight": 196,
+            "centerX": 114.5,
+            "headWidth": 121,
+            "bodyHeight": 144
+          },
+          "scale": 1.0704225352112675,
+          "offset": [
+            37.43661971830987,
+            51.4929577464789
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 2,
+          "source": "ghost-sheet.png",
+          "sourceRect": [
+            424,
+            1045,
+            196,
+            216
+          ],
+          "body": {
+            "left": 24,
+            "right": 169,
+            "top": 22,
+            "bottom": 160,
+            "artLeft": 23,
+            "artRight": 170,
+            "centerX": 95.5,
+            "headWidth": 116,
+            "bodyHeight": 139
+          },
+          "scale": 1.0704225352112675,
+          "offset": [
+            57.77464788732395,
+            51.49295774647888
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 3,
+          "source": "ghost-sheet.png",
+          "sourceRect": [
+            620,
+            1045,
+            211,
+            216
+          ],
+          "body": {
+            "left": 26,
+            "right": 183,
+            "top": 10,
+            "bottom": 151,
+            "artLeft": 25,
+            "artRight": 185,
+            "centerX": 104.5,
+            "headWidth": 135,
+            "bodyHeight": 142
+          },
+          "scale": 1.0704225352112675,
+          "offset": [
+            48.14084507042254,
+            51.49295774647888
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 4,
+          "source": "ghost-sheet.png",
+          "sourceRect": [
+            831,
+            1045,
+            197,
+            216
+          ],
+          "body": {
+            "left": 26,
+            "right": 178,
+            "top": 37,
+            "bottom": 184,
+            "artLeft": 25,
+            "artRight": 179,
+            "centerX": 97.5,
+            "headWidth": 121,
+            "bodyHeight": 148
+          },
+          "scale": 1.0704225352112675,
+          "offset": [
+            55.63380281690142,
+            51.49295774647889
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 5,
+          "source": "ghost-sheet.png",
+          "sourceRect": [
+            1028,
+            1045,
+            219,
+            216
+          ],
+          "body": {
+            "left": 39,
+            "right": 185,
+            "top": 65,
+            "bottom": 206,
+            "artLeft": 16,
+            "artRight": 205,
+            "centerX": 114,
+            "headWidth": 128,
+            "bodyHeight": 142
+          },
+          "scale": 1.0704225352112675,
+          "offset": [
+            37.9718309859155,
+            51.49295774647888
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        }
+      ]
+    },
+    {
+      "name": "hit",
+      "row": 6,
+      "count": 8,
+      "sequence": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 12,
+      "loop": true,
+      "holdLast": false,
+      "frames": [
+        {
+          "frame": 0,
+          "source": "ghost-combat-v3-source.png",
+          "sourceRect": [
+            0,
+            0,
+            321,
+            316
+          ],
+          "body": {
+            "left": 70,
+            "right": 283,
+            "top": 72,
+            "bottom": 304,
+            "artLeft": 70,
+            "artRight": 283,
+            "centerX": 182,
+            "headWidth": 169,
+            "bodyHeight": 233
+          },
+          "scale": 0.6523605150214592,
+          "offset": [
+            41.27038626609442,
+            73.6824034334764
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 1,
+          "source": "ghost-combat-v3-source.png",
+          "sourceRect": [
+            321,
+            0,
+            303,
+            316
+          ],
+          "body": {
+            "left": 37,
+            "right": 241,
+            "top": 76,
+            "bottom": 303,
+            "artLeft": 37,
+            "artRight": 256,
+            "centerX": 145,
+            "headWidth": 165,
+            "bodyHeight": 228
+          },
+          "scale": 0.6523605150214592,
+          "offset": [
+            65.40772532188842,
+            74.33476394849785
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 2,
+          "source": "ghost-combat-v3-source.png",
+          "sourceRect": [
+            624,
+            0,
+            296,
+            316
+          ],
+          "body": {
+            "left": 46,
+            "right": 259,
+            "top": 71,
+            "bottom": 288,
+            "artLeft": 45,
+            "artRight": 259,
+            "centerX": 142.5,
+            "headWidth": 170,
+            "bodyHeight": 218
+          },
+          "scale": 0.6523605150214592,
+          "offset": [
+            67.03862660944206,
+            84.12017167381975
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 3,
+          "source": "ghost-combat-v3-source.png",
+          "sourceRect": [
+            920,
+            0,
+            324,
+            316
+          ],
+          "body": {
+            "left": 37,
+            "right": 254,
+            "top": 59,
+            "bottom": 275,
+            "artLeft": 36,
+            "artRight": 254,
+            "centerX": 135.5,
+            "headWidth": 171,
+            "bodyHeight": 217
+          },
+          "scale": 0.6523605150214592,
+          "offset": [
+            71.60515021459229,
+            92.60085836909872
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 4,
+          "source": "ghost-combat-v3-source.png",
+          "sourceRect": [
+            0,
+            316,
+            332,
+            317
+          ],
+          "body": {
+            "left": 86,
+            "right": 288,
+            "top": 64,
+            "bottom": 292,
+            "artLeft": 63,
+            "artRight": 303,
+            "centerX": 180,
+            "headWidth": 174,
+            "bodyHeight": 229
+          },
+          "scale": 0.6523605150214592,
+          "offset": [
+            42.57510729613735,
+            81.5107296137339
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 5,
+          "source": "ghost-combat-v3-source.png",
+          "sourceRect": [
+            332,
+            316,
+            293,
+            317
+          ],
+          "body": {
+            "left": 48,
+            "right": 248,
+            "top": 62,
+            "bottom": 289,
+            "artLeft": 47,
+            "artRight": 249,
+            "centerX": 150,
+            "headWidth": 172,
+            "bodyHeight": 228
+          },
+          "scale": 0.6523605150214592,
+          "offset": [
+            62.145922746781125,
+            83.4678111587983
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 6,
+          "source": "ghost-combat-v3-source.png",
+          "sourceRect": [
+            625,
+            316,
+            299,
+            317
+          ],
+          "body": {
+            "left": 42,
+            "right": 244,
+            "top": 58,
+            "bottom": 290,
+            "artLeft": 42,
+            "artRight": 244,
+            "centerX": 145.5,
+            "headWidth": 169,
+            "bodyHeight": 233
+          },
+          "scale": 0.6523605150214592,
+          "offset": [
+            65.08154506437769,
+            82.81545064377684
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 7,
+          "source": "ghost-combat-v3-source.png",
+          "sourceRect": [
+            924,
+            316,
+            320,
+            317
+          ],
+          "body": {
+            "left": 41,
+            "right": 254,
+            "top": 59,
+            "bottom": 290,
+            "artLeft": 40,
+            "artRight": 255,
+            "centerX": 150,
+            "headWidth": 173,
+            "bodyHeight": 232
+          },
+          "scale": 0.6523605150214592,
+          "offset": [
+            62.145922746781125,
+            82.81545064377684
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        }
+      ]
+    },
+    {
+      "name": "death",
+      "row": 7,
+      "count": 8,
+      "sequence": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 8,
+      "loop": false,
+      "holdLast": true,
+      "frames": [
+        {
+          "frame": 0,
+          "source": "ghost-combat-v3-source.png",
+          "sourceRect": [
+            0,
+            633,
+            323,
+            316
+          ],
+          "body": {
+            "left": 70,
+            "right": 283,
+            "top": 56,
+            "bottom": 289,
+            "artLeft": 69,
+            "artRight": 284,
+            "centerX": 182.5,
+            "headWidth": 168,
+            "bodyHeight": 234
+          },
+          "scale": 0.6495726495726496,
+          "offset": [
+            41.452991452991455,
+            84.27350427350427
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 1,
+          "source": "ghost-combat-v3-source.png",
+          "sourceRect": [
+            323,
+            633,
+            297,
+            316
+          ],
+          "body": {
+            "left": 40,
+            "right": 246,
+            "top": 63,
+            "bottom": 289,
+            "artLeft": 39,
+            "artRight": 253,
+            "centerX": 146,
+            "headWidth": 169,
+            "bodyHeight": 227
+          },
+          "scale": 0.6495726495726496,
+          "offset": [
+            65.16239316239316,
+            84.27350427350427
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 2,
+          "source": "ghost-combat-v3-source.png",
+          "sourceRect": [
+            620,
+            633,
+            299,
+            316
+          ],
+          "body": {
+            "left": 42,
+            "right": 248,
+            "top": 78,
+            "bottom": 295,
+            "artLeft": 42,
+            "artRight": 249,
+            "centerX": 150,
+            "headWidth": 162,
+            "bodyHeight": 218
+          },
+          "scale": 0.6495726495726496,
+          "offset": [
+            62.564102564102555,
+            80.37606837606836
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 3,
+          "source": "ghost-combat-v3-source.png",
+          "sourceRect": [
+            919,
+            633,
+            325,
+            316
+          ],
+          "body": {
+            "left": 42,
+            "right": 265,
+            "top": 102,
+            "bottom": 295,
+            "artLeft": 35,
+            "artRight": 266,
+            "centerX": 165,
+            "headWidth": 170,
+            "bodyHeight": 194
+          },
+          "scale": 0.6495726495726496,
+          "offset": [
+            52.82051282051282,
+            80.37606837606836
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 4,
+          "source": "ghost-combat-v3-source.png",
+          "sourceRect": [
+            0,
+            949,
+            314,
+            316
+          ],
+          "body": {
+            "left": 59,
+            "right": 280,
+            "top": 78,
+            "bottom": 270,
+            "artLeft": 58,
+            "artRight": 281,
+            "centerX": 182,
+            "headWidth": 157,
+            "bodyHeight": 193
+          },
+          "scale": 0.6495726495726496,
+          "offset": [
+            41.77777777777777,
+            96.61538461538461
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 5,
+          "source": "ghost-combat-v3-source.png",
+          "sourceRect": [
+            314,
+            949,
+            305,
+            316
+          ],
+          "body": {
+            "left": 33,
+            "right": 276,
+            "top": 97,
+            "bottom": 270,
+            "artLeft": 32,
+            "artRight": 276,
+            "centerX": 158.5,
+            "headWidth": 148,
+            "bodyHeight": 174
+          },
+          "scale": 0.6495726495726496,
+          "offset": [
+            57.04273504273503,
+            96.61538461538461
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 6,
+          "source": "ghost-combat-v3-source.png",
+          "sourceRect": [
+            619,
+            949,
+            301,
+            316
+          ],
+          "body": {
+            "left": 29,
+            "right": 273,
+            "top": 112,
+            "bottom": 270,
+            "artLeft": 28,
+            "artRight": 273,
+            "centerX": 151,
+            "headWidth": 139,
+            "bodyHeight": 159
+          },
+          "scale": 0.6495726495726496,
+          "offset": [
+            61.91452991452991,
+            96.61538461538461
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 7,
+          "source": "ghost-combat-v3-source.png",
+          "sourceRect": [
+            920,
+            949,
+            324,
+            316
+          ],
+          "body": {
+            "left": 26,
+            "right": 283,
+            "top": 126,
+            "bottom": 270,
+            "artLeft": 26,
+            "artRight": 283,
+            "centerX": 155,
+            "headWidth": 140,
+            "bodyHeight": 145
+          },
+          "scale": 0.6495726495726496,
+          "offset": [
+            59.31623931623932,
+            96.61538461538461
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        }
+      ]
+    }
+  ]
+}

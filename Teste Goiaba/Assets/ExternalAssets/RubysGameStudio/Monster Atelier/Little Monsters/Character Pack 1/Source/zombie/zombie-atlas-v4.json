@@ -1,0 +1,1874 @@
+{
+  "version": 4,
+  "character": "zombie",
+  "image": "zombie-atlas-v4.png",
+  "cell": 320,
+  "columns": 8,
+  "rows": 8,
+  "pivot": [
+    160,
+    272
+  ],
+  "minimumPadding": 16,
+  "animations": [
+    {
+      "name": "idle",
+      "row": 0,
+      "count": 6,
+      "sequence": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        4,
+        3,
+        2,
+        1
+      ],
+      "fps": 4,
+      "loop": true,
+      "holdLast": false,
+      "frames": [
+        {
+          "frame": 0,
+          "source": "zombie-base-v1-source.png",
+          "sourceRect": [
+            0,
+            0,
+            222,
+            252
+          ],
+          "body": {
+            "left": 42,
+            "right": 201,
+            "top": 33,
+            "bottom": 241,
+            "artLeft": 41,
+            "artRight": 202,
+            "centerX": 125.5,
+            "headWidth": 147,
+            "bodyHeight": 209
+          },
+          "scale": 0.7307692307692307,
+          "offset": [
+            68.28846153846155,
+            95.88461538461539
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 1,
+          "source": "zombie-base-v1-source.png",
+          "sourceRect": [
+            222,
+            0,
+            206,
+            252
+          ],
+          "body": {
+            "left": 28,
+            "right": 184,
+            "top": 33,
+            "bottom": 241,
+            "artLeft": 28,
+            "artRight": 184,
+            "centerX": 108.5,
+            "headWidth": 144,
+            "bodyHeight": 209
+          },
+          "scale": 0.7307692307692307,
+          "offset": [
+            80.71153846153847,
+            95.88461538461539
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 2,
+          "source": "zombie-base-v1-source.png",
+          "sourceRect": [
+            428,
+            0,
+            208,
+            252
+          ],
+          "body": {
+            "left": 27,
+            "right": 185,
+            "top": 29,
+            "bottom": 236,
+            "artLeft": 26,
+            "artRight": 186,
+            "centerX": 108,
+            "headWidth": 147,
+            "bodyHeight": 208
+          },
+          "scale": 0.7307692307692307,
+          "offset": [
+            81.07692307692308,
+            99.53846153846155
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 3,
+          "source": "zombie-base-v1-source.png",
+          "sourceRect": [
+            636,
+            0,
+            205,
+            252
+          ],
+          "body": {
+            "left": 24,
+            "right": 181,
+            "top": 29,
+            "bottom": 236,
+            "artLeft": 23,
+            "artRight": 181,
+            "centerX": 104,
+            "headWidth": 148,
+            "bodyHeight": 208
+          },
+          "scale": 0.7307692307692307,
+          "offset": [
+            84,
+            99.53846153846155
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 4,
+          "source": "zombie-base-v1-source.png",
+          "sourceRect": [
+            841,
+            0,
+            208,
+            252
+          ],
+          "body": {
+            "left": 24,
+            "right": 182,
+            "top": 37,
+            "bottom": 240,
+            "artLeft": 22,
+            "artRight": 183,
+            "centerX": 105.5,
+            "headWidth": 147,
+            "bodyHeight": 204
+          },
+          "scale": 0.7307692307692307,
+          "offset": [
+            82.90384615384616,
+            96.61538461538461
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 5,
+          "source": "zombie-base-v1-source.png",
+          "sourceRect": [
+            1049,
+            0,
+            198,
+            252
+          ],
+          "body": {
+            "left": 25,
+            "right": 183,
+            "top": 37,
+            "bottom": 241,
+            "artLeft": 24,
+            "artRight": 183,
+            "centerX": 107,
+            "headWidth": 147,
+            "bodyHeight": 205
+          },
+          "scale": 0.7307692307692307,
+          "offset": [
+            81.8076923076923,
+            95.88461538461539
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        }
+      ]
+    },
+    {
+      "name": "happy",
+      "row": 1,
+      "count": 6,
+      "sequence": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 8,
+      "loop": true,
+      "holdLast": false,
+      "frames": [
+        {
+          "frame": 0,
+          "source": "zombie-base-v1-source.png",
+          "sourceRect": [
+            0,
+            252,
+            220,
+            252
+          ],
+          "body": {
+            "left": 37,
+            "right": 197,
+            "top": 35,
+            "bottom": 242,
+            "artLeft": 37,
+            "artRight": 198,
+            "centerX": 120.5,
+            "headWidth": 149,
+            "bodyHeight": 208
+          },
+          "scale": 0.7414634146341463,
+          "offset": [
+            70.65365853658537,
+            92.56585365853658
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 1,
+          "source": "zombie-base-v1-source.png",
+          "sourceRect": [
+            220,
+            252,
+            215,
+            252
+          ],
+          "body": {
+            "left": 23,
+            "right": 181,
+            "top": 36,
+            "bottom": 240,
+            "artLeft": 22,
+            "artRight": 201,
+            "centerX": 105.5,
+            "headWidth": 148,
+            "bodyHeight": 205
+          },
+          "scale": 0.7414634146341463,
+          "offset": [
+            81.77560975609757,
+            92.5658536585366
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 2,
+          "source": "zombie-base-v1-source.png",
+          "sourceRect": [
+            435,
+            252,
+            200,
+            252
+          ],
+          "body": {
+            "left": 20,
+            "right": 176,
+            "top": 24,
+            "bottom": 216,
+            "artLeft": 19,
+            "artRight": 177,
+            "centerX": 98.5,
+            "headWidth": 145,
+            "bodyHeight": 193
+          },
+          "scale": 0.7414634146341463,
+          "offset": [
+            86.96585365853659,
+            92.56585365853658
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 3,
+          "source": "zombie-base-v1-source.png",
+          "sourceRect": [
+            635,
+            252,
+            214,
+            252
+          ],
+          "body": {
+            "left": 23,
+            "right": 181,
+            "top": 19,
+            "bottom": 201,
+            "artLeft": 22,
+            "artRight": 199,
+            "centerX": 105.5,
+            "headWidth": 141,
+            "bodyHeight": 183
+          },
+          "scale": 0.7414634146341463,
+          "offset": [
+            81.77560975609757,
+            92.56585365853658
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 4,
+          "source": "zombie-base-v1-source.png",
+          "sourceRect": [
+            849,
+            252,
+            200,
+            252
+          ],
+          "body": {
+            "left": 13,
+            "right": 174,
+            "top": 38,
+            "bottom": 242,
+            "artLeft": 13,
+            "artRight": 175,
+            "centerX": 96,
+            "headWidth": 150,
+            "bodyHeight": 205
+          },
+          "scale": 0.7414634146341463,
+          "offset": [
+            88.81951219512194,
+            92.56585365853658
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 5,
+          "source": "zombie-base-v1-source.png",
+          "sourceRect": [
+            1049,
+            252,
+            198,
+            252
+          ],
+          "body": {
+            "left": 24,
+            "right": 181,
+            "top": 39,
+            "bottom": 242,
+            "artLeft": 23,
+            "artRight": 182,
+            "centerX": 105.5,
+            "headWidth": 147,
+            "bodyHeight": 204
+          },
+          "scale": 0.7414634146341463,
+          "offset": [
+            81.77560975609757,
+            92.56585365853658
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        }
+      ]
+    },
+    {
+      "name": "cry",
+      "row": 2,
+      "count": 6,
+      "sequence": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 6,
+      "loop": true,
+      "holdLast": false,
+      "frames": [
+        {
+          "frame": 0,
+          "source": "zombie-base-v1-source.png",
+          "sourceRect": [
+            0,
+            504,
+            220,
+            253
+          ],
+          "body": {
+            "left": 36,
+            "right": 196,
+            "top": 31,
+            "bottom": 233,
+            "artLeft": 35,
+            "artRight": 197,
+            "centerX": 118,
+            "headWidth": 149,
+            "bodyHeight": 203
+          },
+          "scale": 0.7487684729064039,
+          "offset": [
+            71.64532019704434,
+            97.53694581280789
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 1,
+          "source": "zombie-base-v1-source.png",
+          "sourceRect": [
+            220,
+            504,
+            216,
+            253
+          ],
+          "body": {
+            "left": 24,
+            "right": 181,
+            "top": 31,
+            "bottom": 231,
+            "artLeft": 23,
+            "artRight": 202,
+            "centerX": 104.5,
+            "headWidth": 148,
+            "bodyHeight": 201
+          },
+          "scale": 0.7487684729064039,
+          "offset": [
+            81.7536945812808,
+            99.0344827586207
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 2,
+          "source": "zombie-base-v1-source.png",
+          "sourceRect": [
+            436,
+            504,
+            191,
+            253
+          ],
+          "body": {
+            "left": 15,
+            "right": 177,
+            "top": 29,
+            "bottom": 230,
+            "artLeft": 14,
+            "artRight": 178,
+            "centerX": 97.5,
+            "headWidth": 152,
+            "bodyHeight": 202
+          },
+          "scale": 0.7487684729064039,
+          "offset": [
+            86.99507389162562,
+            99.78325123152709
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 3,
+          "source": "zombie-base-v1-source.png",
+          "sourceRect": [
+            627,
+            504,
+            222,
+            253
+          ],
+          "body": {
+            "left": 25,
+            "right": 194,
+            "top": 25,
+            "bottom": 230,
+            "artLeft": 11,
+            "artRight": 211,
+            "centerX": 110,
+            "headWidth": 153,
+            "bodyHeight": 206
+          },
+          "scale": 0.7487684729064039,
+          "offset": [
+            77.63546798029557,
+            99.78325123152709
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 4,
+          "source": "zombie-base-v1-source.png",
+          "sourceRect": [
+            849,
+            504,
+            199,
+            253
+          ],
+          "body": {
+            "left": 12,
+            "right": 175,
+            "top": 31,
+            "bottom": 233,
+            "artLeft": 10,
+            "artRight": 176,
+            "centerX": 95.5,
+            "headWidth": 149,
+            "bodyHeight": 203
+          },
+          "scale": 0.7487684729064039,
+          "offset": [
+            88.49261083743842,
+            97.53694581280789
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 5,
+          "source": "zombie-base-v1-source.png",
+          "sourceRect": [
+            1048,
+            504,
+            199,
+            253
+          ],
+          "body": {
+            "left": 22,
+            "right": 182,
+            "top": 30,
+            "bottom": 233,
+            "artLeft": 21,
+            "artRight": 182,
+            "centerX": 104,
+            "headWidth": 149,
+            "bodyHeight": 204
+          },
+          "scale": 0.7487684729064039,
+          "offset": [
+            82.12807881773399,
+            97.53694581280789
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        }
+      ]
+    },
+    {
+      "name": "walk",
+      "row": 3,
+      "count": 8,
+      "sequence": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 10,
+      "loop": true,
+      "holdLast": false,
+      "frames": [
+        {
+          "frame": 0,
+          "source": "zombie-idle.png",
+          "sourceRect": [
+            0,
+            0,
+            320,
+            320
+          ],
+          "scale": 1,
+          "offset": [
+            0,
+            0
+          ],
+          "pivot": [
+            160,
+            272
+          ],
+          "body": {
+            "bottom": 272,
+            "centerX": 160
+          },
+          "rigPose": {
+            "near": {
+              "x": 4.5,
+              "y": 0,
+              "stance": true
+            },
+            "far": {
+              "x": -4.5,
+              "y": 0,
+              "stance": false
+            },
+            "bob": 0,
+            "hem": 0
+          }
+        },
+        {
+          "frame": 1,
+          "source": "zombie-idle.png",
+          "sourceRect": [
+            0,
+            0,
+            320,
+            320
+          ],
+          "scale": 1,
+          "offset": [
+            0,
+            0
+          ],
+          "pivot": [
+            160,
+            272
+          ],
+          "body": {
+            "bottom": 272,
+            "centerX": 160
+          },
+          "rigPose": {
+            "near": {
+              "x": 2.25,
+              "y": 0,
+              "stance": true
+            },
+            "far": {
+              "x": -3.1819805153394642,
+              "y": 2.474873734152916,
+              "stance": false
+            },
+            "bob": 0.44999999999999996,
+            "hem": 0
+          }
+        },
+        {
+          "frame": 2,
+          "source": "zombie-idle.png",
+          "sourceRect": [
+            0,
+            0,
+            320,
+            320
+          ],
+          "scale": 1,
+          "offset": [
+            0,
+            0
+          ],
+          "pivot": [
+            160,
+            272
+          ],
+          "body": {
+            "bottom": 272,
+            "centerX": 160
+          },
+          "rigPose": {
+            "near": {
+              "x": 0,
+              "y": 0,
+              "stance": true
+            },
+            "far": {
+              "x": -2.755455298081545e-16,
+              "y": 3.5,
+              "stance": false
+            },
+            "bob": 0.9,
+            "hem": 0
+          }
+        },
+        {
+          "frame": 3,
+          "source": "zombie-idle.png",
+          "sourceRect": [
+            0,
+            0,
+            320,
+            320
+          ],
+          "scale": 1,
+          "offset": [
+            0,
+            0
+          ],
+          "pivot": [
+            160,
+            272
+          ],
+          "body": {
+            "bottom": 272,
+            "centerX": 160
+          },
+          "rigPose": {
+            "near": {
+              "x": -2.25,
+              "y": 0,
+              "stance": true
+            },
+            "far": {
+              "x": 3.181980515339464,
+              "y": 2.4748737341529163,
+              "stance": false
+            },
+            "bob": 0.4500000000000001,
+            "hem": 0
+          }
+        },
+        {
+          "frame": 4,
+          "source": "zombie-idle.png",
+          "sourceRect": [
+            0,
+            0,
+            320,
+            320
+          ],
+          "scale": 1,
+          "offset": [
+            0,
+            0
+          ],
+          "pivot": [
+            160,
+            272
+          ],
+          "body": {
+            "bottom": 272,
+            "centerX": 160
+          },
+          "rigPose": {
+            "near": {
+              "x": -4.5,
+              "y": 0,
+              "stance": false
+            },
+            "far": {
+              "x": 4.5,
+              "y": 0,
+              "stance": true
+            },
+            "bob": 0,
+            "hem": 0
+          }
+        },
+        {
+          "frame": 5,
+          "source": "zombie-idle.png",
+          "sourceRect": [
+            0,
+            0,
+            320,
+            320
+          ],
+          "scale": 1,
+          "offset": [
+            0,
+            0
+          ],
+          "pivot": [
+            160,
+            272
+          ],
+          "body": {
+            "bottom": 272,
+            "centerX": 160
+          },
+          "rigPose": {
+            "near": {
+              "x": -3.1819805153394642,
+              "y": 2.474873734152916,
+              "stance": false
+            },
+            "far": {
+              "x": 2.25,
+              "y": 0,
+              "stance": true
+            },
+            "bob": 0.44999999999999984,
+            "hem": 0
+          }
+        },
+        {
+          "frame": 6,
+          "source": "zombie-idle.png",
+          "sourceRect": [
+            0,
+            0,
+            320,
+            320
+          ],
+          "scale": 1,
+          "offset": [
+            0,
+            0
+          ],
+          "pivot": [
+            160,
+            272
+          ],
+          "body": {
+            "bottom": 272,
+            "centerX": 160
+          },
+          "rigPose": {
+            "near": {
+              "x": -2.755455298081545e-16,
+              "y": 3.5,
+              "stance": false
+            },
+            "far": {
+              "x": 0,
+              "y": 0,
+              "stance": true
+            },
+            "bob": 0.9,
+            "hem": 0
+          }
+        },
+        {
+          "frame": 7,
+          "source": "zombie-idle.png",
+          "sourceRect": [
+            0,
+            0,
+            320,
+            320
+          ],
+          "scale": 1,
+          "offset": [
+            0,
+            0
+          ],
+          "pivot": [
+            160,
+            272
+          ],
+          "body": {
+            "bottom": 272,
+            "centerX": 160
+          },
+          "rigPose": {
+            "near": {
+              "x": 3.181980515339464,
+              "y": 2.4748737341529163,
+              "stance": false
+            },
+            "far": {
+              "x": -2.25,
+              "y": 0,
+              "stance": true
+            },
+            "bob": 0.45000000000000023,
+            "hem": 0
+          }
+        }
+      ],
+      "implementation": "fixed-idle-rig",
+      "rig": {
+        "near": {
+          "bounds": [
+            118,
+            159
+          ],
+          "hip": 248,
+          "ankle": 259,
+          "stride": 4.5,
+          "lift": 3.5
+        },
+        "far": {
+          "bounds": [
+            159,
+            201
+          ],
+          "hip": 248,
+          "ankle": 259,
+          "stride": 4.5,
+          "lift": 3.5
+        }
+      }
+    },
+    {
+      "name": "attack",
+      "row": 4,
+      "count": 6,
+      "sequence": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 8,
+      "loop": true,
+      "holdLast": false,
+      "revision": 6,
+      "implementation": "dedicated-two-arm-attack",
+      "expressiveBodyMotion": true,
+      "impactFrame": 3,
+      "impactStrokes": "source-artwork",
+      "frames": [
+        {
+          "frame": 0,
+          "source": "zombie-attack-v6-source.png",
+          "sourceRect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "body": {
+            "left": 119,
+            "right": 402,
+            "top": 83,
+            "bottom": 460,
+            "artLeft": 118,
+            "artRight": 402,
+            "centerX": 265.5,
+            "headWidth": 263,
+            "bodyHeight": 378
+          },
+          "scale": 0.4075067024128686,
+          "offset": [
+            51.806970509383376,
+            84.54691689008044
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 1,
+          "source": "zombie-attack-v6-source.png",
+          "sourceRect": [
+            512,
+            0,
+            512,
+            512
+          ],
+          "body": {
+            "left": 97,
+            "right": 370,
+            "top": 83,
+            "bottom": 460,
+            "artLeft": 96,
+            "artRight": 371,
+            "centerX": 235.5,
+            "headWidth": 262,
+            "bodyHeight": 378
+          },
+          "scale": 0.4075067024128686,
+          "offset": [
+            64.03217158176943,
+            84.54691689008044
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 2,
+          "source": "zombie-attack-v6-source.png",
+          "sourceRect": [
+            1024,
+            0,
+            512,
+            512
+          ],
+          "body": {
+            "left": 110,
+            "right": 398,
+            "top": 101,
+            "bottom": 459,
+            "artLeft": 110,
+            "artRight": 399,
+            "centerX": 259,
+            "headWidth": 262,
+            "bodyHeight": 359
+          },
+          "scale": 0.4075067024128686,
+          "offset": [
+            54.45576407506702,
+            84.9544235924933
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 3,
+          "source": "zombie-attack-v6-source.png",
+          "sourceRect": [
+            0,
+            512,
+            547,
+            512
+          ],
+          "body": {
+            "left": 118,
+            "right": 435,
+            "top": 82,
+            "bottom": 438,
+            "artLeft": 117,
+            "artRight": 499,
+            "centerX": 290,
+            "headWidth": 250,
+            "bodyHeight": 357
+          },
+          "scale": 0.4075067024128686,
+          "offset": [
+            41.82305630026809,
+            93.51206434316353
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 4,
+          "source": "zombie-attack-v6-source.png",
+          "sourceRect": [
+            547,
+            512,
+            480,
+            512
+          ],
+          "body": {
+            "left": 75,
+            "right": 349,
+            "top": 78,
+            "bottom": 438,
+            "artLeft": 75,
+            "artRight": 401,
+            "centerX": 217,
+            "headWidth": 257,
+            "bodyHeight": 361
+          },
+          "scale": 0.4075067024128686,
+          "offset": [
+            71.57104557640751,
+            93.51206434316353
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 5,
+          "source": "zombie-attack-v6-source.png",
+          "sourceRect": [
+            1027,
+            512,
+            509,
+            512
+          ],
+          "body": {
+            "left": 104,
+            "right": 388,
+            "top": 69,
+            "bottom": 441,
+            "artLeft": 104,
+            "artRight": 388,
+            "centerX": 250,
+            "headWidth": 265,
+            "bodyHeight": 373
+          },
+          "scale": 0.4075067024128686,
+          "offset": [
+            58.12332439678285,
+            92.28954423592492
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        }
+      ]
+    },
+    {
+      "name": "jump",
+      "row": 5,
+      "count": 6,
+      "sequence": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 7,
+      "loop": true,
+      "holdLast": false,
+      "frames": [
+        {
+          "frame": 0,
+          "source": "zombie-base-v1-source.png",
+          "sourceRect": [
+            0,
+            1009,
+            218,
+            252
+          ],
+          "body": {
+            "left": 36,
+            "right": 193,
+            "top": 40,
+            "bottom": 214,
+            "artLeft": 35,
+            "artRight": 193,
+            "centerX": 115,
+            "headWidth": 142,
+            "bodyHeight": 175
+          },
+          "scale": 0.8306010928961749,
+          "offset": [
+            64.48087431693989,
+            94.25136612021856
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 1,
+          "source": "zombie-base-v1-source.png",
+          "sourceRect": [
+            218,
+            1009,
+            206,
+            252
+          ],
+          "body": {
+            "left": 25,
+            "right": 179,
+            "top": 11,
+            "bottom": 200,
+            "artLeft": 24,
+            "artRight": 180,
+            "centerX": 104.5,
+            "headWidth": 144,
+            "bodyHeight": 190
+          },
+          "scale": 0.8306010928961749,
+          "offset": [
+            73.20218579234972,
+            94.25136612021858
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 2,
+          "source": "zombie-base-v1-source.png",
+          "sourceRect": [
+            424,
+            1009,
+            206,
+            252
+          ],
+          "body": {
+            "left": 25,
+            "right": 181,
+            "top": 0,
+            "bottom": 175,
+            "artLeft": 25,
+            "artRight": 182,
+            "centerX": 105.5,
+            "headWidth": 149,
+            "bodyHeight": 176
+          },
+          "scale": 0.8306010928961749,
+          "offset": [
+            72.37158469945355,
+            94.25136612021856
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 3,
+          "source": "zombie-base-v1-source.png",
+          "sourceRect": [
+            630,
+            1009,
+            203,
+            252
+          ],
+          "body": {
+            "left": 23,
+            "right": 176,
+            "top": 0,
+            "bottom": 161,
+            "artLeft": 22,
+            "artRight": 177,
+            "centerX": 102,
+            "headWidth": 144,
+            "bodyHeight": 162
+          },
+          "scale": 0.8306010928961749,
+          "offset": [
+            75.27868852459017,
+            94.25136612021856
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 4,
+          "source": "zombie-base-v1-source.png",
+          "sourceRect": [
+            833,
+            1009,
+            208,
+            252
+          ],
+          "body": {
+            "left": 25,
+            "right": 183,
+            "top": 13,
+            "bottom": 202,
+            "artLeft": 25,
+            "artRight": 184,
+            "centerX": 105.5,
+            "headWidth": 147,
+            "bodyHeight": 190
+          },
+          "scale": 0.8306010928961749,
+          "offset": [
+            72.37158469945355,
+            94.25136612021858
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 5,
+          "source": "zombie-base-v1-source.png",
+          "sourceRect": [
+            1041,
+            1009,
+            206,
+            252
+          ],
+          "body": {
+            "left": 26,
+            "right": 187,
+            "top": 32,
+            "bottom": 214,
+            "artLeft": 23,
+            "artRight": 187,
+            "centerX": 107,
+            "headWidth": 147,
+            "bodyHeight": 183
+          },
+          "scale": 0.8306010928961749,
+          "offset": [
+            71.12568306010928,
+            94.25136612021856
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        }
+      ]
+    },
+    {
+      "name": "hit",
+      "row": 6,
+      "count": 8,
+      "sequence": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 12,
+      "loop": true,
+      "holdLast": false,
+      "frames": [
+        {
+          "frame": 0,
+          "source": "zombie-combat-v3-source.png",
+          "sourceRect": [
+            0,
+            0,
+            316,
+            315
+          ],
+          "body": {
+            "left": 95,
+            "right": 269,
+            "top": 58,
+            "bottom": 288,
+            "artLeft": 94,
+            "artRight": 270,
+            "centerX": 185,
+            "headWidth": 161,
+            "bodyHeight": 231
+          },
+          "scale": 0.658008658008658,
+          "offset": [
+            38.26839826839826,
+            82.49350649350649
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 1,
+          "source": "zombie-combat-v3-source.png",
+          "sourceRect": [
+            316,
+            0,
+            308,
+            315
+          ],
+          "body": {
+            "left": 72,
+            "right": 247,
+            "top": 59,
+            "bottom": 288,
+            "artLeft": 71,
+            "artRight": 247,
+            "centerX": 162.5,
+            "headWidth": 161,
+            "bodyHeight": 230
+          },
+          "scale": 0.658008658008658,
+          "offset": [
+            53.073593073593074,
+            82.49350649350649
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 2,
+          "source": "zombie-combat-v3-source.png",
+          "sourceRect": [
+            624,
+            0,
+            303,
+            315
+          ],
+          "body": {
+            "left": 58,
+            "right": 229,
+            "top": 60,
+            "bottom": 281,
+            "artLeft": 57,
+            "artRight": 230,
+            "centerX": 146,
+            "headWidth": 160,
+            "bodyHeight": 222
+          },
+          "scale": 0.658008658008658,
+          "offset": [
+            63.93073593073592,
+            87.09956709956708
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 3,
+          "source": "zombie-combat-v3-source.png",
+          "sourceRect": [
+            927,
+            0,
+            320,
+            315
+          ],
+          "body": {
+            "left": 42,
+            "right": 224,
+            "top": 52,
+            "bottom": 268,
+            "artLeft": 41,
+            "artRight": 225,
+            "centerX": 129,
+            "headWidth": 167,
+            "bodyHeight": 217
+          },
+          "scale": 0.658008658008658,
+          "offset": [
+            75.11688311688312,
+            95.65367965367963
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 4,
+          "source": "zombie-combat-v3-source.png",
+          "sourceRect": [
+            0,
+            315,
+            314,
+            316
+          ],
+          "body": {
+            "left": 89,
+            "right": 263,
+            "top": 47,
+            "bottom": 280,
+            "artLeft": 88,
+            "artRight": 266,
+            "centerX": 177.5,
+            "headWidth": 167,
+            "bodyHeight": 234
+          },
+          "scale": 0.658008658008658,
+          "offset": [
+            43.2034632034632,
+            87.75757575757575
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 5,
+          "source": "zombie-combat-v3-source.png",
+          "sourceRect": [
+            314,
+            315,
+            310,
+            316
+          ],
+          "body": {
+            "left": 69,
+            "right": 246,
+            "top": 47,
+            "bottom": 280,
+            "artLeft": 68,
+            "artRight": 249,
+            "centerX": 159.5,
+            "headWidth": 168,
+            "bodyHeight": 234
+          },
+          "scale": 0.658008658008658,
+          "offset": [
+            55.04761904761904,
+            87.75757575757575
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 6,
+          "source": "zombie-combat-v3-source.png",
+          "sourceRect": [
+            624,
+            315,
+            306,
+            316
+          ],
+          "body": {
+            "left": 55,
+            "right": 237,
+            "top": 44,
+            "bottom": 279,
+            "artLeft": 55,
+            "artRight": 238,
+            "centerX": 150,
+            "headWidth": 168,
+            "bodyHeight": 236
+          },
+          "scale": 0.658008658008658,
+          "offset": [
+            61.29870129870129,
+            88.41558441558442
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 7,
+          "source": "zombie-combat-v3-source.png",
+          "sourceRect": [
+            930,
+            315,
+            317,
+            316
+          ],
+          "body": {
+            "left": 45,
+            "right": 228,
+            "top": 45,
+            "bottom": 279,
+            "artLeft": 44,
+            "artRight": 228,
+            "centerX": 140,
+            "headWidth": 168,
+            "bodyHeight": 235
+          },
+          "scale": 0.658008658008658,
+          "offset": [
+            67.87878787878788,
+            88.41558441558442
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        }
+      ]
+    },
+    {
+      "name": "death",
+      "row": 7,
+      "count": 8,
+      "sequence": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 8,
+      "loop": false,
+      "holdLast": true,
+      "frames": [
+        {
+          "frame": 0,
+          "source": "zombie-combat-v3-source.png",
+          "sourceRect": [
+            0,
+            631,
+            318,
+            315
+          ],
+          "body": {
+            "left": 96,
+            "right": 273,
+            "top": 34,
+            "bottom": 267,
+            "artLeft": 95,
+            "artRight": 274,
+            "centerX": 187.5,
+            "headWidth": 165,
+            "bodyHeight": 234
+          },
+          "scale": 0.6495726495726496,
+          "offset": [
+            38.205128205128204,
+            98.56410256410257
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 1,
+          "source": "zombie-combat-v3-source.png",
+          "sourceRect": [
+            318,
+            631,
+            315,
+            315
+          ],
+          "body": {
+            "left": 68,
+            "right": 242,
+            "top": 38,
+            "bottom": 266,
+            "artLeft": 67,
+            "artRight": 274,
+            "centerX": 157,
+            "headWidth": 165,
+            "bodyHeight": 229
+          },
+          "scale": 0.6495726495726496,
+          "offset": [
+            58.01709401709401,
+            99.2136752136752
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 2,
+          "source": "zombie-combat-v3-source.png",
+          "sourceRect": [
+            633,
+            631,
+            289,
+            315
+          ],
+          "body": {
+            "left": 49,
+            "right": 228,
+            "top": 39,
+            "bottom": 266,
+            "artLeft": 48,
+            "artRight": 229,
+            "centerX": 140.5,
+            "headWidth": 169,
+            "bodyHeight": 228
+          },
+          "scale": 0.6495726495726496,
+          "offset": [
+            68.73504273504273,
+            99.2136752136752
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 3,
+          "source": "zombie-combat-v3-source.png",
+          "sourceRect": [
+            922,
+            631,
+            325,
+            315
+          ],
+          "body": {
+            "left": 37,
+            "right": 253,
+            "top": 74,
+            "bottom": 264,
+            "artLeft": 37,
+            "artRight": 254,
+            "centerX": 147.5,
+            "headWidth": 182,
+            "bodyHeight": 191
+          },
+          "scale": 0.6495726495726496,
+          "offset": [
+            64.18803418803418,
+            100.5128205128205
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 4,
+          "source": "zombie-combat-v3-source.png",
+          "sourceRect": [
+            0,
+            946,
+            325,
+            315
+          ],
+          "body": {
+            "left": 66,
+            "right": 297,
+            "top": 70,
+            "bottom": 248,
+            "artLeft": 65,
+            "artRight": 297,
+            "centerX": 184,
+            "headWidth": 200,
+            "bodyHeight": 179
+          },
+          "scale": 0.6495726495726496,
+          "offset": [
+            40.47863247863248,
+            110.90598290598291
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 5,
+          "source": "zombie-combat-v3-source.png",
+          "sourceRect": [
+            325,
+            946,
+            291,
+            315
+          ],
+          "body": {
+            "left": 27,
+            "right": 260,
+            "top": 77,
+            "bottom": 247,
+            "artLeft": 26,
+            "artRight": 261,
+            "centerX": 170.5,
+            "headWidth": 141,
+            "bodyHeight": 171
+          },
+          "scale": 0.6495726495726496,
+          "offset": [
+            49.24786324786325,
+            111.55555555555554
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 6,
+          "source": "zombie-combat-v3-source.png",
+          "sourceRect": [
+            616,
+            946,
+            297,
+            315
+          ],
+          "body": {
+            "left": 30,
+            "right": 267,
+            "top": 80,
+            "bottom": 247,
+            "artLeft": 29,
+            "artRight": 268,
+            "centerX": 176.5,
+            "headWidth": 146,
+            "bodyHeight": 168
+          },
+          "scale": 0.6495726495726496,
+          "offset": [
+            45.35042735042735,
+            111.55555555555554
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 7,
+          "source": "zombie-combat-v3-source.png",
+          "sourceRect": [
+            913,
+            946,
+            334,
+            315
+          ],
+          "body": {
+            "left": 28,
+            "right": 267,
+            "top": 81,
+            "bottom": 247,
+            "artLeft": 28,
+            "artRight": 268,
+            "centerX": 175,
+            "headWidth": 147,
+            "bodyHeight": 167
+          },
+          "scale": 0.6495726495726496,
+          "offset": [
+            46.32478632478632,
+            111.55555555555554
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        }
+      ]
+    }
+  ],
+  "attackRevision": 6
+}

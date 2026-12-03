@@ -1,0 +1,1866 @@
+{
+  "version": 4,
+  "character": "slime",
+  "image": "slime-atlas-v4.png",
+  "cell": 320,
+  "columns": 8,
+  "rows": 8,
+  "pivot": [
+    160,
+    272
+  ],
+  "minimumPadding": 16,
+  "animations": [
+    {
+      "name": "idle",
+      "row": 0,
+      "count": 6,
+      "sequence": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        4,
+        3,
+        2,
+        1
+      ],
+      "fps": 4,
+      "loop": true,
+      "holdLast": false,
+      "frames": [
+        {
+          "frame": 0,
+          "source": "slime-base-v1-source.png",
+          "sourceRect": [
+            0,
+            0,
+            245,
+            229
+          ],
+          "body": {
+            "left": 58,
+            "right": 222,
+            "top": 54,
+            "bottom": 213,
+            "artLeft": 58,
+            "artRight": 223,
+            "centerX": 142.5,
+            "headWidth": 132,
+            "bodyHeight": 160
+          },
+          "scale": 0.926829268292683,
+          "offset": [
+            27.926829268292664,
+            74.58536585365852
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 1,
+          "source": "slime-base-v1-source.png",
+          "sourceRect": [
+            245,
+            0,
+            224,
+            229
+          ],
+          "body": {
+            "left": 35,
+            "right": 197,
+            "top": 49,
+            "bottom": 212,
+            "artLeft": 34,
+            "artRight": 198,
+            "centerX": 120,
+            "headWidth": 135,
+            "bodyHeight": 164
+          },
+          "scale": 0.926829268292683,
+          "offset": [
+            48.78048780487805,
+            75.51219512195121
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 2,
+          "source": "slime-base-v1-source.png",
+          "sourceRect": [
+            469,
+            0,
+            222,
+            229
+          ],
+          "body": {
+            "left": 31,
+            "right": 192,
+            "top": 46,
+            "bottom": 210,
+            "artLeft": 30,
+            "artRight": 193,
+            "centerX": 114.5,
+            "headWidth": 140,
+            "bodyHeight": 165
+          },
+          "scale": 0.926829268292683,
+          "offset": [
+            53.8780487804878,
+            77.36585365853657
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 3,
+          "source": "slime-base-v1-source.png",
+          "sourceRect": [
+            691,
+            0,
+            219,
+            229
+          ],
+          "body": {
+            "left": 27,
+            "right": 190,
+            "top": 41,
+            "bottom": 211,
+            "artLeft": 27,
+            "artRight": 190,
+            "centerX": 112,
+            "headWidth": 141,
+            "bodyHeight": 171
+          },
+          "scale": 0.926829268292683,
+          "offset": [
+            56.195121951219505,
+            76.4390243902439
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 4,
+          "source": "slime-base-v1-source.png",
+          "sourceRect": [
+            910,
+            0,
+            223,
+            229
+          ],
+          "body": {
+            "left": 28,
+            "right": 191,
+            "top": 54,
+            "bottom": 211,
+            "artLeft": 27,
+            "artRight": 192,
+            "centerX": 112,
+            "headWidth": 141,
+            "bodyHeight": 158
+          },
+          "scale": 0.926829268292683,
+          "offset": [
+            56.195121951219505,
+            76.4390243902439
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 5,
+          "source": "slime-base-v1-source.png",
+          "sourceRect": [
+            1133,
+            0,
+            241,
+            229
+          ],
+          "body": {
+            "left": 25,
+            "right": 192,
+            "top": 58,
+            "bottom": 213,
+            "artLeft": 24,
+            "artRight": 193,
+            "centerX": 111,
+            "headWidth": 140,
+            "bodyHeight": 156
+          },
+          "scale": 0.926829268292683,
+          "offset": [
+            57.121951219512184,
+            74.58536585365852
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        }
+      ]
+    },
+    {
+      "name": "happy",
+      "row": 1,
+      "count": 6,
+      "sequence": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 8,
+      "loop": true,
+      "holdLast": false,
+      "frames": [
+        {
+          "frame": 0,
+          "source": "slime-base-v1-source.png",
+          "sourceRect": [
+            0,
+            229,
+            245,
+            229
+          ],
+          "body": {
+            "left": 58,
+            "right": 223,
+            "top": 57,
+            "bottom": 217,
+            "artLeft": 57,
+            "artRight": 224,
+            "centerX": 141.5,
+            "headWidth": 139,
+            "bodyHeight": 161
+          },
+          "scale": 0.9559748427672956,
+          "offset": [
+            24.729559748427675,
+            64.55345911949686
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 1,
+          "source": "slime-base-v1-source.png",
+          "sourceRect": [
+            245,
+            229,
+            223,
+            229
+          ],
+          "body": {
+            "left": 33,
+            "right": 197,
+            "top": 58,
+            "bottom": 216,
+            "artLeft": 32,
+            "artRight": 197,
+            "centerX": 119,
+            "headWidth": 143,
+            "bodyHeight": 159
+          },
+          "scale": 0.9559748427672956,
+          "offset": [
+            46.23899371069183,
+            64.55345911949686
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 2,
+          "source": "slime-base-v1-source.png",
+          "sourceRect": [
+            468,
+            229,
+            221,
+            229
+          ],
+          "body": {
+            "left": 30,
+            "right": 190,
+            "top": 37,
+            "bottom": 189,
+            "artLeft": 24,
+            "artRight": 191,
+            "centerX": 114.5,
+            "headWidth": 137,
+            "bodyHeight": 153
+          },
+          "scale": 0.9559748427672956,
+          "offset": [
+            50.54088050314465,
+            64.55345911949685
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 3,
+          "source": "slime-base-v1-source.png",
+          "sourceRect": [
+            689,
+            229,
+            215,
+            229
+          ],
+          "body": {
+            "left": 30,
+            "right": 193,
+            "top": 28,
+            "bottom": 175,
+            "artLeft": 29,
+            "artRight": 194,
+            "centerX": 115.5,
+            "headWidth": 140,
+            "bodyHeight": 148
+          },
+          "scale": 0.9559748427672956,
+          "offset": [
+            49.58490566037736,
+            64.55345911949686
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 4,
+          "source": "slime-base-v1-source.png",
+          "sourceRect": [
+            904,
+            229,
+            233,
+            229
+          ],
+          "body": {
+            "left": 35,
+            "right": 199,
+            "top": 58,
+            "bottom": 216,
+            "artLeft": 19,
+            "artRight": 212,
+            "centerX": 116.5,
+            "headWidth": 144,
+            "bodyHeight": 159
+          },
+          "scale": 0.9559748427672956,
+          "offset": [
+            48.628930817610055,
+            64.55345911949686
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 5,
+          "source": "slime-base-v1-source.png",
+          "sourceRect": [
+            1137,
+            229,
+            237,
+            229
+          ],
+          "body": {
+            "left": 20,
+            "right": 189,
+            "top": 61,
+            "bottom": 216,
+            "artLeft": 19,
+            "artRight": 190,
+            "centerX": 106,
+            "headWidth": 142,
+            "bodyHeight": 156
+          },
+          "scale": 0.9559748427672956,
+          "offset": [
+            58.66666666666667,
+            64.55345911949686
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        }
+      ]
+    },
+    {
+      "name": "cry",
+      "row": 2,
+      "count": 6,
+      "sequence": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 6,
+      "loop": true,
+      "holdLast": false,
+      "frames": [
+        {
+          "frame": 0,
+          "source": "slime-base-v1-source.png",
+          "sourceRect": [
+            0,
+            458,
+            245,
+            229
+          ],
+          "body": {
+            "left": 58,
+            "right": 223,
+            "top": 57,
+            "bottom": 217,
+            "artLeft": 57,
+            "artRight": 224,
+            "centerX": 141.5,
+            "headWidth": 142,
+            "bodyHeight": 161
+          },
+          "scale": 0.95,
+          "offset": [
+            25.575000000000017,
+            65.85000000000002
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 1,
+          "source": "slime-base-v1-source.png",
+          "sourceRect": [
+            245,
+            458,
+            234,
+            229
+          ],
+          "body": {
+            "left": 32,
+            "right": 196,
+            "top": 57,
+            "bottom": 216,
+            "artLeft": 31,
+            "artRight": 217,
+            "centerX": 116,
+            "headWidth": 141,
+            "bodyHeight": 160
+          },
+          "scale": 0.95,
+          "offset": [
+            49.80000000000001,
+            66.80000000000001
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 2,
+          "source": "slime-base-v1-source.png",
+          "sourceRect": [
+            479,
+            458,
+            203,
+            229
+          ],
+          "body": {
+            "left": 20,
+            "right": 183,
+            "top": 57,
+            "bottom": 213,
+            "artLeft": 19,
+            "artRight": 184,
+            "centerX": 103.5,
+            "headWidth": 141,
+            "bodyHeight": 157
+          },
+          "scale": 0.95,
+          "offset": [
+            61.67500000000001,
+            69.65
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 3,
+          "source": "slime-base-v1-source.png",
+          "sourceRect": [
+            682,
+            458,
+            241,
+            229
+          ],
+          "body": {
+            "left": 19,
+            "right": 197,
+            "top": 56,
+            "bottom": 215,
+            "artLeft": 18,
+            "artRight": 224,
+            "centerX": 116.5,
+            "headWidth": 142,
+            "bodyHeight": 160
+          },
+          "scale": 0.95,
+          "offset": [
+            49.325,
+            67.75
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 4,
+          "source": "slime-base-v1-source.png",
+          "sourceRect": [
+            923,
+            458,
+            210,
+            229
+          ],
+          "body": {
+            "left": 16,
+            "right": 182,
+            "top": 60,
+            "bottom": 216,
+            "artLeft": 15,
+            "artRight": 183,
+            "centerX": 99.5,
+            "headWidth": 144,
+            "bodyHeight": 157
+          },
+          "scale": 0.95,
+          "offset": [
+            65.47500000000001,
+            66.80000000000001
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 5,
+          "source": "slime-base-v1-source.png",
+          "sourceRect": [
+            1133,
+            458,
+            241,
+            229
+          ],
+          "body": {
+            "left": 25,
+            "right": 189,
+            "top": 56,
+            "bottom": 216,
+            "artLeft": 25,
+            "artRight": 190,
+            "centerX": 108,
+            "headWidth": 139,
+            "bodyHeight": 161
+          },
+          "scale": 0.95,
+          "offset": [
+            57.400000000000006,
+            66.80000000000001
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        }
+      ]
+    },
+    {
+      "name": "walk",
+      "row": 3,
+      "count": 8,
+      "sequence": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 10,
+      "loop": true,
+      "holdLast": false,
+      "frames": [
+        {
+          "frame": 0,
+          "source": "slime-idle.png",
+          "sourceRect": [
+            0,
+            0,
+            320,
+            320
+          ],
+          "scale": 1,
+          "offset": [
+            0,
+            0
+          ],
+          "pivot": [
+            160,
+            272
+          ],
+          "body": {
+            "bottom": 272,
+            "centerX": 160
+          },
+          "rigPose": {
+            "near": {
+              "x": 0,
+              "y": 0
+            },
+            "far": {
+              "x": 0,
+              "y": 0
+            },
+            "bob": 0,
+            "hem": 0,
+            "squash": {
+              "x": 1,
+              "y": 1
+            }
+          }
+        },
+        {
+          "frame": 1,
+          "source": "slime-idle.png",
+          "sourceRect": [
+            0,
+            0,
+            320,
+            320
+          ],
+          "scale": 1,
+          "offset": [
+            0,
+            0
+          ],
+          "pivot": [
+            160,
+            272
+          ],
+          "body": {
+            "bottom": 272,
+            "centerX": 160
+          },
+          "rigPose": {
+            "near": {
+              "x": 0,
+              "y": 0
+            },
+            "far": {
+              "x": 0,
+              "y": 0
+            },
+            "bob": 0,
+            "hem": 0,
+            "squash": {
+              "x": 1.0247487373415292,
+              "y": 0.9758489701526893
+            }
+          }
+        },
+        {
+          "frame": 2,
+          "source": "slime-idle.png",
+          "sourceRect": [
+            0,
+            0,
+            320,
+            320
+          ],
+          "scale": 1,
+          "offset": [
+            0,
+            0
+          ],
+          "pivot": [
+            160,
+            272
+          ],
+          "body": {
+            "bottom": 272,
+            "centerX": 160
+          },
+          "rigPose": {
+            "near": {
+              "x": 0,
+              "y": 0
+            },
+            "far": {
+              "x": 0,
+              "y": 0
+            },
+            "bob": 0,
+            "hem": 0,
+            "squash": {
+              "x": 1.035,
+              "y": 0.9661835748792271
+            }
+          }
+        },
+        {
+          "frame": 3,
+          "source": "slime-idle.png",
+          "sourceRect": [
+            0,
+            0,
+            320,
+            320
+          ],
+          "scale": 1,
+          "offset": [
+            0,
+            0
+          ],
+          "pivot": [
+            160,
+            272
+          ],
+          "body": {
+            "bottom": 272,
+            "centerX": 160
+          },
+          "rigPose": {
+            "near": {
+              "x": 0,
+              "y": 0
+            },
+            "far": {
+              "x": 0,
+              "y": 0
+            },
+            "bob": 0,
+            "hem": 0,
+            "squash": {
+              "x": 1.0247487373415292,
+              "y": 0.9758489701526893
+            }
+          }
+        },
+        {
+          "frame": 4,
+          "source": "slime-idle.png",
+          "sourceRect": [
+            0,
+            0,
+            320,
+            320
+          ],
+          "scale": 1,
+          "offset": [
+            0,
+            0
+          ],
+          "pivot": [
+            160,
+            272
+          ],
+          "body": {
+            "bottom": 272,
+            "centerX": 160
+          },
+          "rigPose": {
+            "near": {
+              "x": 0,
+              "y": 0
+            },
+            "far": {
+              "x": 0,
+              "y": 0
+            },
+            "bob": 0,
+            "hem": 0,
+            "squash": {
+              "x": 1,
+              "y": 1
+            }
+          }
+        },
+        {
+          "frame": 5,
+          "source": "slime-idle.png",
+          "sourceRect": [
+            0,
+            0,
+            320,
+            320
+          ],
+          "scale": 1,
+          "offset": [
+            0,
+            0
+          ],
+          "pivot": [
+            160,
+            272
+          ],
+          "body": {
+            "bottom": 272,
+            "centerX": 160
+          },
+          "rigPose": {
+            "near": {
+              "x": 0,
+              "y": 0
+            },
+            "far": {
+              "x": 0,
+              "y": 0
+            },
+            "bob": 0,
+            "hem": 0,
+            "squash": {
+              "x": 0.9752512626584708,
+              "y": 1.0253767806196588
+            }
+          }
+        },
+        {
+          "frame": 6,
+          "source": "slime-idle.png",
+          "sourceRect": [
+            0,
+            0,
+            320,
+            320
+          ],
+          "scale": 1,
+          "offset": [
+            0,
+            0
+          ],
+          "pivot": [
+            160,
+            272
+          ],
+          "body": {
+            "bottom": 272,
+            "centerX": 160
+          },
+          "rigPose": {
+            "near": {
+              "x": 0,
+              "y": 0
+            },
+            "far": {
+              "x": 0,
+              "y": 0
+            },
+            "bob": 0,
+            "hem": 0,
+            "squash": {
+              "x": 0.965,
+              "y": 1.0362694300518136
+            }
+          }
+        },
+        {
+          "frame": 7,
+          "source": "slime-idle.png",
+          "sourceRect": [
+            0,
+            0,
+            320,
+            320
+          ],
+          "scale": 1,
+          "offset": [
+            0,
+            0
+          ],
+          "pivot": [
+            160,
+            272
+          ],
+          "body": {
+            "bottom": 272,
+            "centerX": 160
+          },
+          "rigPose": {
+            "near": {
+              "x": 0,
+              "y": 0
+            },
+            "far": {
+              "x": 0,
+              "y": 0
+            },
+            "bob": 0,
+            "hem": 0,
+            "squash": {
+              "x": 0.9752512626584708,
+              "y": 1.0253767806196588
+            }
+          }
+        }
+      ],
+      "implementation": "fixed-idle-rig",
+      "rig": {
+        "slither": true,
+        "squashAmount": 0.035
+      }
+    },
+    {
+      "name": "attack",
+      "row": 4,
+      "count": 6,
+      "sequence": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 8,
+      "loop": true,
+      "holdLast": false,
+      "frames": [
+        {
+          "frame": 0,
+          "source": "slime-base-v1-source.png",
+          "sourceRect": [
+            0,
+            687,
+            241,
+            229
+          ],
+          "body": {
+            "left": 54,
+            "right": 215,
+            "top": 51,
+            "bottom": 205,
+            "artLeft": 53,
+            "artRight": 216,
+            "centerX": 135.5,
+            "headWidth": 141,
+            "bodyHeight": 155
+          },
+          "scale": 1,
+          "offset": [
+            24.5,
+            67
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 1,
+          "source": "slime-base-v1-source.png",
+          "sourceRect": [
+            241,
+            687,
+            208,
+            229
+          ],
+          "body": {
+            "left": 28,
+            "right": 189,
+            "top": 53,
+            "bottom": 204,
+            "artLeft": 27,
+            "artRight": 196,
+            "centerX": 110,
+            "headWidth": 136,
+            "bodyHeight": 152
+          },
+          "scale": 1,
+          "offset": [
+            50,
+            68
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 2,
+          "source": "slime-base-v1-source.png",
+          "sourceRect": [
+            449,
+            687,
+            222,
+            229
+          ],
+          "body": {
+            "left": 37,
+            "right": 207,
+            "top": 56,
+            "bottom": 199,
+            "artLeft": 11,
+            "artRight": 208,
+            "centerX": 126,
+            "headWidth": 142,
+            "bodyHeight": 144
+          },
+          "scale": 1,
+          "offset": [
+            34,
+            73
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 3,
+          "source": "slime-base-v1-source.png",
+          "sourceRect": [
+            671,
+            687,
+            256,
+            229
+          ],
+          "body": {
+            "left": 14,
+            "right": 211,
+            "top": 66,
+            "bottom": 199,
+            "artLeft": 13,
+            "artRight": 243,
+            "centerX": 127,
+            "headWidth": 145,
+            "bodyHeight": 134
+          },
+          "scale": 1,
+          "offset": [
+            33,
+            73
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 4,
+          "source": "slime-base-v1-source.png",
+          "sourceRect": [
+            927,
+            687,
+            205,
+            229
+          ],
+          "body": {
+            "left": 12,
+            "right": 177,
+            "top": 53,
+            "bottom": 203,
+            "artLeft": 11,
+            "artRight": 178,
+            "centerX": 95.5,
+            "headWidth": 145,
+            "bodyHeight": 151
+          },
+          "scale": 1,
+          "offset": [
+            64.5,
+            69
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 5,
+          "source": "slime-base-v1-source.png",
+          "sourceRect": [
+            1132,
+            687,
+            242,
+            229
+          ],
+          "body": {
+            "left": 25,
+            "right": 188,
+            "top": 53,
+            "bottom": 206,
+            "artLeft": 24,
+            "artRight": 189,
+            "centerX": 106.5,
+            "headWidth": 143,
+            "bodyHeight": 154
+          },
+          "scale": 1,
+          "offset": [
+            53.5,
+            66
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        }
+      ]
+    },
+    {
+      "name": "jump",
+      "row": 5,
+      "count": 6,
+      "sequence": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 7,
+      "loop": true,
+      "holdLast": false,
+      "frames": [
+        {
+          "frame": 0,
+          "source": "slime-base-v1-source.png",
+          "sourceRect": [
+            0,
+            916,
+            243,
+            229
+          ],
+          "body": {
+            "left": 57,
+            "right": 219,
+            "top": 73,
+            "bottom": 207,
+            "artLeft": 57,
+            "artRight": 220,
+            "centerX": 137,
+            "headWidth": 135,
+            "bodyHeight": 135
+          },
+          "scale": 1.0482758620689656,
+          "offset": [
+            16.3862068965517,
+            55.00689655172411
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 1,
+          "source": "slime-base-v1-source.png",
+          "sourceRect": [
+            243,
+            916,
+            225,
+            229
+          ],
+          "body": {
+            "left": 38,
+            "right": 197,
+            "top": 46,
+            "bottom": 192,
+            "artLeft": 30,
+            "artRight": 197,
+            "centerX": 120.5,
+            "headWidth": 139,
+            "bodyHeight": 147
+          },
+          "scale": 1.0482758620689656,
+          "offset": [
+            33.68275862068964,
+            55.00689655172413
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 2,
+          "source": "slime-base-v1-source.png",
+          "sourceRect": [
+            468,
+            916,
+            219,
+            229
+          ],
+          "body": {
+            "left": 31,
+            "right": 191,
+            "top": 19,
+            "bottom": 163,
+            "artLeft": 30,
+            "artRight": 192,
+            "centerX": 115.5,
+            "headWidth": 138,
+            "bodyHeight": 145
+          },
+          "scale": 1.0482758620689656,
+          "offset": [
+            38.924137931034466,
+            55.006896551724104
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 3,
+          "source": "slime-base-v1-source.png",
+          "sourceRect": [
+            687,
+            916,
+            217,
+            229
+          ],
+          "body": {
+            "left": 28,
+            "right": 192,
+            "top": 10,
+            "bottom": 146,
+            "artLeft": 26,
+            "artRight": 193,
+            "centerX": 112.5,
+            "headWidth": 144,
+            "bodyHeight": 137
+          },
+          "scale": 1.0482758620689656,
+          "offset": [
+            42.06896551724137,
+            55.00689655172412
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 4,
+          "source": "slime-base-v1-source.png",
+          "sourceRect": [
+            904,
+            916,
+            221,
+            229
+          ],
+          "body": {
+            "left": 34,
+            "right": 196,
+            "top": 37,
+            "bottom": 185,
+            "artLeft": 23,
+            "artRight": 196,
+            "centerX": 115.5,
+            "headWidth": 140,
+            "bodyHeight": 149
+          },
+          "scale": 1.0482758620689656,
+          "offset": [
+            38.924137931034466,
+            55.006896551724125
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 5,
+          "source": "slime-base-v1-source.png",
+          "sourceRect": [
+            1125,
+            916,
+            249,
+            229
+          ],
+          "body": {
+            "left": 33,
+            "right": 198,
+            "top": 70,
+            "bottom": 207,
+            "artLeft": 16,
+            "artRight": 214,
+            "centerX": 114.5,
+            "headWidth": 141,
+            "bodyHeight": 138
+          },
+          "scale": 1.0482758620689656,
+          "offset": [
+            39.97241379310344,
+            55.00689655172411
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        }
+      ]
+    },
+    {
+      "name": "hit",
+      "row": 6,
+      "count": 8,
+      "sequence": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 12,
+      "loop": true,
+      "holdLast": false,
+      "frames": [
+        {
+          "frame": 0,
+          "source": "slime-combat-v3-source.png",
+          "sourceRect": [
+            0,
+            0,
+            325,
+            311
+          ],
+          "body": {
+            "left": 88,
+            "right": 281,
+            "top": 85,
+            "bottom": 277,
+            "artLeft": 88,
+            "artRight": 282,
+            "centerX": 187.5,
+            "headWidth": 160,
+            "bodyHeight": 193
+          },
+          "scale": 0.7875647668393783,
+          "offset": [
+            12.331606217616581,
+            53.84455958549222
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 1,
+          "source": "slime-combat-v3-source.png",
+          "sourceRect": [
+            325,
+            0,
+            313,
+            311
+          ],
+          "body": {
+            "left": 55,
+            "right": 256,
+            "top": 95,
+            "bottom": 276,
+            "artLeft": 54,
+            "artRight": 276,
+            "centerX": 160,
+            "headWidth": 167,
+            "bodyHeight": 182
+          },
+          "scale": 0.7875647668393783,
+          "offset": [
+            33.989637305699475,
+            54.6321243523316
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 2,
+          "source": "slime-combat-v3-source.png",
+          "sourceRect": [
+            638,
+            0,
+            291,
+            311
+          ],
+          "body": {
+            "left": 37,
+            "right": 257,
+            "top": 101,
+            "bottom": 277,
+            "artLeft": 36,
+            "artRight": 258,
+            "centerX": 155,
+            "headWidth": 179,
+            "bodyHeight": 177
+          },
+          "scale": 0.7875647668393783,
+          "offset": [
+            37.927461139896366,
+            53.84455958549222
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 3,
+          "source": "slime-combat-v3-source.png",
+          "sourceRect": [
+            929,
+            0,
+            336,
+            311
+          ],
+          "body": {
+            "left": 32,
+            "right": 279,
+            "top": 121,
+            "bottom": 277,
+            "artLeft": 31,
+            "artRight": 299,
+            "centerX": 176,
+            "headWidth": 182,
+            "bodyHeight": 157
+          },
+          "scale": 0.7875647668393783,
+          "offset": [
+            21.38860103626942,
+            53.84455958549222
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 4,
+          "source": "slime-combat-v3-source.png",
+          "sourceRect": [
+            0,
+            311,
+            328,
+            311
+          ],
+          "body": {
+            "left": 76,
+            "right": 287,
+            "top": 89,
+            "bottom": 267,
+            "artLeft": 76,
+            "artRight": 288,
+            "centerX": 190,
+            "headWidth": 171,
+            "bodyHeight": 179
+          },
+          "scale": 0.7875647668393783,
+          "offset": [
+            10.362694300518143,
+            61.720207253886
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 5,
+          "source": "slime-combat-v3-source.png",
+          "sourceRect": [
+            328,
+            311,
+            307,
+            311
+          ],
+          "body": {
+            "left": 57,
+            "right": 256,
+            "top": 87,
+            "bottom": 266,
+            "artLeft": 57,
+            "artRight": 257,
+            "centerX": 159,
+            "headWidth": 168,
+            "bodyHeight": 180
+          },
+          "scale": 0.7875647668393783,
+          "offset": [
+            34.777202072538856,
+            62.50777202072538
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 6,
+          "source": "slime-combat-v3-source.png",
+          "sourceRect": [
+            635,
+            311,
+            308,
+            311
+          ],
+          "body": {
+            "left": 51,
+            "right": 247,
+            "top": 82,
+            "bottom": 267,
+            "artLeft": 50,
+            "artRight": 248,
+            "centerX": 150.5,
+            "headWidth": 169,
+            "bodyHeight": 186
+          },
+          "scale": 0.7875647668393783,
+          "offset": [
+            41.471502590673566,
+            61.720207253886
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 7,
+          "source": "slime-combat-v3-source.png",
+          "sourceRect": [
+            943,
+            311,
+            322,
+            311
+          ],
+          "body": {
+            "left": 45,
+            "right": 241,
+            "top": 75,
+            "bottom": 267,
+            "artLeft": 44,
+            "artRight": 242,
+            "centerX": 145,
+            "headWidth": 166,
+            "bodyHeight": 193
+          },
+          "scale": 0.7875647668393783,
+          "offset": [
+            45.80310880829015,
+            61.720207253886
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        }
+      ]
+    },
+    {
+      "name": "death",
+      "row": 7,
+      "count": 8,
+      "sequence": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 8,
+      "loop": false,
+      "holdLast": true,
+      "frames": [
+        {
+          "frame": 0,
+          "source": "slime-combat-v3-source.png",
+          "sourceRect": [
+            0,
+            622,
+            325,
+            310
+          ],
+          "body": {
+            "left": 88,
+            "right": 281,
+            "top": 70,
+            "bottom": 261,
+            "artLeft": 88,
+            "artRight": 282,
+            "centerX": 186.5,
+            "headWidth": 162,
+            "bodyHeight": 192
+          },
+          "scale": 0.7916666666666666,
+          "offset": [
+            12.354166666666686,
+            65.375
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 1,
+          "source": "slime-combat-v3-source.png",
+          "sourceRect": [
+            325,
+            622,
+            313,
+            310
+          ],
+          "body": {
+            "left": 53,
+            "right": 255,
+            "top": 78,
+            "bottom": 260,
+            "artLeft": 51,
+            "artRight": 274,
+            "centerX": 155.5,
+            "headWidth": 171,
+            "bodyHeight": 183
+          },
+          "scale": 0.7916666666666666,
+          "offset": [
+            36.89583333333334,
+            66.16666666666669
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 2,
+          "source": "slime-combat-v3-source.png",
+          "sourceRect": [
+            638,
+            622,
+            291,
+            310
+          ],
+          "body": {
+            "left": 39,
+            "right": 250,
+            "top": 93,
+            "bottom": 263,
+            "artLeft": 38,
+            "artRight": 251,
+            "centerX": 144.5,
+            "headWidth": 181,
+            "bodyHeight": 171
+          },
+          "scale": 0.7916666666666666,
+          "offset": [
+            45.60416666666667,
+            63.791666666666686
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 3,
+          "source": "slime-combat-v3-source.png",
+          "sourceRect": [
+            929,
+            622,
+            336,
+            310
+          ],
+          "body": {
+            "left": 31,
+            "right": 277,
+            "top": 126,
+            "bottom": 265,
+            "artLeft": 30,
+            "artRight": 278,
+            "centerX": 165,
+            "headWidth": 188,
+            "bodyHeight": 140
+          },
+          "scale": 0.7916666666666666,
+          "offset": [
+            29.375,
+            62.20833333333334
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 4,
+          "source": "slime-combat-v3-source.png",
+          "sourceRect": [
+            0,
+            932,
+            326,
+            311
+          ],
+          "body": {
+            "left": 60,
+            "right": 293,
+            "top": 112,
+            "bottom": 252,
+            "artLeft": 59,
+            "artRight": 294,
+            "centerX": 186,
+            "headWidth": 179,
+            "bodyHeight": 141
+          },
+          "scale": 0.7916666666666666,
+          "offset": [
+            12.75,
+            72.5
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 5,
+          "source": "slime-combat-v3-source.png",
+          "sourceRect": [
+            326,
+            932,
+            297,
+            311
+          ],
+          "body": {
+            "left": 32,
+            "right": 265,
+            "top": 129,
+            "bottom": 252,
+            "artLeft": 30,
+            "artRight": 266,
+            "centerX": 158,
+            "headWidth": 175,
+            "bodyHeight": 124
+          },
+          "scale": 0.7916666666666666,
+          "offset": [
+            34.91666666666667,
+            72.5
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 6,
+          "source": "slime-combat-v3-source.png",
+          "sourceRect": [
+            623,
+            932,
+            309,
+            311
+          ],
+          "body": {
+            "left": 30,
+            "right": 280,
+            "top": 143,
+            "bottom": 252,
+            "artLeft": 29,
+            "artRight": 280,
+            "centerX": 165.5,
+            "headWidth": 180,
+            "bodyHeight": 110
+          },
+          "scale": 0.7916666666666666,
+          "offset": [
+            28.979166666666686,
+            72.5
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 7,
+          "source": "slime-combat-v3-source.png",
+          "sourceRect": [
+            932,
+            932,
+            333,
+            311
+          ],
+          "body": {
+            "left": 29,
+            "right": 276,
+            "top": 159,
+            "bottom": 252,
+            "artLeft": 28,
+            "artRight": 277,
+            "centerX": 160.5,
+            "headWidth": 184,
+            "bodyHeight": 94
+          },
+          "scale": 0.7916666666666666,
+          "offset": [
+            32.9375,
+            72.5
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        }
+      ]
+    }
+  ]
+}

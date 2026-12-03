@@ -1,0 +1,1868 @@
+{
+  "version": 4,
+  "character": "dragon",
+  "image": "dragon-atlas-v4.png",
+  "cell": 320,
+  "columns": 8,
+  "rows": 8,
+  "pivot": [
+    160,
+    272
+  ],
+  "minimumPadding": 16,
+  "animations": [
+    {
+      "name": "idle",
+      "row": 0,
+      "count": 6,
+      "sequence": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        4,
+        3,
+        2,
+        1
+      ],
+      "fps": 4,
+      "loop": true,
+      "holdLast": false,
+      "frames": [
+        {
+          "frame": 0,
+          "source": "dragon-sheet.png",
+          "sourceRect": [
+            0,
+            0,
+            214,
+            204
+          ],
+          "body": {
+            "left": 23,
+            "right": 190,
+            "top": 18,
+            "bottom": 190,
+            "artLeft": 23,
+            "artRight": 190,
+            "centerX": 123.5,
+            "headWidth": 122,
+            "bodyHeight": 173
+          },
+          "scale": 0.8685714285714285,
+          "offset": [
+            52.73142857142858,
+            106.97142857142859
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 1,
+          "source": "dragon-sheet.png",
+          "sourceRect": [
+            214,
+            0,
+            211,
+            204
+          ],
+          "body": {
+            "left": 22,
+            "right": 188,
+            "top": 16,
+            "bottom": 190,
+            "artLeft": 22,
+            "artRight": 188,
+            "centerX": 122,
+            "headWidth": 121,
+            "bodyHeight": 175
+          },
+          "scale": 0.8685714285714285,
+          "offset": [
+            54.034285714285716,
+            106.97142857142859
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 2,
+          "source": "dragon-sheet.png",
+          "sourceRect": [
+            425,
+            0,
+            211,
+            204
+          ],
+          "body": {
+            "left": 23,
+            "right": 189,
+            "top": 12,
+            "bottom": 190,
+            "artLeft": 22,
+            "artRight": 190,
+            "centerX": 123.5,
+            "headWidth": 120,
+            "bodyHeight": 179
+          },
+          "scale": 0.8685714285714285,
+          "offset": [
+            52.73142857142858,
+            106.97142857142859
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 3,
+          "source": "dragon-sheet.png",
+          "sourceRect": [
+            636,
+            0,
+            210,
+            204
+          ],
+          "body": {
+            "left": 24,
+            "right": 189,
+            "top": 11,
+            "bottom": 187,
+            "artLeft": 23,
+            "artRight": 190,
+            "centerX": 124,
+            "headWidth": 119,
+            "bodyHeight": 177
+          },
+          "scale": 0.8685714285714285,
+          "offset": [
+            52.29714285714286,
+            109.57714285714286
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 4,
+          "source": "dragon-sheet.png",
+          "sourceRect": [
+            846,
+            0,
+            209,
+            204
+          ],
+          "body": {
+            "left": 25,
+            "right": 190,
+            "top": 17,
+            "bottom": 191,
+            "artLeft": 25,
+            "artRight": 190,
+            "centerX": 124,
+            "headWidth": 119,
+            "bodyHeight": 175
+          },
+          "scale": 0.8685714285714285,
+          "offset": [
+            52.29714285714286,
+            106.10285714285715
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 5,
+          "source": "dragon-sheet.png",
+          "sourceRect": [
+            1055,
+            0,
+            192,
+            204
+          ],
+          "body": {
+            "left": 27,
+            "right": 191,
+            "top": 20,
+            "bottom": 190,
+            "artLeft": 27,
+            "artRight": 191,
+            "centerX": 125.5,
+            "headWidth": 119,
+            "bodyHeight": 171
+          },
+          "scale": 0.8685714285714285,
+          "offset": [
+            50.99428571428572,
+            106.97142857142859
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        }
+      ]
+    },
+    {
+      "name": "happy",
+      "row": 1,
+      "count": 6,
+      "sequence": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 8,
+      "loop": true,
+      "holdLast": false,
+      "frames": [
+        {
+          "frame": 0,
+          "source": "dragon-sheet.png",
+          "sourceRect": [
+            0,
+            204,
+            218,
+            228
+          ],
+          "body": {
+            "left": 22,
+            "right": 181,
+            "top": 37,
+            "bottom": 207,
+            "artLeft": 22,
+            "artRight": 205,
+            "centerX": 114.5,
+            "headWidth": 120,
+            "bodyHeight": 171
+          },
+          "scale": 0.8888888888888888,
+          "offset": [
+            58.22222222222223,
+            86.22222222222223
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 1,
+          "source": "dragon-sheet.png",
+          "sourceRect": [
+            218,
+            204,
+            210,
+            228
+          ],
+          "body": {
+            "left": 12,
+            "right": 169,
+            "top": 32,
+            "bottom": 205,
+            "artLeft": 11,
+            "artRight": 191,
+            "centerX": 104,
+            "headWidth": 120,
+            "bodyHeight": 174
+          },
+          "scale": 0.8888888888888888,
+          "offset": [
+            67.55555555555556,
+            86.22222222222224
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 2,
+          "source": "dragon-sheet.png",
+          "sourceRect": [
+            428,
+            204,
+            197,
+            228
+          ],
+          "body": {
+            "left": 17,
+            "right": 169,
+            "top": 22,
+            "bottom": 192,
+            "artLeft": 17,
+            "artRight": 170,
+            "centerX": 105,
+            "headWidth": 121,
+            "bodyHeight": 171
+          },
+          "scale": 0.8888888888888888,
+          "offset": [
+            66.66666666666667,
+            86.22222222222223
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 3,
+          "source": "dragon-sheet.png",
+          "sourceRect": [
+            625,
+            204,
+            223,
+            228
+          ],
+          "body": {
+            "left": 26,
+            "right": 182,
+            "top": 13,
+            "bottom": 168,
+            "artLeft": 25,
+            "artRight": 207,
+            "centerX": 115.5,
+            "headWidth": 123,
+            "bodyHeight": 156
+          },
+          "scale": 0.8888888888888888,
+          "offset": [
+            57.33333333333334,
+            86.22222222222224
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 4,
+          "source": "dragon-sheet.png",
+          "sourceRect": [
+            848,
+            204,
+            200,
+            228
+          ],
+          "body": {
+            "left": 14,
+            "right": 173,
+            "top": 39,
+            "bottom": 208,
+            "artLeft": 14,
+            "artRight": 174,
+            "centerX": 106,
+            "headWidth": 120,
+            "bodyHeight": 170
+          },
+          "scale": 0.8888888888888888,
+          "offset": [
+            65.77777777777779,
+            86.22222222222223
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 5,
+          "source": "dragon-sheet.png",
+          "sourceRect": [
+            1048,
+            204,
+            199,
+            228
+          ],
+          "body": {
+            "left": 28,
+            "right": 184,
+            "top": 40,
+            "bottom": 209,
+            "artLeft": 28,
+            "artRight": 184,
+            "centerX": 117,
+            "headWidth": 121,
+            "bodyHeight": 170
+          },
+          "scale": 0.8888888888888888,
+          "offset": [
+            56,
+            86.22222222222223
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        }
+      ]
+    },
+    {
+      "name": "cry",
+      "row": 2,
+      "count": 6,
+      "sequence": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 6,
+      "loop": true,
+      "holdLast": false,
+      "frames": [
+        {
+          "frame": 0,
+          "source": "dragon-sheet.png",
+          "sourceRect": [
+            0,
+            432,
+            209,
+            206
+          ],
+          "body": {
+            "left": 25,
+            "right": 184,
+            "top": 19,
+            "bottom": 191,
+            "artLeft": 25,
+            "artRight": 185,
+            "centerX": 115,
+            "headWidth": 125,
+            "bodyHeight": 173
+          },
+          "scale": 0.8837209302325582,
+          "offset": [
+            58.372093023255815,
+            103.2093023255814
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 1,
+          "source": "dragon-sheet.png",
+          "sourceRect": [
+            209,
+            432,
+            218,
+            206
+          ],
+          "body": {
+            "left": 24,
+            "right": 185,
+            "top": 20,
+            "bottom": 191,
+            "artLeft": 23,
+            "artRight": 202,
+            "centerX": 116.5,
+            "headWidth": 127,
+            "bodyHeight": 172
+          },
+          "scale": 0.8837209302325582,
+          "offset": [
+            57.04651162790698,
+            103.2093023255814
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 2,
+          "source": "dragon-sheet.png",
+          "sourceRect": [
+            427,
+            432,
+            205,
+            206
+          ],
+          "body": {
+            "left": 14,
+            "right": 182,
+            "top": 19,
+            "bottom": 190,
+            "artLeft": 14,
+            "artRight": 182,
+            "centerX": 108,
+            "headWidth": 126,
+            "bodyHeight": 172
+          },
+          "scale": 0.8837209302325582,
+          "offset": [
+            64.55813953488372,
+            104.09302325581396
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 3,
+          "source": "dragon-sheet.png",
+          "sourceRect": [
+            632,
+            432,
+            220,
+            206
+          ],
+          "body": {
+            "left": 23,
+            "right": 188,
+            "top": 20,
+            "bottom": 189,
+            "artLeft": 22,
+            "artRight": 206,
+            "centerX": 113,
+            "headWidth": 127,
+            "bodyHeight": 170
+          },
+          "scale": 0.8837209302325582,
+          "offset": [
+            60.13953488372093,
+            104.97674418604652
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 4,
+          "source": "dragon-sheet.png",
+          "sourceRect": [
+            852,
+            432,
+            198,
+            206
+          ],
+          "body": {
+            "left": 15,
+            "right": 174,
+            "top": 22,
+            "bottom": 190,
+            "artLeft": 15,
+            "artRight": 174,
+            "centerX": 104,
+            "headWidth": 125,
+            "bodyHeight": 169
+          },
+          "scale": 0.8837209302325582,
+          "offset": [
+            68.09302325581395,
+            104.09302325581396
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 5,
+          "source": "dragon-sheet.png",
+          "sourceRect": [
+            1050,
+            432,
+            197,
+            206
+          ],
+          "body": {
+            "left": 26,
+            "right": 186,
+            "top": 21,
+            "bottom": 190,
+            "artLeft": 25,
+            "artRight": 187,
+            "centerX": 117.5,
+            "headWidth": 125,
+            "bodyHeight": 170
+          },
+          "scale": 0.8837209302325582,
+          "offset": [
+            56.16279069767441,
+            104.09302325581396
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        }
+      ]
+    },
+    {
+      "name": "walk",
+      "row": 3,
+      "count": 8,
+      "sequence": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 10,
+      "loop": true,
+      "holdLast": false,
+      "frames": [
+        {
+          "frame": 0,
+          "source": "dragon-idle.png",
+          "sourceRect": [
+            0,
+            0,
+            320,
+            320
+          ],
+          "scale": 1,
+          "offset": [
+            0,
+            0
+          ],
+          "pivot": [
+            160,
+            272
+          ],
+          "body": {
+            "bottom": 272,
+            "centerX": 160
+          },
+          "rigPose": {
+            "near": {
+              "x": 4,
+              "y": 0,
+              "stance": true
+            },
+            "far": {
+              "x": -4,
+              "y": 0,
+              "stance": false
+            },
+            "bob": 0,
+            "hem": 0
+          }
+        },
+        {
+          "frame": 1,
+          "source": "dragon-idle.png",
+          "sourceRect": [
+            0,
+            0,
+            320,
+            320
+          ],
+          "scale": 1,
+          "offset": [
+            0,
+            0
+          ],
+          "pivot": [
+            160,
+            272
+          ],
+          "body": {
+            "bottom": 272,
+            "centerX": 160
+          },
+          "rigPose": {
+            "near": {
+              "x": 2,
+              "y": 0,
+              "stance": true
+            },
+            "far": {
+              "x": -2.8284271247461903,
+              "y": 1.7677669529663687,
+              "stance": false
+            },
+            "bob": 0.44999999999999996,
+            "hem": 0
+          }
+        },
+        {
+          "frame": 2,
+          "source": "dragon-idle.png",
+          "sourceRect": [
+            0,
+            0,
+            320,
+            320
+          ],
+          "scale": 1,
+          "offset": [
+            0,
+            0
+          ],
+          "pivot": [
+            160,
+            272
+          ],
+          "body": {
+            "bottom": 272,
+            "centerX": 160
+          },
+          "rigPose": {
+            "near": {
+              "x": 0,
+              "y": 0,
+              "stance": true
+            },
+            "far": {
+              "x": -2.4492935982947064e-16,
+              "y": 2.5,
+              "stance": false
+            },
+            "bob": 0.9,
+            "hem": 0
+          }
+        },
+        {
+          "frame": 3,
+          "source": "dragon-idle.png",
+          "sourceRect": [
+            0,
+            0,
+            320,
+            320
+          ],
+          "scale": 1,
+          "offset": [
+            0,
+            0
+          ],
+          "pivot": [
+            160,
+            272
+          ],
+          "body": {
+            "bottom": 272,
+            "centerX": 160
+          },
+          "rigPose": {
+            "near": {
+              "x": -2,
+              "y": 0,
+              "stance": true
+            },
+            "far": {
+              "x": 2.82842712474619,
+              "y": 1.7677669529663689,
+              "stance": false
+            },
+            "bob": 0.4500000000000001,
+            "hem": 0
+          }
+        },
+        {
+          "frame": 4,
+          "source": "dragon-idle.png",
+          "sourceRect": [
+            0,
+            0,
+            320,
+            320
+          ],
+          "scale": 1,
+          "offset": [
+            0,
+            0
+          ],
+          "pivot": [
+            160,
+            272
+          ],
+          "body": {
+            "bottom": 272,
+            "centerX": 160
+          },
+          "rigPose": {
+            "near": {
+              "x": -4,
+              "y": 0,
+              "stance": false
+            },
+            "far": {
+              "x": 4,
+              "y": 0,
+              "stance": true
+            },
+            "bob": 0,
+            "hem": 0
+          }
+        },
+        {
+          "frame": 5,
+          "source": "dragon-idle.png",
+          "sourceRect": [
+            0,
+            0,
+            320,
+            320
+          ],
+          "scale": 1,
+          "offset": [
+            0,
+            0
+          ],
+          "pivot": [
+            160,
+            272
+          ],
+          "body": {
+            "bottom": 272,
+            "centerX": 160
+          },
+          "rigPose": {
+            "near": {
+              "x": -2.8284271247461903,
+              "y": 1.7677669529663687,
+              "stance": false
+            },
+            "far": {
+              "x": 2,
+              "y": 0,
+              "stance": true
+            },
+            "bob": 0.44999999999999984,
+            "hem": 0
+          }
+        },
+        {
+          "frame": 6,
+          "source": "dragon-idle.png",
+          "sourceRect": [
+            0,
+            0,
+            320,
+            320
+          ],
+          "scale": 1,
+          "offset": [
+            0,
+            0
+          ],
+          "pivot": [
+            160,
+            272
+          ],
+          "body": {
+            "bottom": 272,
+            "centerX": 160
+          },
+          "rigPose": {
+            "near": {
+              "x": -2.4492935982947064e-16,
+              "y": 2.5,
+              "stance": false
+            },
+            "far": {
+              "x": 0,
+              "y": 0,
+              "stance": true
+            },
+            "bob": 0.9,
+            "hem": 0
+          }
+        },
+        {
+          "frame": 7,
+          "source": "dragon-idle.png",
+          "sourceRect": [
+            0,
+            0,
+            320,
+            320
+          ],
+          "scale": 1,
+          "offset": [
+            0,
+            0
+          ],
+          "pivot": [
+            160,
+            272
+          ],
+          "body": {
+            "bottom": 272,
+            "centerX": 160
+          },
+          "rigPose": {
+            "near": {
+              "x": 2.82842712474619,
+              "y": 1.7677669529663689,
+              "stance": false
+            },
+            "far": {
+              "x": -2,
+              "y": 0,
+              "stance": true
+            },
+            "bob": 0.45000000000000023,
+            "hem": 0
+          }
+        }
+      ],
+      "implementation": "fixed-idle-rig",
+      "rig": {
+        "near": {
+          "bounds": [
+            121,
+            159
+          ],
+          "hip": 247,
+          "ankle": 258,
+          "stride": 4,
+          "lift": 2.5
+        },
+        "far": {
+          "bounds": [
+            159,
+            197
+          ],
+          "hip": 255,
+          "ankle": 263,
+          "stride": 4,
+          "lift": 2.5
+        }
+      }
+    },
+    {
+      "name": "attack",
+      "row": 4,
+      "count": 6,
+      "sequence": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 8,
+      "loop": true,
+      "holdLast": false,
+      "frames": [
+        {
+          "frame": 0,
+          "source": "dragon-sheet.png",
+          "sourceRect": [
+            0,
+            844,
+            197,
+            194
+          ],
+          "body": {
+            "left": 12,
+            "right": 173,
+            "top": 21,
+            "bottom": 181,
+            "artLeft": 12,
+            "artRight": 174,
+            "centerX": 105,
+            "headWidth": 124,
+            "bodyHeight": 161
+          },
+          "scale": 0.9440993788819876,
+          "offset": [
+            60.8695652173913,
+            101.11801242236024
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 1,
+          "source": "dragon-sheet.png",
+          "sourceRect": [
+            197,
+            844,
+            213,
+            194
+          ],
+          "body": {
+            "left": 22,
+            "right": 185,
+            "top": 21,
+            "bottom": 181,
+            "artLeft": 21,
+            "artRight": 200,
+            "centerX": 117.5,
+            "headWidth": 123,
+            "bodyHeight": 161
+          },
+          "scale": 0.9440993788819876,
+          "offset": [
+            49.068322981366464,
+            101.11801242236024
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 2,
+          "source": "dragon-sheet.png",
+          "sourceRect": [
+            410,
+            844,
+            208,
+            194
+          ],
+          "body": {
+            "left": 12,
+            "right": 195,
+            "top": 22,
+            "bottom": 179,
+            "artLeft": 12,
+            "artRight": 196,
+            "centerX": 106,
+            "headWidth": 122,
+            "bodyHeight": 158
+          },
+          "scale": 0.9440993788819876,
+          "offset": [
+            59.92546583850931,
+            103.00621118012421
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 3,
+          "source": "dragon-sheet.png",
+          "sourceRect": [
+            618,
+            844,
+            228,
+            194
+          ],
+          "body": {
+            "left": 10,
+            "right": 219,
+            "top": 22,
+            "bottom": 179,
+            "artLeft": 10,
+            "artRight": 227,
+            "centerX": 98,
+            "headWidth": 122,
+            "bodyHeight": 158
+          },
+          "scale": 0.9440993788819876,
+          "offset": [
+            67.47826086956522,
+            103.00621118012421
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 4,
+          "source": "dragon-sheet.png",
+          "sourceRect": [
+            846,
+            844,
+            213,
+            194
+          ],
+          "body": {
+            "left": 1,
+            "right": 158,
+            "top": 22,
+            "bottom": 180,
+            "artLeft": 1,
+            "artRight": 199,
+            "centerX": 92,
+            "headWidth": 121,
+            "bodyHeight": 159
+          },
+          "scale": 0.9440993788819876,
+          "offset": [
+            73.14285714285714,
+            102.06211180124222
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 5,
+          "source": "dragon-sheet.png",
+          "sourceRect": [
+            1059,
+            844,
+            188,
+            194
+          ],
+          "body": {
+            "left": 13,
+            "right": 170,
+            "top": 20,
+            "bottom": 181,
+            "artLeft": 12,
+            "artRight": 171,
+            "centerX": 102.5,
+            "headWidth": 126,
+            "bodyHeight": 162
+          },
+          "scale": 0.9440993788819876,
+          "offset": [
+            63.22981366459628,
+            101.11801242236024
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        }
+      ]
+    },
+    {
+      "name": "jump",
+      "row": 5,
+      "count": 6,
+      "sequence": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 7,
+      "loop": true,
+      "holdLast": false,
+      "frames": [
+        {
+          "frame": 0,
+          "source": "dragon-sheet.png",
+          "sourceRect": [
+            0,
+            1038,
+            204,
+            223
+          ],
+          "body": {
+            "left": 14,
+            "right": 181,
+            "top": 61,
+            "bottom": 211,
+            "artLeft": 14,
+            "artRight": 182,
+            "centerX": 116.5,
+            "headWidth": 123,
+            "bodyHeight": 151
+          },
+          "scale": 1.0066225165562914,
+          "offset": [
+            42.72847682119205,
+            59.6026490066225
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 1,
+          "source": "dragon-sheet.png",
+          "sourceRect": [
+            204,
+            1038,
+            209,
+            223
+          ],
+          "body": {
+            "left": 21,
+            "right": 184,
+            "top": 43,
+            "bottom": 199,
+            "artLeft": 20,
+            "artRight": 185,
+            "centerX": 121.5,
+            "headWidth": 119,
+            "bodyHeight": 157
+          },
+          "scale": 1.0066225165562914,
+          "offset": [
+            37.69536423841059,
+            59.6026490066225
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 2,
+          "source": "dragon-sheet.png",
+          "sourceRect": [
+            413,
+            1038,
+            211,
+            223
+          ],
+          "body": {
+            "left": 23,
+            "right": 181,
+            "top": 21,
+            "bottom": 170,
+            "artLeft": 22,
+            "artRight": 182,
+            "centerX": 118,
+            "headWidth": 118,
+            "bodyHeight": 150
+          },
+          "scale": 1.0066225165562914,
+          "offset": [
+            41.21854304635761,
+            59.60264900662252
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 3,
+          "source": "dragon-sheet.png",
+          "sourceRect": [
+            624,
+            1038,
+            204,
+            223
+          ],
+          "body": {
+            "left": 28,
+            "right": 176,
+            "top": 12,
+            "bottom": 154,
+            "artLeft": 27,
+            "artRight": 177,
+            "centerX": 115.5,
+            "headWidth": 117,
+            "bodyHeight": 143
+          },
+          "scale": 1.0066225165562914,
+          "offset": [
+            43.73509933774834,
+            59.602649006622514
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 4,
+          "source": "dragon-sheet.png",
+          "sourceRect": [
+            828,
+            1038,
+            211,
+            223
+          ],
+          "body": {
+            "left": 27,
+            "right": 188,
+            "top": 37,
+            "bottom": 186,
+            "artLeft": 26,
+            "artRight": 189,
+            "centerX": 123.5,
+            "headWidth": 118,
+            "bodyHeight": 150
+          },
+          "scale": 1.0066225165562914,
+          "offset": [
+            35.68211920529801,
+            59.60264900662252
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 5,
+          "source": "dragon-sheet.png",
+          "sourceRect": [
+            1039,
+            1038,
+            208,
+            223
+          ],
+          "body": {
+            "left": 21,
+            "right": 183,
+            "top": 61,
+            "bottom": 211,
+            "artLeft": 20,
+            "artRight": 185,
+            "centerX": 116,
+            "headWidth": 126,
+            "bodyHeight": 151
+          },
+          "scale": 1.0066225165562914,
+          "offset": [
+            43.23178807947019,
+            59.6026490066225
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        }
+      ]
+    },
+    {
+      "name": "hit",
+      "row": 6,
+      "count": 8,
+      "sequence": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 12,
+      "loop": true,
+      "holdLast": false,
+      "frames": [
+        {
+          "frame": 0,
+          "source": "dragon-combat-v3-source.png",
+          "sourceRect": [
+            0,
+            0,
+            309,
+            315
+          ],
+          "body": {
+            "left": 56,
+            "right": 261,
+            "top": 66,
+            "bottom": 286,
+            "artLeft": 56,
+            "artRight": 262,
+            "centerX": 175.5,
+            "headWidth": 155,
+            "bodyHeight": 221
+          },
+          "scale": 0.6877828054298643,
+          "offset": [
+            39.294117647058826,
+            75.29411764705881
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 1,
+          "source": "dragon-combat-v3-source.png",
+          "sourceRect": [
+            309,
+            0,
+            313,
+            315
+          ],
+          "body": {
+            "left": 46,
+            "right": 236,
+            "top": 66,
+            "bottom": 286,
+            "artLeft": 45,
+            "artRight": 265,
+            "centerX": 152,
+            "headWidth": 152,
+            "bodyHeight": 221
+          },
+          "scale": 0.6877828054298643,
+          "offset": [
+            55.457013574660635,
+            75.29411764705881
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 2,
+          "source": "dragon-combat-v3-source.png",
+          "sourceRect": [
+            622,
+            0,
+            309,
+            315
+          ],
+          "body": {
+            "left": 47,
+            "right": 243,
+            "top": 59,
+            "bottom": 278,
+            "artLeft": 47,
+            "artRight": 244,
+            "centerX": 143.5,
+            "headWidth": 160,
+            "bodyHeight": 220
+          },
+          "scale": 0.6877828054298643,
+          "offset": [
+            61.303167420814475,
+            80.79638009049773
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 3,
+          "source": "dragon-combat-v3-source.png",
+          "sourceRect": [
+            931,
+            0,
+            316,
+            315
+          ],
+          "body": {
+            "left": 46,
+            "right": 243,
+            "top": 43,
+            "bottom": 257,
+            "artLeft": 45,
+            "artRight": 244,
+            "centerX": 141.5,
+            "headWidth": 161,
+            "bodyHeight": 215
+          },
+          "scale": 0.6877828054298643,
+          "offset": [
+            62.67873303167421,
+            95.23981900452489
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 4,
+          "source": "dragon-combat-v3-source.png",
+          "sourceRect": [
+            0,
+            315,
+            311,
+            316
+          ],
+          "body": {
+            "left": 70,
+            "right": 254,
+            "top": 46,
+            "bottom": 263,
+            "artLeft": 70,
+            "artRight": 263,
+            "centerX": 169,
+            "headWidth": 157,
+            "bodyHeight": 218
+          },
+          "scale": 0.6877828054298643,
+          "offset": [
+            43.76470588235294,
+            91.11312217194569
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 5,
+          "source": "dragon-combat-v3-source.png",
+          "sourceRect": [
+            311,
+            315,
+            312,
+            316
+          ],
+          "body": {
+            "left": 48,
+            "right": 243,
+            "top": 47,
+            "bottom": 264,
+            "artLeft": 47,
+            "artRight": 268,
+            "centerX": 159.5,
+            "headWidth": 153,
+            "bodyHeight": 218
+          },
+          "scale": 0.6877828054298643,
+          "offset": [
+            50.29864253393666,
+            90.42533936651583
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 6,
+          "source": "dragon-combat-v3-source.png",
+          "sourceRect": [
+            623,
+            315,
+            306,
+            316
+          ],
+          "body": {
+            "left": 43,
+            "right": 237,
+            "top": 45,
+            "bottom": 263,
+            "artLeft": 42,
+            "artRight": 238,
+            "centerX": 153,
+            "headWidth": 155,
+            "bodyHeight": 219
+          },
+          "scale": 0.6877828054298643,
+          "offset": [
+            54.769230769230774,
+            91.11312217194569
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 7,
+          "source": "dragon-combat-v3-source.png",
+          "sourceRect": [
+            929,
+            315,
+            318,
+            316
+          ],
+          "body": {
+            "left": 45,
+            "right": 242,
+            "top": 46,
+            "bottom": 264,
+            "artLeft": 44,
+            "artRight": 243,
+            "centerX": 158,
+            "headWidth": 154,
+            "bodyHeight": 219
+          },
+          "scale": 0.6877828054298643,
+          "offset": [
+            51.33031674208145,
+            90.42533936651583
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        }
+      ]
+    },
+    {
+      "name": "death",
+      "row": 7,
+      "count": 8,
+      "sequence": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 8,
+      "loop": false,
+      "holdLast": true,
+      "frames": [
+        {
+          "frame": 0,
+          "source": "dragon-combat-v3-source.png",
+          "sourceRect": [
+            0,
+            631,
+            310,
+            315
+          ],
+          "body": {
+            "left": 56,
+            "right": 261,
+            "top": 43,
+            "bottom": 266,
+            "artLeft": 56,
+            "artRight": 261,
+            "centerX": 173.5,
+            "headWidth": 158,
+            "bodyHeight": 224
+          },
+          "scale": 0.6785714285714286,
+          "offset": [
+            42.26785714285714,
+            91.5
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 1,
+          "source": "dragon-combat-v3-source.png",
+          "sourceRect": [
+            310,
+            631,
+            314,
+            315
+          ],
+          "body": {
+            "left": 48,
+            "right": 247,
+            "top": 43,
+            "bottom": 267,
+            "artLeft": 47,
+            "artRight": 277,
+            "centerX": 163,
+            "headWidth": 157,
+            "bodyHeight": 225
+          },
+          "scale": 0.6785714285714286,
+          "offset": [
+            49.39285714285714,
+            90.82142857142856
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 2,
+          "source": "dragon-combat-v3-source.png",
+          "sourceRect": [
+            624,
+            631,
+            298,
+            315
+          ],
+          "body": {
+            "left": 36,
+            "right": 242,
+            "top": 51,
+            "bottom": 268,
+            "artLeft": 35,
+            "artRight": 242,
+            "centerX": 153.5,
+            "headWidth": 155,
+            "bodyHeight": 218
+          },
+          "scale": 0.6785714285714286,
+          "offset": [
+            55.83928571428571,
+            90.14285714285714
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 3,
+          "source": "dragon-combat-v3-source.png",
+          "sourceRect": [
+            922,
+            631,
+            325,
+            315
+          ],
+          "body": {
+            "left": 58,
+            "right": 272,
+            "top": 77,
+            "bottom": 266,
+            "artLeft": 36,
+            "artRight": 273,
+            "centerX": 186.5,
+            "headWidth": 146,
+            "bodyHeight": 190
+          },
+          "scale": 0.6785714285714286,
+          "offset": [
+            33.44642857142857,
+            91.5
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 4,
+          "source": "dragon-combat-v3-source.png",
+          "sourceRect": [
+            0,
+            946,
+            319,
+            315
+          ],
+          "body": {
+            "left": 57,
+            "right": 285,
+            "top": 80,
+            "bottom": 252,
+            "artLeft": 57,
+            "artRight": 286,
+            "centerX": 200.5,
+            "headWidth": 149,
+            "bodyHeight": 173
+          },
+          "scale": 0.6785714285714286,
+          "offset": [
+            23.946428571428555,
+            101
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 5,
+          "source": "dragon-combat-v3-source.png",
+          "sourceRect": [
+            319,
+            946,
+            299,
+            315
+          ],
+          "body": {
+            "left": 32,
+            "right": 265,
+            "top": 94,
+            "bottom": 253,
+            "artLeft": 31,
+            "artRight": 266,
+            "centerX": 170,
+            "headWidth": 183,
+            "bodyHeight": 160
+          },
+          "scale": 0.6785714285714286,
+          "offset": [
+            44.64285714285714,
+            100.32142857142856
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 6,
+          "source": "dragon-combat-v3-source.png",
+          "sourceRect": [
+            618,
+            946,
+            306,
+            315
+          ],
+          "body": {
+            "left": 32,
+            "right": 271,
+            "top": 102,
+            "bottom": 253,
+            "artLeft": 31,
+            "artRight": 271,
+            "centerX": 168,
+            "headWidth": 193,
+            "bodyHeight": 152
+          },
+          "scale": 0.6785714285714286,
+          "offset": [
+            46,
+            100.32142857142856
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 7,
+          "source": "dragon-combat-v3-source.png",
+          "sourceRect": [
+            924,
+            946,
+            323,
+            315
+          ],
+          "body": {
+            "left": 33,
+            "right": 275,
+            "top": 108,
+            "bottom": 253,
+            "artLeft": 33,
+            "artRight": 276,
+            "centerX": 166.5,
+            "headWidth": 202,
+            "bodyHeight": 146
+          },
+          "scale": 0.6785714285714286,
+          "offset": [
+            47.01785714285714,
+            100.32142857142856
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1874 @@
+{
+  "version": 4,
+  "character": "turtle",
+  "image": "turtle-atlas-v4.png",
+  "cell": 320,
+  "columns": 8,
+  "rows": 8,
+  "pivot": [
+    160,
+    272
+  ],
+  "minimumPadding": 16,
+  "animations": [
+    {
+      "name": "idle",
+      "row": 0,
+      "count": 6,
+      "sequence": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        4,
+        3,
+        2,
+        1
+      ],
+      "fps": 4,
+      "loop": true,
+      "holdLast": false,
+      "frames": [
+        {
+          "frame": 0,
+          "source": "turtle-base-v1-source.png",
+          "sourceRect": [
+            0,
+            0,
+            220,
+            252
+          ],
+          "body": {
+            "left": 45,
+            "right": 197,
+            "top": 73,
+            "bottom": 245,
+            "artLeft": 44,
+            "artRight": 197,
+            "centerX": 123,
+            "headWidth": 145,
+            "bodyHeight": 173
+          },
+          "scale": 0.8306010928961749,
+          "offset": [
+            57.83606557377048,
+            68.50273224043715
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 1,
+          "source": "turtle-base-v1-source.png",
+          "sourceRect": [
+            220,
+            0,
+            203,
+            252
+          ],
+          "body": {
+            "left": 26,
+            "right": 179,
+            "top": 67,
+            "bottom": 245,
+            "artLeft": 25,
+            "artRight": 179,
+            "centerX": 105.5,
+            "headWidth": 145,
+            "bodyHeight": 179
+          },
+          "scale": 0.8306010928961749,
+          "offset": [
+            72.37158469945355,
+            68.50273224043715
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 2,
+          "source": "turtle-base-v1-source.png",
+          "sourceRect": [
+            423,
+            0,
+            203,
+            252
+          ],
+          "body": {
+            "left": 24,
+            "right": 178,
+            "top": 61,
+            "bottom": 245,
+            "artLeft": 23,
+            "artRight": 179,
+            "centerX": 104,
+            "headWidth": 146,
+            "bodyHeight": 185
+          },
+          "scale": 0.8306010928961749,
+          "offset": [
+            73.61748633879782,
+            68.50273224043715
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 3,
+          "source": "turtle-base-v1-source.png",
+          "sourceRect": [
+            626,
+            0,
+            199,
+            252
+          ],
+          "body": {
+            "left": 23,
+            "right": 174,
+            "top": 57,
+            "bottom": 242,
+            "artLeft": 22,
+            "artRight": 174,
+            "centerX": 100,
+            "headWidth": 145,
+            "bodyHeight": 186
+          },
+          "scale": 0.8306010928961749,
+          "offset": [
+            76.93989071038251,
+            70.99453551912566
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 4,
+          "source": "turtle-base-v1-source.png",
+          "sourceRect": [
+            825,
+            0,
+            203,
+            252
+          ],
+          "body": {
+            "left": 23,
+            "right": 177,
+            "top": 63,
+            "bottom": 245,
+            "artLeft": 23,
+            "artRight": 178,
+            "centerX": 102.5,
+            "headWidth": 146,
+            "bodyHeight": 183
+          },
+          "scale": 0.8306010928961749,
+          "offset": [
+            74.86338797814207,
+            68.50273224043715
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 5,
+          "source": "turtle-base-v1-source.png",
+          "sourceRect": [
+            1028,
+            0,
+            219,
+            252
+          ],
+          "body": {
+            "left": 22,
+            "right": 179,
+            "top": 71,
+            "bottom": 245,
+            "artLeft": 22,
+            "artRight": 179,
+            "centerX": 102.5,
+            "headWidth": 149,
+            "bodyHeight": 175
+          },
+          "scale": 0.8306010928961749,
+          "offset": [
+            74.86338797814207,
+            68.50273224043715
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        }
+      ]
+    },
+    {
+      "name": "happy",
+      "row": 1,
+      "count": 6,
+      "sequence": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 8,
+      "loop": true,
+      "holdLast": false,
+      "frames": [
+        {
+          "frame": 0,
+          "source": "turtle-base-v1-source.png",
+          "sourceRect": [
+            0,
+            252,
+            227,
+            252
+          ],
+          "body": {
+            "left": 43,
+            "right": 190,
+            "top": 71,
+            "bottom": 242,
+            "artLeft": 42,
+            "artRight": 211,
+            "centerX": 115.5,
+            "headWidth": 146,
+            "bodyHeight": 172
+          },
+          "scale": 0.8636363636363636,
+          "offset": [
+            60.25,
+            62.13636363636363
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 1,
+          "source": "turtle-base-v1-source.png",
+          "sourceRect": [
+            227,
+            252,
+            199,
+            252
+          ],
+          "body": {
+            "left": 16,
+            "right": 162,
+            "top": 66,
+            "bottom": 241,
+            "artLeft": 16,
+            "artRight": 186,
+            "centerX": 90.5,
+            "headWidth": 141,
+            "bodyHeight": 176
+          },
+          "scale": 0.8636363636363636,
+          "offset": [
+            81.8409090909091,
+            62.13636363636365
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 2,
+          "source": "turtle-base-v1-source.png",
+          "sourceRect": [
+            426,
+            252,
+            195,
+            252
+          ],
+          "body": {
+            "left": 19,
+            "right": 169,
+            "top": 48,
+            "bottom": 223,
+            "artLeft": 11,
+            "artRight": 170,
+            "centerX": 94.5,
+            "headWidth": 145,
+            "bodyHeight": 176
+          },
+          "scale": 0.8636363636363636,
+          "offset": [
+            78.38636363636364,
+            62.13636363636363
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 3,
+          "source": "turtle-base-v1-source.png",
+          "sourceRect": [
+            621,
+            252,
+            213,
+            252
+          ],
+          "body": {
+            "left": 24,
+            "right": 171,
+            "top": 43,
+            "bottom": 200,
+            "artLeft": 23,
+            "artRight": 201,
+            "centerX": 97,
+            "headWidth": 143,
+            "bodyHeight": 158
+          },
+          "scale": 0.8636363636363636,
+          "offset": [
+            76.22727272727272,
+            62.13636363636364
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 4,
+          "source": "turtle-base-v1-source.png",
+          "sourceRect": [
+            834,
+            252,
+            197,
+            252
+          ],
+          "body": {
+            "left": 13,
+            "right": 166,
+            "top": 66,
+            "bottom": 242,
+            "artLeft": 11,
+            "artRight": 166,
+            "centerX": 91,
+            "headWidth": 146,
+            "bodyHeight": 177
+          },
+          "scale": 0.8636363636363636,
+          "offset": [
+            81.4090909090909,
+            62.13636363636363
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 5,
+          "source": "turtle-base-v1-source.png",
+          "sourceRect": [
+            1031,
+            252,
+            216,
+            252
+          ],
+          "body": {
+            "left": 26,
+            "right": 177,
+            "top": 70,
+            "bottom": 243,
+            "artLeft": 25,
+            "artRight": 178,
+            "centerX": 102,
+            "headWidth": 148,
+            "bodyHeight": 174
+          },
+          "scale": 0.8636363636363636,
+          "offset": [
+            71.9090909090909,
+            62.136363636363626
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        }
+      ]
+    },
+    {
+      "name": "cry",
+      "row": 2,
+      "count": 6,
+      "sequence": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 6,
+      "loop": true,
+      "holdLast": false,
+      "frames": [
+        {
+          "frame": 0,
+          "source": "turtle-base-v1-source.png",
+          "sourceRect": [
+            0,
+            504,
+            219,
+            253
+          ],
+          "body": {
+            "left": 42,
+            "right": 194,
+            "top": 50,
+            "bottom": 228,
+            "artLeft": 41,
+            "artRight": 195,
+            "centerX": 118,
+            "headWidth": 149,
+            "bodyHeight": 179
+          },
+          "scale": 0.8539325842696629,
+          "offset": [
+            59.235955056179776,
+            77.30337078651687
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 1,
+          "source": "turtle-base-v1-source.png",
+          "sourceRect": [
+            219,
+            504,
+            214,
+            253
+          ],
+          "body": {
+            "left": 26,
+            "right": 178,
+            "top": 52,
+            "bottom": 227,
+            "artLeft": 26,
+            "artRight": 200,
+            "centerX": 102,
+            "headWidth": 149,
+            "bodyHeight": 176
+          },
+          "scale": 0.8539325842696629,
+          "offset": [
+            72.89887640449439,
+            78.15730337078654
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 2,
+          "source": "turtle-base-v1-source.png",
+          "sourceRect": [
+            433,
+            504,
+            187,
+            253
+          ],
+          "body": {
+            "left": 14,
+            "right": 172,
+            "top": 49,
+            "bottom": 226,
+            "artLeft": 13,
+            "artRight": 172,
+            "centerX": 92,
+            "headWidth": 149,
+            "bodyHeight": 178
+          },
+          "scale": 0.8539325842696629,
+          "offset": [
+            81.43820224719101,
+            79.01123595505618
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 3,
+          "source": "turtle-base-v1-source.png",
+          "sourceRect": [
+            620,
+            504,
+            219,
+            253
+          ],
+          "body": {
+            "left": 14,
+            "right": 187,
+            "top": 48,
+            "bottom": 225,
+            "artLeft": 13,
+            "artRight": 208,
+            "centerX": 105,
+            "headWidth": 151,
+            "bodyHeight": 178
+          },
+          "scale": 0.8539325842696629,
+          "offset": [
+            70.3370786516854,
+            79.86516853932585
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 4,
+          "source": "turtle-base-v1-source.png",
+          "sourceRect": [
+            839,
+            504,
+            194,
+            253
+          ],
+          "body": {
+            "left": 9,
+            "right": 169,
+            "top": 55,
+            "bottom": 229,
+            "artLeft": 9,
+            "artRight": 170,
+            "centerX": 90.5,
+            "headWidth": 152,
+            "bodyHeight": 175
+          },
+          "scale": 0.8539325842696629,
+          "offset": [
+            82.71910112359551,
+            76.4494382022472
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 5,
+          "source": "turtle-base-v1-source.png",
+          "sourceRect": [
+            1033,
+            504,
+            214,
+            253
+          ],
+          "body": {
+            "left": 24,
+            "right": 180,
+            "top": 55,
+            "bottom": 229,
+            "artLeft": 23,
+            "artRight": 181,
+            "centerX": 102,
+            "headWidth": 154,
+            "bodyHeight": 175
+          },
+          "scale": 0.8539325842696629,
+          "offset": [
+            72.89887640449439,
+            76.4494382022472
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        }
+      ]
+    },
+    {
+      "name": "walk",
+      "row": 3,
+      "count": 8,
+      "sequence": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 10,
+      "loop": true,
+      "holdLast": false,
+      "frames": [
+        {
+          "frame": 0,
+          "source": "turtle-idle.png",
+          "sourceRect": [
+            0,
+            0,
+            320,
+            320
+          ],
+          "scale": 1,
+          "offset": [
+            0,
+            0
+          ],
+          "pivot": [
+            160,
+            272
+          ],
+          "body": {
+            "bottom": 272,
+            "centerX": 160
+          },
+          "rigPose": {
+            "near": {
+              "x": 3.5,
+              "y": 0,
+              "stance": true
+            },
+            "far": {
+              "x": -3.5,
+              "y": 0,
+              "stance": false
+            },
+            "bob": 0,
+            "hem": 0
+          }
+        },
+        {
+          "frame": 1,
+          "source": "turtle-idle.png",
+          "sourceRect": [
+            0,
+            0,
+            320,
+            320
+          ],
+          "scale": 1,
+          "offset": [
+            0,
+            0
+          ],
+          "pivot": [
+            160,
+            272
+          ],
+          "body": {
+            "bottom": 272,
+            "centerX": 160
+          },
+          "rigPose": {
+            "near": {
+              "x": 1.75,
+              "y": 0,
+              "stance": true
+            },
+            "far": {
+              "x": -2.4748737341529163,
+              "y": 1.7677669529663687,
+              "stance": false
+            },
+            "bob": 0.44999999999999996,
+            "hem": 0
+          }
+        },
+        {
+          "frame": 2,
+          "source": "turtle-idle.png",
+          "sourceRect": [
+            0,
+            0,
+            320,
+            320
+          ],
+          "scale": 1,
+          "offset": [
+            0,
+            0
+          ],
+          "pivot": [
+            160,
+            272
+          ],
+          "body": {
+            "bottom": 272,
+            "centerX": 160
+          },
+          "rigPose": {
+            "near": {
+              "x": 0,
+              "y": 0,
+              "stance": true
+            },
+            "far": {
+              "x": -2.143131898507868e-16,
+              "y": 2.5,
+              "stance": false
+            },
+            "bob": 0.9,
+            "hem": 0
+          }
+        },
+        {
+          "frame": 3,
+          "source": "turtle-idle.png",
+          "sourceRect": [
+            0,
+            0,
+            320,
+            320
+          ],
+          "scale": 1,
+          "offset": [
+            0,
+            0
+          ],
+          "pivot": [
+            160,
+            272
+          ],
+          "body": {
+            "bottom": 272,
+            "centerX": 160
+          },
+          "rigPose": {
+            "near": {
+              "x": -1.75,
+              "y": 0,
+              "stance": true
+            },
+            "far": {
+              "x": 2.474873734152916,
+              "y": 1.7677669529663689,
+              "stance": false
+            },
+            "bob": 0.4500000000000001,
+            "hem": 0
+          }
+        },
+        {
+          "frame": 4,
+          "source": "turtle-idle.png",
+          "sourceRect": [
+            0,
+            0,
+            320,
+            320
+          ],
+          "scale": 1,
+          "offset": [
+            0,
+            0
+          ],
+          "pivot": [
+            160,
+            272
+          ],
+          "body": {
+            "bottom": 272,
+            "centerX": 160
+          },
+          "rigPose": {
+            "near": {
+              "x": -3.5,
+              "y": 0,
+              "stance": false
+            },
+            "far": {
+              "x": 3.5,
+              "y": 0,
+              "stance": true
+            },
+            "bob": 0,
+            "hem": 0
+          }
+        },
+        {
+          "frame": 5,
+          "source": "turtle-idle.png",
+          "sourceRect": [
+            0,
+            0,
+            320,
+            320
+          ],
+          "scale": 1,
+          "offset": [
+            0,
+            0
+          ],
+          "pivot": [
+            160,
+            272
+          ],
+          "body": {
+            "bottom": 272,
+            "centerX": 160
+          },
+          "rigPose": {
+            "near": {
+              "x": -2.4748737341529163,
+              "y": 1.7677669529663687,
+              "stance": false
+            },
+            "far": {
+              "x": 1.75,
+              "y": 0,
+              "stance": true
+            },
+            "bob": 0.44999999999999984,
+            "hem": 0
+          }
+        },
+        {
+          "frame": 6,
+          "source": "turtle-idle.png",
+          "sourceRect": [
+            0,
+            0,
+            320,
+            320
+          ],
+          "scale": 1,
+          "offset": [
+            0,
+            0
+          ],
+          "pivot": [
+            160,
+            272
+          ],
+          "body": {
+            "bottom": 272,
+            "centerX": 160
+          },
+          "rigPose": {
+            "near": {
+              "x": -2.143131898507868e-16,
+              "y": 2.5,
+              "stance": false
+            },
+            "far": {
+              "x": 0,
+              "y": 0,
+              "stance": true
+            },
+            "bob": 0.9,
+            "hem": 0
+          }
+        },
+        {
+          "frame": 7,
+          "source": "turtle-idle.png",
+          "sourceRect": [
+            0,
+            0,
+            320,
+            320
+          ],
+          "scale": 1,
+          "offset": [
+            0,
+            0
+          ],
+          "pivot": [
+            160,
+            272
+          ],
+          "body": {
+            "bottom": 272,
+            "centerX": 160
+          },
+          "rigPose": {
+            "near": {
+              "x": 2.474873734152916,
+              "y": 1.7677669529663689,
+              "stance": false
+            },
+            "far": {
+              "x": -1.75,
+              "y": 0,
+              "stance": true
+            },
+            "bob": 0.45000000000000023,
+            "hem": 0
+          }
+        }
+      ],
+      "implementation": "fixed-idle-rig",
+      "rig": {
+        "near": {
+          "bounds": [
+            117,
+            159
+          ],
+          "hip": 250,
+          "ankle": 261,
+          "stride": 3.5,
+          "lift": 2.5
+        },
+        "far": {
+          "bounds": [
+            159,
+            204
+          ],
+          "hip": 250,
+          "ankle": 261,
+          "stride": 3.5,
+          "lift": 2.5
+        }
+      }
+    },
+    {
+      "name": "attack",
+      "row": 4,
+      "count": 6,
+      "sequence": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 8,
+      "loop": true,
+      "holdLast": false,
+      "revision": 6,
+      "implementation": "dedicated-two-arm-attack",
+      "expressiveBodyMotion": true,
+      "impactFrame": 3,
+      "impactStrokes": "source-artwork",
+      "frames": [
+        {
+          "frame": 0,
+          "source": "turtle-attack-v6-source.png",
+          "sourceRect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "body": {
+            "left": 120,
+            "right": 403,
+            "top": 102,
+            "bottom": 441,
+            "artLeft": 119,
+            "artRight": 403,
+            "centerX": 268,
+            "headWidth": 265,
+            "bodyHeight": 340
+          },
+          "scale": 0.4523809523809524,
+          "offset": [
+            38.76190476190476,
+            72.5
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 1,
+          "source": "turtle-attack-v6-source.png",
+          "sourceRect": [
+            512,
+            0,
+            510,
+            512
+          ],
+          "body": {
+            "left": 90,
+            "right": 370,
+            "top": 102,
+            "bottom": 439,
+            "artLeft": 89,
+            "artRight": 370,
+            "centerX": 222,
+            "headWidth": 259,
+            "bodyHeight": 338
+          },
+          "scale": 0.4523809523809524,
+          "offset": [
+            59.57142857142857,
+            73.4047619047619
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 2,
+          "source": "turtle-attack-v6-source.png",
+          "sourceRect": [
+            1022,
+            0,
+            514,
+            512
+          ],
+          "body": {
+            "left": 79,
+            "right": 386,
+            "top": 115,
+            "bottom": 440,
+            "artLeft": 79,
+            "artRight": 387,
+            "centerX": 254,
+            "headWidth": 258,
+            "bodyHeight": 326
+          },
+          "scale": 0.4523809523809524,
+          "offset": [
+            45.09523809523809,
+            72.95238095238096
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 3,
+          "source": "turtle-attack-v6-source.png",
+          "sourceRect": [
+            0,
+            512,
+            546,
+            512
+          ],
+          "body": {
+            "left": 111,
+            "right": 421,
+            "top": 96,
+            "bottom": 412,
+            "artLeft": 110,
+            "artRight": 497,
+            "centerX": 287,
+            "headWidth": 256,
+            "bodyHeight": 317
+          },
+          "scale": 0.4523809523809524,
+          "offset": [
+            30.166666666666657,
+            85.61904761904762
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 4,
+          "source": "turtle-attack-v6-source.png",
+          "sourceRect": [
+            546,
+            512,
+            485,
+            512
+          ],
+          "body": {
+            "left": 53,
+            "right": 344,
+            "top": 80,
+            "bottom": 412,
+            "artLeft": 52,
+            "artRight": 410,
+            "centerX": 211.5,
+            "headWidth": 260,
+            "bodyHeight": 333
+          },
+          "scale": 0.4523809523809524,
+          "offset": [
+            64.32142857142857,
+            85.61904761904762
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 5,
+          "source": "turtle-attack-v6-source.png",
+          "sourceRect": [
+            1031,
+            512,
+            505,
+            512
+          ],
+          "body": {
+            "left": 90,
+            "right": 371,
+            "top": 77,
+            "bottom": 412,
+            "artLeft": 90,
+            "artRight": 372,
+            "centerX": 235.5,
+            "headWidth": 267,
+            "bodyHeight": 336
+          },
+          "scale": 0.4523809523809524,
+          "offset": [
+            53.46428571428571,
+            85.61904761904762
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        }
+      ]
+    },
+    {
+      "name": "jump",
+      "row": 5,
+      "count": 6,
+      "sequence": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 7,
+      "loop": true,
+      "holdLast": false,
+      "frames": [
+        {
+          "frame": 0,
+          "source": "turtle-base-v1-source.png",
+          "sourceRect": [
+            0,
+            1009,
+            217,
+            252
+          ],
+          "body": {
+            "left": 37,
+            "right": 194,
+            "top": 44,
+            "bottom": 201,
+            "artLeft": 37,
+            "artRight": 195,
+            "centerX": 120,
+            "headWidth": 143,
+            "bodyHeight": 158
+          },
+          "scale": 0.9382716049382716,
+          "offset": [
+            47.40740740740742,
+            82.46913580246915
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 1,
+          "source": "turtle-base-v1-source.png",
+          "sourceRect": [
+            217,
+            1009,
+            200,
+            252
+          ],
+          "body": {
+            "left": 26,
+            "right": 176,
+            "top": 18,
+            "bottom": 179,
+            "artLeft": 21,
+            "artRight": 176,
+            "centerX": 104,
+            "headWidth": 140,
+            "bodyHeight": 162
+          },
+          "scale": 0.9382716049382716,
+          "offset": [
+            62.41975308641976,
+            82.46913580246914
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 2,
+          "source": "turtle-base-v1-source.png",
+          "sourceRect": [
+            417,
+            1009,
+            201,
+            252
+          ],
+          "body": {
+            "left": 23,
+            "right": 173,
+            "top": 0,
+            "bottom": 155,
+            "artLeft": 23,
+            "artRight": 174,
+            "centerX": 101.5,
+            "headWidth": 142,
+            "bodyHeight": 156
+          },
+          "scale": 0.9382716049382716,
+          "offset": [
+            64.76543209876544,
+            82.46913580246914
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 3,
+          "source": "turtle-base-v1-source.png",
+          "sourceRect": [
+            618,
+            1009,
+            204,
+            252
+          ],
+          "body": {
+            "left": 27,
+            "right": 177,
+            "top": 0,
+            "bottom": 141,
+            "artLeft": 26,
+            "artRight": 178,
+            "centerX": 101,
+            "headWidth": 141,
+            "bodyHeight": 142
+          },
+          "scale": 0.9382716049382716,
+          "offset": [
+            65.23456790123457,
+            82.46913580246917
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 4,
+          "source": "turtle-base-v1-source.png",
+          "sourceRect": [
+            822,
+            1009,
+            204,
+            252
+          ],
+          "body": {
+            "left": 24,
+            "right": 178,
+            "top": 12,
+            "bottom": 180,
+            "artLeft": 23,
+            "artRight": 179,
+            "centerX": 103.5,
+            "headWidth": 144,
+            "bodyHeight": 169
+          },
+          "scale": 0.9382716049382716,
+          "offset": [
+            62.8888888888889,
+            82.46913580246914
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 5,
+          "source": "turtle-base-v1-source.png",
+          "sourceRect": [
+            1026,
+            1009,
+            221,
+            252
+          ],
+          "body": {
+            "left": 26,
+            "right": 182,
+            "top": 36,
+            "bottom": 202,
+            "artLeft": 19,
+            "artRight": 183,
+            "centerX": 104.5,
+            "headWidth": 149,
+            "bodyHeight": 167
+          },
+          "scale": 0.9382716049382716,
+          "offset": [
+            61.95061728395062,
+            82.46913580246914
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        }
+      ]
+    },
+    {
+      "name": "hit",
+      "row": 6,
+      "count": 8,
+      "sequence": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 12,
+      "loop": true,
+      "holdLast": false,
+      "frames": [
+        {
+          "frame": 0,
+          "source": "turtle-combat-v3-source.png",
+          "sourceRect": [
+            0,
+            0,
+            312,
+            315
+          ],
+          "body": {
+            "left": 87,
+            "right": 258,
+            "top": 79,
+            "bottom": 279,
+            "artLeft": 86,
+            "artRight": 259,
+            "centerX": 173,
+            "headWidth": 167,
+            "bodyHeight": 201
+          },
+          "scale": 0.7562189054726368,
+          "offset": [
+            29.174129353233837,
+            61.01492537313433
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 1,
+          "source": "turtle-combat-v3-source.png",
+          "sourceRect": [
+            312,
+            0,
+            314,
+            315
+          ],
+          "body": {
+            "left": 73,
+            "right": 245,
+            "top": 77,
+            "bottom": 278,
+            "artLeft": 72,
+            "artRight": 266,
+            "centerX": 159.5,
+            "headWidth": 168,
+            "bodyHeight": 202
+          },
+          "scale": 0.7562189054726368,
+          "offset": [
+            39.38308457711443,
+            61.771144278606954
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 2,
+          "source": "turtle-combat-v3-source.png",
+          "sourceRect": [
+            626,
+            0,
+            305,
+            315
+          ],
+          "body": {
+            "left": 59,
+            "right": 229,
+            "top": 72,
+            "bottom": 272,
+            "artLeft": 50,
+            "artRight": 229,
+            "centerX": 144,
+            "headWidth": 167,
+            "bodyHeight": 201
+          },
+          "scale": 0.7562189054726368,
+          "offset": [
+            51.1044776119403,
+            66.3084577114428
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 3,
+          "source": "turtle-combat-v3-source.png",
+          "sourceRect": [
+            931,
+            0,
+            316,
+            315
+          ],
+          "body": {
+            "left": 47,
+            "right": 216,
+            "top": 67,
+            "bottom": 265,
+            "artLeft": 46,
+            "artRight": 217,
+            "centerX": 132,
+            "headWidth": 167,
+            "bodyHeight": 199
+          },
+          "scale": 0.7562189054726368,
+          "offset": [
+            60.17910447761194,
+            71.60199004975124
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 4,
+          "source": "turtle-combat-v3-source.png",
+          "sourceRect": [
+            0,
+            315,
+            312,
+            316
+          ],
+          "body": {
+            "left": 87,
+            "right": 258,
+            "top": 65,
+            "bottom": 266,
+            "artLeft": 87,
+            "artRight": 259,
+            "centerX": 172.5,
+            "headWidth": 168,
+            "bodyHeight": 202
+          },
+          "scale": 0.7562189054726368,
+          "offset": [
+            29.55223880597015,
+            70.84577114427861
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 5,
+          "source": "turtle-combat-v3-source.png",
+          "sourceRect": [
+            312,
+            315,
+            312,
+            316
+          ],
+          "body": {
+            "left": 77,
+            "right": 248,
+            "top": 66,
+            "bottom": 266,
+            "artLeft": 76,
+            "artRight": 250,
+            "centerX": 163,
+            "headWidth": 168,
+            "bodyHeight": 201
+          },
+          "scale": 0.7562189054726368,
+          "offset": [
+            36.7363184079602,
+            70.84577114427861
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 6,
+          "source": "turtle-combat-v3-source.png",
+          "sourceRect": [
+            624,
+            315,
+            311,
+            316
+          ],
+          "body": {
+            "left": 64,
+            "right": 234,
+            "top": 65,
+            "bottom": 266,
+            "artLeft": 63,
+            "artRight": 235,
+            "centerX": 148.5,
+            "headWidth": 168,
+            "bodyHeight": 202
+          },
+          "scale": 0.7562189054726368,
+          "offset": [
+            47.70149253731343,
+            70.84577114427861
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 7,
+          "source": "turtle-combat-v3-source.png",
+          "sourceRect": [
+            935,
+            315,
+            312,
+            316
+          ],
+          "body": {
+            "left": 53,
+            "right": 224,
+            "top": 64,
+            "bottom": 266,
+            "artLeft": 52,
+            "artRight": 225,
+            "centerX": 138.5,
+            "headWidth": 169,
+            "bodyHeight": 203
+          },
+          "scale": 0.7562189054726368,
+          "offset": [
+            55.2636815920398,
+            70.84577114427861
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        }
+      ]
+    },
+    {
+      "name": "death",
+      "row": 7,
+      "count": 8,
+      "sequence": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 8,
+      "loop": false,
+      "holdLast": true,
+      "frames": [
+        {
+          "frame": 0,
+          "source": "turtle-combat-v3-source.png",
+          "sourceRect": [
+            0,
+            631,
+            312,
+            315
+          ],
+          "body": {
+            "left": 86,
+            "right": 256,
+            "top": 54,
+            "bottom": 257,
+            "artLeft": 85,
+            "artRight": 257,
+            "centerX": 170.5,
+            "headWidth": 168,
+            "bodyHeight": 204
+          },
+          "scale": 0.7450980392156863,
+          "offset": [
+            32.96078431372548,
+            80.50980392156862
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 1,
+          "source": "turtle-combat-v3-source.png",
+          "sourceRect": [
+            312,
+            631,
+            318,
+            315
+          ],
+          "body": {
+            "left": 74,
+            "right": 247,
+            "top": 56,
+            "bottom": 256,
+            "artLeft": 73,
+            "artRight": 273,
+            "centerX": 160.5,
+            "headWidth": 171,
+            "bodyHeight": 201
+          },
+          "scale": 0.7450980392156863,
+          "offset": [
+            40.41176470588235,
+            81.25490196078431
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 2,
+          "source": "turtle-combat-v3-source.png",
+          "sourceRect": [
+            630,
+            631,
+            301,
+            315
+          ],
+          "body": {
+            "left": 47,
+            "right": 240,
+            "top": 68,
+            "bottom": 260,
+            "artLeft": 46,
+            "artRight": 241,
+            "centerX": 153,
+            "headWidth": 168,
+            "bodyHeight": 193
+          },
+          "scale": 0.7450980392156863,
+          "offset": [
+            46,
+            78.27450980392157
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 3,
+          "source": "turtle-combat-v3-source.png",
+          "sourceRect": [
+            931,
+            631,
+            316,
+            315
+          ],
+          "body": {
+            "left": 46,
+            "right": 249,
+            "top": 88,
+            "bottom": 260,
+            "artLeft": 45,
+            "artRight": 250,
+            "centerX": 162,
+            "headWidth": 160,
+            "bodyHeight": 173
+          },
+          "scale": 0.7450980392156863,
+          "offset": [
+            39.294117647058826,
+            78.27450980392157
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 4,
+          "source": "turtle-combat-v3-source.png",
+          "sourceRect": [
+            0,
+            946,
+            322,
+            315
+          ],
+          "body": {
+            "left": 80,
+            "right": 282,
+            "top": 66,
+            "bottom": 219,
+            "artLeft": 80,
+            "artRight": 282,
+            "centerX": 193,
+            "headWidth": 159,
+            "bodyHeight": 154
+          },
+          "scale": 0.7450980392156863,
+          "offset": [
+            16.19607843137254,
+            108.8235294117647
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 5,
+          "source": "turtle-combat-v3-source.png",
+          "sourceRect": [
+            322,
+            946,
+            307,
+            315
+          ],
+          "body": {
+            "left": 52,
+            "right": 263,
+            "top": 77,
+            "bottom": 219,
+            "artLeft": 52,
+            "artRight": 263,
+            "centerX": 168.5,
+            "headWidth": 170,
+            "bodyHeight": 143
+          },
+          "scale": 0.7450980392156863,
+          "offset": [
+            34.450980392156865,
+            108.8235294117647
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 6,
+          "source": "turtle-combat-v3-source.png",
+          "sourceRect": [
+            629,
+            946,
+            296,
+            315
+          ],
+          "body": {
+            "left": 43,
+            "right": 249,
+            "top": 83,
+            "bottom": 218,
+            "artLeft": 42,
+            "artRight": 249,
+            "centerX": 153.5,
+            "headWidth": 172,
+            "bodyHeight": 136
+          },
+          "scale": 0.7450980392156863,
+          "offset": [
+            45.627450980392155,
+            109.56862745098039
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 7,
+          "source": "turtle-combat-v3-source.png",
+          "sourceRect": [
+            925,
+            946,
+            322,
+            315
+          ],
+          "body": {
+            "left": 41,
+            "right": 252,
+            "top": 86,
+            "bottom": 218,
+            "artLeft": 40,
+            "artRight": 253,
+            "centerX": 154.5,
+            "headWidth": 176,
+            "bodyHeight": 133
+          },
+          "scale": 0.7450980392156863,
+          "offset": [
+            44.882352941176464,
+            109.56862745098039
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        }
+      ]
+    }
+  ],
+  "attackRevision": 6
+}

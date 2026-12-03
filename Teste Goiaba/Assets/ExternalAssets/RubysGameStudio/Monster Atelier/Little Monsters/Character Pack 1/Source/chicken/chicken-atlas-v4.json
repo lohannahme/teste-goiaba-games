@@ -1,0 +1,1874 @@
+{
+  "version": 4,
+  "character": "chicken",
+  "image": "chicken-atlas-v4.png",
+  "cell": 320,
+  "columns": 8,
+  "rows": 8,
+  "pivot": [
+    160,
+    272
+  ],
+  "minimumPadding": 16,
+  "animations": [
+    {
+      "name": "idle",
+      "row": 0,
+      "count": 6,
+      "sequence": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        4,
+        3,
+        2,
+        1
+      ],
+      "fps": 4,
+      "loop": true,
+      "holdLast": false,
+      "frames": [
+        {
+          "frame": 0,
+          "source": "chicken-base-v1-source.png",
+          "sourceRect": [
+            0,
+            0,
+            223,
+            252
+          ],
+          "body": {
+            "left": 35,
+            "right": 202,
+            "top": 33,
+            "bottom": 236,
+            "artLeft": 34,
+            "artRight": 203,
+            "centerX": 130.5,
+            "headWidth": 114,
+            "bodyHeight": 204
+          },
+          "scale": 0.7524752475247525,
+          "offset": [
+            61.801980198019805,
+            94.41584158415841
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 1,
+          "source": "chicken-base-v1-source.png",
+          "sourceRect": [
+            223,
+            0,
+            207,
+            252
+          ],
+          "body": {
+            "left": 21,
+            "right": 187,
+            "top": 34,
+            "bottom": 235,
+            "artLeft": 20,
+            "artRight": 187,
+            "centerX": 115.5,
+            "headWidth": 114,
+            "bodyHeight": 202
+          },
+          "scale": 0.7524752475247525,
+          "offset": [
+            73.08910891089108,
+            95.16831683168317
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 2,
+          "source": "chicken-base-v1-source.png",
+          "sourceRect": [
+            430,
+            0,
+            204,
+            252
+          ],
+          "body": {
+            "left": 20,
+            "right": 185,
+            "top": 30,
+            "bottom": 232,
+            "artLeft": 19,
+            "artRight": 185,
+            "centerX": 115.5,
+            "headWidth": 112,
+            "bodyHeight": 203
+          },
+          "scale": 0.7524752475247525,
+          "offset": [
+            73.08910891089108,
+            97.42574257425741
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 3,
+          "source": "chicken-base-v1-source.png",
+          "sourceRect": [
+            634,
+            0,
+            205,
+            252
+          ],
+          "body": {
+            "left": 18,
+            "right": 184,
+            "top": 32,
+            "bottom": 233,
+            "artLeft": 18,
+            "artRight": 184,
+            "centerX": 113.5,
+            "headWidth": 112,
+            "bodyHeight": 202
+          },
+          "scale": 0.7524752475247525,
+          "offset": [
+            74.5940594059406,
+            96.67326732673268
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 4,
+          "source": "chicken-base-v1-source.png",
+          "sourceRect": [
+            839,
+            0,
+            208,
+            252
+          ],
+          "body": {
+            "left": 20,
+            "right": 186,
+            "top": 38,
+            "bottom": 237,
+            "artLeft": 20,
+            "artRight": 186,
+            "centerX": 115,
+            "headWidth": 109,
+            "bodyHeight": 200
+          },
+          "scale": 0.7524752475247525,
+          "offset": [
+            73.46534653465346,
+            93.66336633663366
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 5,
+          "source": "chicken-base-v1-source.png",
+          "sourceRect": [
+            1047,
+            0,
+            200,
+            252
+          ],
+          "body": {
+            "left": 22,
+            "right": 184,
+            "top": 39,
+            "bottom": 238,
+            "artLeft": 21,
+            "artRight": 185,
+            "centerX": 114.5,
+            "headWidth": 108,
+            "bodyHeight": 200
+          },
+          "scale": 0.7524752475247525,
+          "offset": [
+            73.84158415841584,
+            92.9108910891089
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        }
+      ]
+    },
+    {
+      "name": "happy",
+      "row": 1,
+      "count": 6,
+      "sequence": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 8,
+      "loop": true,
+      "holdLast": false,
+      "frames": [
+        {
+          "frame": 0,
+          "source": "chicken-base-v1-source.png",
+          "sourceRect": [
+            0,
+            252,
+            223,
+            252
+          ],
+          "body": {
+            "left": 28,
+            "right": 188,
+            "top": 34,
+            "bottom": 236,
+            "artLeft": 27,
+            "artRight": 211,
+            "centerX": 120.5,
+            "headWidth": 128,
+            "bodyHeight": 203
+          },
+          "scale": 0.7524752475247525,
+          "offset": [
+            69.32673267326733,
+            94.41584158415841
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 1,
+          "source": "chicken-base-v1-source.png",
+          "sourceRect": [
+            223,
+            252,
+            206,
+            252
+          ],
+          "body": {
+            "left": 11,
+            "right": 172,
+            "top": 30,
+            "bottom": 235,
+            "artLeft": 10,
+            "artRight": 194,
+            "centerX": 104,
+            "headWidth": 131,
+            "bodyHeight": 206
+          },
+          "scale": 0.7524752475247525,
+          "offset": [
+            81.74257425742574,
+            94.41584158415841
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 2,
+          "source": "chicken-base-v1-source.png",
+          "sourceRect": [
+            429,
+            252,
+            199,
+            252
+          ],
+          "body": {
+            "left": 11,
+            "right": 174,
+            "top": 22,
+            "bottom": 214,
+            "artLeft": 10,
+            "artRight": 175,
+            "centerX": 104,
+            "headWidth": 115,
+            "bodyHeight": 193
+          },
+          "scale": 0.7524752475247525,
+          "offset": [
+            81.74257425742574,
+            94.41584158415841
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 3,
+          "source": "chicken-base-v1-source.png",
+          "sourceRect": [
+            628,
+            252,
+            209,
+            252
+          ],
+          "body": {
+            "left": 23,
+            "right": 189,
+            "top": 21,
+            "bottom": 203,
+            "artLeft": 22,
+            "artRight": 190,
+            "centerX": 112,
+            "headWidth": 114,
+            "bodyHeight": 183
+          },
+          "scale": 0.7524752475247525,
+          "offset": [
+            75.72277227722772,
+            94.41584158415841
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 4,
+          "source": "chicken-base-v1-source.png",
+          "sourceRect": [
+            837,
+            252,
+            204,
+            252
+          ],
+          "body": {
+            "left": 18,
+            "right": 179,
+            "top": 35,
+            "bottom": 236,
+            "artLeft": 17,
+            "artRight": 180,
+            "centerX": 108.5,
+            "headWidth": 113,
+            "bodyHeight": 202
+          },
+          "scale": 0.7524752475247525,
+          "offset": [
+            78.35643564356435,
+            94.41584158415841
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 5,
+          "source": "chicken-base-v1-source.png",
+          "sourceRect": [
+            1041,
+            252,
+            206,
+            252
+          ],
+          "body": {
+            "left": 24,
+            "right": 185,
+            "top": 34,
+            "bottom": 235,
+            "artLeft": 23,
+            "artRight": 185,
+            "centerX": 112.5,
+            "headWidth": 115,
+            "bodyHeight": 202
+          },
+          "scale": 0.7524752475247525,
+          "offset": [
+            75.34653465346534,
+            94.41584158415841
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        }
+      ]
+    },
+    {
+      "name": "cry",
+      "row": 2,
+      "count": 6,
+      "sequence": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 6,
+      "loop": true,
+      "holdLast": false,
+      "frames": [
+        {
+          "frame": 0,
+          "source": "chicken-base-v1-source.png",
+          "sourceRect": [
+            0,
+            504,
+            212,
+            253
+          ],
+          "body": {
+            "left": 28,
+            "right": 193,
+            "top": 28,
+            "bottom": 225,
+            "artLeft": 27,
+            "artRight": 194,
+            "centerX": 121,
+            "headWidth": 110,
+            "bodyHeight": 198
+          },
+          "scale": 0.7715736040609137,
+          "offset": [
+            66.63959390862945,
+            98.39593908629442
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 1,
+          "source": "chicken-base-v1-source.png",
+          "sourceRect": [
+            212,
+            504,
+            217,
+            253
+          ],
+          "body": {
+            "left": 18,
+            "right": 181,
+            "top": 30,
+            "bottom": 224,
+            "artLeft": 17,
+            "artRight": 203,
+            "centerX": 109.5,
+            "headWidth": 110,
+            "bodyHeight": 195
+          },
+          "scale": 0.7715736040609137,
+          "offset": [
+            75.51269035532995,
+            99.16751269035532
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 2,
+          "source": "chicken-base-v1-source.png",
+          "sourceRect": [
+            429,
+            504,
+            194,
+            253
+          ],
+          "body": {
+            "left": 12,
+            "right": 178,
+            "top": 29,
+            "bottom": 224,
+            "artLeft": 12,
+            "artRight": 179,
+            "centerX": 104.5,
+            "headWidth": 112,
+            "bodyHeight": 196
+          },
+          "scale": 0.7715736040609137,
+          "offset": [
+            79.37055837563452,
+            99.16751269035532
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 3,
+          "source": "chicken-base-v1-source.png",
+          "sourceRect": [
+            623,
+            504,
+            224,
+            253
+          ],
+          "body": {
+            "left": 15,
+            "right": 214,
+            "top": 29,
+            "bottom": 225,
+            "artLeft": 14,
+            "artRight": 215,
+            "centerX": 114.5,
+            "headWidth": 115,
+            "bodyHeight": 197
+          },
+          "scale": 0.7715736040609137,
+          "offset": [
+            71.65482233502539,
+            98.39593908629442
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 4,
+          "source": "chicken-base-v1-source.png",
+          "sourceRect": [
+            847,
+            504,
+            195,
+            253
+          ],
+          "body": {
+            "left": 8,
+            "right": 172,
+            "top": 31,
+            "bottom": 226,
+            "artLeft": 7,
+            "artRight": 173,
+            "centerX": 100,
+            "headWidth": 114,
+            "bodyHeight": 196
+          },
+          "scale": 0.7715736040609137,
+          "offset": [
+            82.84263959390863,
+            97.62436548223351
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 5,
+          "source": "chicken-base-v1-source.png",
+          "sourceRect": [
+            1042,
+            504,
+            205,
+            253
+          ],
+          "body": {
+            "left": 22,
+            "right": 184,
+            "top": 29,
+            "bottom": 227,
+            "artLeft": 21,
+            "artRight": 184,
+            "centerX": 111.5,
+            "headWidth": 110,
+            "bodyHeight": 199
+          },
+          "scale": 0.7715736040609137,
+          "offset": [
+            73.96954314720813,
+            96.85279187817258
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        }
+      ]
+    },
+    {
+      "name": "walk",
+      "row": 3,
+      "count": 8,
+      "sequence": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 10,
+      "loop": true,
+      "holdLast": false,
+      "frames": [
+        {
+          "frame": 0,
+          "source": "chicken-idle.png",
+          "sourceRect": [
+            0,
+            0,
+            320,
+            320
+          ],
+          "scale": 1,
+          "offset": [
+            0,
+            0
+          ],
+          "pivot": [
+            160,
+            272
+          ],
+          "body": {
+            "bottom": 272,
+            "centerX": 160
+          },
+          "rigPose": {
+            "near": {
+              "x": 3,
+              "y": 0,
+              "stance": true
+            },
+            "far": {
+              "x": -3,
+              "y": 0,
+              "stance": false
+            },
+            "bob": 0,
+            "hem": 0
+          }
+        },
+        {
+          "frame": 1,
+          "source": "chicken-idle.png",
+          "sourceRect": [
+            0,
+            0,
+            320,
+            320
+          ],
+          "scale": 1,
+          "offset": [
+            0,
+            0
+          ],
+          "pivot": [
+            160,
+            272
+          ],
+          "body": {
+            "bottom": 272,
+            "centerX": 160
+          },
+          "rigPose": {
+            "near": {
+              "x": 1.5,
+              "y": 0,
+              "stance": true
+            },
+            "far": {
+              "x": -2.121320343559643,
+              "y": 1.7677669529663687,
+              "stance": false
+            },
+            "bob": 0.44999999999999996,
+            "hem": 0
+          }
+        },
+        {
+          "frame": 2,
+          "source": "chicken-idle.png",
+          "sourceRect": [
+            0,
+            0,
+            320,
+            320
+          ],
+          "scale": 1,
+          "offset": [
+            0,
+            0
+          ],
+          "pivot": [
+            160,
+            272
+          ],
+          "body": {
+            "bottom": 272,
+            "centerX": 160
+          },
+          "rigPose": {
+            "near": {
+              "x": 0,
+              "y": 0,
+              "stance": true
+            },
+            "far": {
+              "x": -1.8369701987210297e-16,
+              "y": 2.5,
+              "stance": false
+            },
+            "bob": 0.9,
+            "hem": 0
+          }
+        },
+        {
+          "frame": 3,
+          "source": "chicken-idle.png",
+          "sourceRect": [
+            0,
+            0,
+            320,
+            320
+          ],
+          "scale": 1,
+          "offset": [
+            0,
+            0
+          ],
+          "pivot": [
+            160,
+            272
+          ],
+          "body": {
+            "bottom": 272,
+            "centerX": 160
+          },
+          "rigPose": {
+            "near": {
+              "x": -1.5,
+              "y": 0,
+              "stance": true
+            },
+            "far": {
+              "x": 2.1213203435596424,
+              "y": 1.7677669529663689,
+              "stance": false
+            },
+            "bob": 0.4500000000000001,
+            "hem": 0
+          }
+        },
+        {
+          "frame": 4,
+          "source": "chicken-idle.png",
+          "sourceRect": [
+            0,
+            0,
+            320,
+            320
+          ],
+          "scale": 1,
+          "offset": [
+            0,
+            0
+          ],
+          "pivot": [
+            160,
+            272
+          ],
+          "body": {
+            "bottom": 272,
+            "centerX": 160
+          },
+          "rigPose": {
+            "near": {
+              "x": -3,
+              "y": 0,
+              "stance": false
+            },
+            "far": {
+              "x": 3,
+              "y": 0,
+              "stance": true
+            },
+            "bob": 0,
+            "hem": 0
+          }
+        },
+        {
+          "frame": 5,
+          "source": "chicken-idle.png",
+          "sourceRect": [
+            0,
+            0,
+            320,
+            320
+          ],
+          "scale": 1,
+          "offset": [
+            0,
+            0
+          ],
+          "pivot": [
+            160,
+            272
+          ],
+          "body": {
+            "bottom": 272,
+            "centerX": 160
+          },
+          "rigPose": {
+            "near": {
+              "x": -2.121320343559643,
+              "y": 1.7677669529663687,
+              "stance": false
+            },
+            "far": {
+              "x": 1.5,
+              "y": 0,
+              "stance": true
+            },
+            "bob": 0.44999999999999984,
+            "hem": 0
+          }
+        },
+        {
+          "frame": 6,
+          "source": "chicken-idle.png",
+          "sourceRect": [
+            0,
+            0,
+            320,
+            320
+          ],
+          "scale": 1,
+          "offset": [
+            0,
+            0
+          ],
+          "pivot": [
+            160,
+            272
+          ],
+          "body": {
+            "bottom": 272,
+            "centerX": 160
+          },
+          "rigPose": {
+            "near": {
+              "x": -1.8369701987210297e-16,
+              "y": 2.5,
+              "stance": false
+            },
+            "far": {
+              "x": 0,
+              "y": 0,
+              "stance": true
+            },
+            "bob": 0.9,
+            "hem": 0
+          }
+        },
+        {
+          "frame": 7,
+          "source": "chicken-idle.png",
+          "sourceRect": [
+            0,
+            0,
+            320,
+            320
+          ],
+          "scale": 1,
+          "offset": [
+            0,
+            0
+          ],
+          "pivot": [
+            160,
+            272
+          ],
+          "body": {
+            "bottom": 272,
+            "centerX": 160
+          },
+          "rigPose": {
+            "near": {
+              "x": 2.1213203435596424,
+              "y": 1.7677669529663689,
+              "stance": false
+            },
+            "far": {
+              "x": -1.5,
+              "y": 0,
+              "stance": true
+            },
+            "bob": 0.45000000000000023,
+            "hem": 0
+          }
+        }
+      ],
+      "implementation": "fixed-idle-rig",
+      "rig": {
+        "near": {
+          "bounds": [
+            119,
+            159
+          ],
+          "hip": 248,
+          "ankle": 261,
+          "stride": 3,
+          "lift": 2.5
+        },
+        "far": {
+          "bounds": [
+            159,
+            203
+          ],
+          "hip": 248,
+          "ankle": 261,
+          "stride": 3,
+          "lift": 2.5
+        }
+      }
+    },
+    {
+      "name": "attack",
+      "row": 4,
+      "count": 6,
+      "sequence": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 8,
+      "loop": true,
+      "holdLast": false,
+      "revision": 6,
+      "implementation": "dedicated-two-arm-attack",
+      "expressiveBodyMotion": true,
+      "impactFrame": 3,
+      "impactStrokes": "source-artwork",
+      "frames": [
+        {
+          "frame": 0,
+          "source": "chicken-attack-v6-source.png",
+          "sourceRect": [
+            0,
+            0,
+            501,
+            512
+          ],
+          "body": {
+            "left": 91,
+            "right": 415,
+            "top": 59,
+            "bottom": 457,
+            "artLeft": 90,
+            "artRight": 415,
+            "centerX": 279,
+            "headWidth": 221,
+            "bodyHeight": 399
+          },
+          "scale": 0.3848101265822785,
+          "offset": [
+            52.6379746835443,
+            96.14177215189875
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 1,
+          "source": "chicken-attack-v6-source.png",
+          "sourceRect": [
+            501,
+            0,
+            503,
+            512
+          ],
+          "body": {
+            "left": 71,
+            "right": 382,
+            "top": 62,
+            "bottom": 456,
+            "artLeft": 70,
+            "artRight": 383,
+            "centerX": 242,
+            "headWidth": 255,
+            "bodyHeight": 395
+          },
+          "scale": 0.3848101265822785,
+          "offset": [
+            66.87594936708861,
+            96.52658227848102
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 2,
+          "source": "chicken-attack-v6-source.png",
+          "sourceRect": [
+            1004,
+            0,
+            532,
+            512
+          ],
+          "body": {
+            "left": 62,
+            "right": 416,
+            "top": 78,
+            "bottom": 455,
+            "artLeft": 62,
+            "artRight": 417,
+            "centerX": 280,
+            "headWidth": 223,
+            "bodyHeight": 378
+          },
+          "scale": 0.3848101265822785,
+          "offset": [
+            52.25316455696202,
+            96.91139240506328
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 3,
+          "source": "chicken-attack-v6-source.png",
+          "sourceRect": [
+            0,
+            512,
+            549,
+            512
+          ],
+          "body": {
+            "left": 68,
+            "right": 441,
+            "top": 52,
+            "bottom": 432,
+            "artLeft": 68,
+            "artRight": 513,
+            "centerX": 277.5,
+            "headWidth": 218,
+            "bodyHeight": 381
+          },
+          "scale": 0.3848101265822785,
+          "offset": [
+            53.21518987341773,
+            105.76202531645569
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 4,
+          "source": "chicken-attack-v6-source.png",
+          "sourceRect": [
+            549,
+            512,
+            478,
+            512
+          ],
+          "body": {
+            "left": 35,
+            "right": 362,
+            "top": 49,
+            "bottom": 429,
+            "artLeft": 35,
+            "artRight": 403,
+            "centerX": 228,
+            "headWidth": 219,
+            "bodyHeight": 381
+          },
+          "scale": 0.3848101265822785,
+          "offset": [
+            72.26329113924051,
+            106.91645569620255
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 5,
+          "source": "chicken-attack-v6-source.png",
+          "sourceRect": [
+            1027,
+            512,
+            509,
+            512
+          ],
+          "body": {
+            "left": 73,
+            "right": 400,
+            "top": 40,
+            "bottom": 436,
+            "artLeft": 73,
+            "artRight": 401,
+            "centerX": 261.5,
+            "headWidth": 224,
+            "bodyHeight": 397
+          },
+          "scale": 0.3848101265822785,
+          "offset": [
+            59.372151898734174,
+            104.2227848101266
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        }
+      ]
+    },
+    {
+      "name": "jump",
+      "row": 5,
+      "count": 6,
+      "sequence": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 7,
+      "loop": true,
+      "holdLast": false,
+      "frames": [
+        {
+          "frame": 0,
+          "source": "chicken-base-v1-source.png",
+          "sourceRect": [
+            0,
+            1009,
+            216,
+            252
+          ],
+          "body": {
+            "left": 25,
+            "right": 194,
+            "top": 28,
+            "bottom": 211,
+            "artLeft": 24,
+            "artRight": 195,
+            "centerX": 121.5,
+            "headWidth": 109,
+            "bodyHeight": 184
+          },
+          "scale": 0.8260869565217391,
+          "offset": [
+            59.63043478260869,
+            96.8695652173913
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 1,
+          "source": "chicken-base-v1-source.png",
+          "sourceRect": [
+            216,
+            1009,
+            207,
+            252
+          ],
+          "body": {
+            "left": 20,
+            "right": 185,
+            "top": 8,
+            "bottom": 190,
+            "artLeft": 19,
+            "artRight": 186,
+            "centerX": 113,
+            "headWidth": 120,
+            "bodyHeight": 183
+          },
+          "scale": 0.8260869565217391,
+          "offset": [
+            66.65217391304348,
+            96.8695652173913
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 2,
+          "source": "chicken-base-v1-source.png",
+          "sourceRect": [
+            423,
+            1009,
+            203,
+            252
+          ],
+          "body": {
+            "left": 19,
+            "right": 181,
+            "top": 0,
+            "bottom": 170,
+            "artLeft": 19,
+            "artRight": 182,
+            "centerX": 111.5,
+            "headWidth": 129,
+            "bodyHeight": 171
+          },
+          "scale": 0.8260869565217391,
+          "offset": [
+            67.8913043478261,
+            96.8695652173913
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 3,
+          "source": "chicken-base-v1-source.png",
+          "sourceRect": [
+            626,
+            1009,
+            205,
+            252
+          ],
+          "body": {
+            "left": 19,
+            "right": 183,
+            "top": 0,
+            "bottom": 161,
+            "artLeft": 19,
+            "artRight": 184,
+            "centerX": 112.5,
+            "headWidth": 134,
+            "bodyHeight": 162
+          },
+          "scale": 0.8260869565217391,
+          "offset": [
+            67.06521739130434,
+            96.86956521739131
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 4,
+          "source": "chicken-base-v1-source.png",
+          "sourceRect": [
+            831,
+            1009,
+            206,
+            252
+          ],
+          "body": {
+            "left": 20,
+            "right": 188,
+            "top": 6,
+            "bottom": 196,
+            "artLeft": 19,
+            "artRight": 189,
+            "centerX": 115.5,
+            "headWidth": 123,
+            "bodyHeight": 191
+          },
+          "scale": 0.8260869565217391,
+          "offset": [
+            64.58695652173913,
+            96.8695652173913
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 5,
+          "source": "chicken-base-v1-source.png",
+          "sourceRect": [
+            1037,
+            1009,
+            210,
+            252
+          ],
+          "body": {
+            "left": 16,
+            "right": 188,
+            "top": 23,
+            "bottom": 212,
+            "artLeft": 16,
+            "artRight": 188,
+            "centerX": 114.5,
+            "headWidth": 111,
+            "bodyHeight": 190
+          },
+          "scale": 0.8260869565217391,
+          "offset": [
+            65.41304347826087,
+            96.86956521739131
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        }
+      ]
+    },
+    {
+      "name": "hit",
+      "row": 6,
+      "count": 8,
+      "sequence": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 12,
+      "loop": true,
+      "holdLast": false,
+      "frames": [
+        {
+          "frame": 0,
+          "source": "chicken-combat-v3-source.png",
+          "sourceRect": [
+            0,
+            0,
+            315,
+            312
+          ],
+          "body": {
+            "left": 76,
+            "right": 259,
+            "top": 57,
+            "bottom": 283,
+            "artLeft": 75,
+            "artRight": 259,
+            "centerX": 179,
+            "headWidth": 129,
+            "bodyHeight": 227
+          },
+          "scale": 0.6696035242290749,
+          "offset": [
+            40.1409691629956,
+            82.50220264317181
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 1,
+          "source": "chicken-combat-v3-source.png",
+          "sourceRect": [
+            315,
+            0,
+            315,
+            312
+          ],
+          "body": {
+            "left": 63,
+            "right": 245,
+            "top": 56,
+            "bottom": 281,
+            "artLeft": 62,
+            "artRight": 246,
+            "centerX": 164.5,
+            "headWidth": 130,
+            "bodyHeight": 226
+          },
+          "scale": 0.6696035242290749,
+          "offset": [
+            49.85022026431719,
+            83.84140969162996
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 2,
+          "source": "chicken-combat-v3-source.png",
+          "sourceRect": [
+            630,
+            0,
+            312,
+            312
+          ],
+          "body": {
+            "left": 55,
+            "right": 233,
+            "top": 53,
+            "bottom": 285,
+            "artLeft": 54,
+            "artRight": 234,
+            "centerX": 153.5,
+            "headWidth": 132,
+            "bodyHeight": 233
+          },
+          "scale": 0.6696035242290749,
+          "offset": [
+            57.21585903083701,
+            81.16299559471366
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 3,
+          "source": "chicken-combat-v3-source.png",
+          "sourceRect": [
+            942,
+            0,
+            319,
+            312
+          ],
+          "body": {
+            "left": 48,
+            "right": 237,
+            "top": 48,
+            "bottom": 264,
+            "artLeft": 47,
+            "artRight": 238,
+            "centerX": 147,
+            "headWidth": 127,
+            "bodyHeight": 217
+          },
+          "scale": 0.6696035242290749,
+          "offset": [
+            61.568281938325995,
+            95.22466960352423
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 4,
+          "source": "chicken-combat-v3-source.png",
+          "sourceRect": [
+            0,
+            312,
+            315,
+            312
+          ],
+          "body": {
+            "left": 79,
+            "right": 256,
+            "top": 49,
+            "bottom": 270,
+            "artLeft": 78,
+            "artRight": 260,
+            "centerX": 175.5,
+            "headWidth": 131,
+            "bodyHeight": 222
+          },
+          "scale": 0.6696035242290749,
+          "offset": [
+            42.484581497797365,
+            91.20704845814979
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 5,
+          "source": "chicken-combat-v3-source.png",
+          "sourceRect": [
+            315,
+            312,
+            315,
+            312
+          ],
+          "body": {
+            "left": 61,
+            "right": 245,
+            "top": 48,
+            "bottom": 271,
+            "artLeft": 61,
+            "artRight": 245,
+            "centerX": 163.5,
+            "headWidth": 131,
+            "bodyHeight": 224
+          },
+          "scale": 0.6696035242290749,
+          "offset": [
+            50.51982378854626,
+            90.53744493392071
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 6,
+          "source": "chicken-combat-v3-source.png",
+          "sourceRect": [
+            630,
+            312,
+            312,
+            312
+          ],
+          "body": {
+            "left": 52,
+            "right": 235,
+            "top": 48,
+            "bottom": 271,
+            "artLeft": 52,
+            "artRight": 235,
+            "centerX": 153.5,
+            "headWidth": 133,
+            "bodyHeight": 224
+          },
+          "scale": 0.6696035242290749,
+          "offset": [
+            57.21585903083701,
+            90.53744493392071
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 7,
+          "source": "chicken-combat-v3-source.png",
+          "sourceRect": [
+            942,
+            312,
+            319,
+            312
+          ],
+          "body": {
+            "left": 47,
+            "right": 233,
+            "top": 47,
+            "bottom": 272,
+            "artLeft": 47,
+            "artRight": 233,
+            "centerX": 150,
+            "headWidth": 136,
+            "bodyHeight": 226
+          },
+          "scale": 0.6696035242290749,
+          "offset": [
+            59.55947136563877,
+            89.86784140969164
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        }
+      ]
+    },
+    {
+      "name": "death",
+      "row": 7,
+      "count": 8,
+      "sequence": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 8,
+      "loop": false,
+      "holdLast": true,
+      "frames": [
+        {
+          "frame": 0,
+          "source": "chicken-combat-v3-source.png",
+          "sourceRect": [
+            0,
+            624,
+            315,
+            311
+          ],
+          "body": {
+            "left": 76,
+            "right": 260,
+            "top": 40,
+            "bottom": 269,
+            "artLeft": 75,
+            "artRight": 260,
+            "centerX": 179,
+            "headWidth": 131,
+            "bodyHeight": 230
+          },
+          "scale": 0.6608695652173913,
+          "offset": [
+            41.70434782608696,
+            94.22608695652175
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 1,
+          "source": "chicken-combat-v3-source.png",
+          "sourceRect": [
+            315,
+            624,
+            317,
+            311
+          ],
+          "body": {
+            "left": 60,
+            "right": 247,
+            "top": 43,
+            "bottom": 270,
+            "artLeft": 59,
+            "artRight": 273,
+            "centerX": 166.5,
+            "headWidth": 152,
+            "bodyHeight": 228
+          },
+          "scale": 0.6608695652173913,
+          "offset": [
+            49.96521739130435,
+            93.56521739130437
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 2,
+          "source": "chicken-combat-v3-source.png",
+          "sourceRect": [
+            632,
+            624,
+            304,
+            311
+          ],
+          "body": {
+            "left": 42,
+            "right": 237,
+            "top": 52,
+            "bottom": 270,
+            "artLeft": 42,
+            "artRight": 238,
+            "centerX": 155,
+            "headWidth": 129,
+            "bodyHeight": 219
+          },
+          "scale": 0.6608695652173913,
+          "offset": [
+            57.56521739130436,
+            93.56521739130437
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 3,
+          "source": "chicken-combat-v3-source.png",
+          "sourceRect": [
+            936,
+            624,
+            325,
+            311
+          ],
+          "body": {
+            "left": 40,
+            "right": 243,
+            "top": 60,
+            "bottom": 272,
+            "artLeft": 40,
+            "artRight": 259,
+            "centerX": 168,
+            "headWidth": 137,
+            "bodyHeight": 213
+          },
+          "scale": 0.6608695652173913,
+          "offset": [
+            48.97391304347826,
+            92.24347826086958
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 4,
+          "source": "chicken-combat-v3-source.png",
+          "sourceRect": [
+            0,
+            935,
+            329,
+            312
+          ],
+          "body": {
+            "left": 67,
+            "right": 274,
+            "top": 75,
+            "bottom": 260,
+            "artLeft": 66,
+            "artRight": 291,
+            "centerX": 204,
+            "headWidth": 137,
+            "bodyHeight": 186
+          },
+          "scale": 0.6608695652173913,
+          "offset": [
+            25.182608695652192,
+            100.17391304347828
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 5,
+          "source": "chicken-combat-v3-source.png",
+          "sourceRect": [
+            329,
+            935,
+            307,
+            312
+          ],
+          "body": {
+            "left": 48,
+            "right": 264,
+            "top": 92,
+            "bottom": 259,
+            "artLeft": 47,
+            "artRight": 265,
+            "centerX": 166.5,
+            "headWidth": 190,
+            "bodyHeight": 168
+          },
+          "scale": 0.6608695652173913,
+          "offset": [
+            49.96521739130435,
+            100.83478260869566
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 6,
+          "source": "chicken-combat-v3-source.png",
+          "sourceRect": [
+            636,
+            935,
+            302,
+            312
+          ],
+          "body": {
+            "left": 41,
+            "right": 261,
+            "top": 100,
+            "bottom": 260,
+            "artLeft": 40,
+            "artRight": 261,
+            "centerX": 159.5,
+            "headWidth": 196,
+            "bodyHeight": 161
+          },
+          "scale": 0.6608695652173913,
+          "offset": [
+            54.591304347826096,
+            100.17391304347828
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 7,
+          "source": "chicken-combat-v3-source.png",
+          "sourceRect": [
+            938,
+            935,
+            323,
+            312
+          ],
+          "body": {
+            "left": 40,
+            "right": 264,
+            "top": 102,
+            "bottom": 260,
+            "artLeft": 39,
+            "artRight": 264,
+            "centerX": 159,
+            "headWidth": 196,
+            "bodyHeight": 159
+          },
+          "scale": 0.6608695652173913,
+          "offset": [
+            54.92173913043479,
+            100.17391304347828
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        }
+      ]
+    }
+  ],
+  "attackRevision": 6
+}

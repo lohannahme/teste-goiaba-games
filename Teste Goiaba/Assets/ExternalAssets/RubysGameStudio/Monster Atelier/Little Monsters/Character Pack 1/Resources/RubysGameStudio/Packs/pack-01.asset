@@ -1,0 +1,77 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bd060fbba20d3fe46b46fdf8231ed320, type: 3}
+  m_Name: pack-01
+  m_EditorClassIdentifier: RubysGameStudio.MonsterAtelier::RubysGameStudio.MonsterAtelier.CharacterPackManifest
+  packId: pack-01
+  displayName: Character Pack 1
+  characters:
+  - id: skeleton
+    displayName: Skeleton
+    definitionPath: RubysGameStudio/Data/skeleton/Character
+    projectilePath: RubysGameStudio/Data/skeleton/Projectile
+    portrait: {fileID: 21300000, guid: 8315466f1fce4b44fb06e79ea3edeeb9, type: 3}
+    projectilePortrait: {fileID: 1227411693, guid: 6e13c2484c7a93e428bd18cec885059d, type: 3}
+  - id: dragon
+    displayName: Dragon
+    definitionPath: RubysGameStudio/Data/dragon/Character
+    projectilePath: RubysGameStudio/Data/dragon/Projectile
+    portrait: {fileID: 21300000, guid: a38bc3d8a20eca34e86bf325c9cd654f, type: 3}
+    projectilePortrait: {fileID: -802499200, guid: 6e13c2484c7a93e428bd18cec885059d, type: 3}
+  - id: ghost
+    displayName: Ghost
+    definitionPath: RubysGameStudio/Data/ghost/Character
+    projectilePath: RubysGameStudio/Data/ghost/Projectile
+    portrait: {fileID: 21300000, guid: cba62813515a88b44b631fbc22c28cb2, type: 3}
+    projectilePortrait: {fileID: 1899461034, guid: 6e13c2484c7a93e428bd18cec885059d, type: 3}
+  - id: dog
+    displayName: Dog
+    definitionPath: RubysGameStudio/Data/dog/Character
+    projectilePath: RubysGameStudio/Data/dog/Projectile
+    portrait: {fileID: 21300000, guid: 6cb9f6c6196031a469893f08736030b3, type: 3}
+    projectilePortrait: {fileID: 1122376505, guid: 6e13c2484c7a93e428bd18cec885059d, type: 3}
+  - id: cat
+    displayName: Cat
+    definitionPath: RubysGameStudio/Data/cat/Character
+    projectilePath: RubysGameStudio/Data/cat/Projectile
+    portrait: {fileID: 21300000, guid: d5734c6aa87230541a6d02a135d60eb7, type: 3}
+    projectilePortrait: {fileID: 1014897942, guid: 6e13c2484c7a93e428bd18cec885059d, type: 3}
+  - id: zombie
+    displayName: Zombie
+    definitionPath: RubysGameStudio/Data/zombie/Character
+    projectilePath: RubysGameStudio/Data/zombie/Projectile
+    portrait: {fileID: 21300000, guid: 0b2aeaa5651e29740a03e46b457dda86, type: 3}
+    projectilePortrait: {fileID: -453722230, guid: 6e13c2484c7a93e428bd18cec885059d, type: 3}
+  - id: elephant
+    displayName: Elephant
+    definitionPath: RubysGameStudio/Data/elephant/Character
+    projectilePath: RubysGameStudio/Data/elephant/Projectile
+    portrait: {fileID: 21300000, guid: af57eaddddc471d4c876157503be95d2, type: 3}
+    projectilePortrait: {fileID: -536135175, guid: 6e13c2484c7a93e428bd18cec885059d, type: 3}
+  - id: chicken
+    displayName: Chicken
+    definitionPath: RubysGameStudio/Data/chicken/Character
+    projectilePath: RubysGameStudio/Data/chicken/Projectile
+    portrait: {fileID: 21300000, guid: 1791277298e20f249923fedc1c8bdeb2, type: 3}
+    projectilePortrait: {fileID: -445903235, guid: 6e13c2484c7a93e428bd18cec885059d, type: 3}
+  - id: slime
+    displayName: Slime
+    definitionPath: RubysGameStudio/Data/slime/Character
+    projectilePath: RubysGameStudio/Data/slime/Projectile
+    portrait: {fileID: 21300000, guid: 5109051633d76ed4b881b72c65fb7ab4, type: 3}
+    projectilePortrait: {fileID: 286246007, guid: 6e13c2484c7a93e428bd18cec885059d, type: 3}
+  - id: turtle
+    displayName: Turtle
+    definitionPath: RubysGameStudio/Data/turtle/Character
+    projectilePath: RubysGameStudio/Data/turtle/Projectile
+    portrait: {fileID: 21300000, guid: 323bf95a65be69046b3f73bb67bce760, type: 3}
+    projectilePortrait: {fileID: -475802703, guid: 6e13c2484c7a93e428bd18cec885059d, type: 3}

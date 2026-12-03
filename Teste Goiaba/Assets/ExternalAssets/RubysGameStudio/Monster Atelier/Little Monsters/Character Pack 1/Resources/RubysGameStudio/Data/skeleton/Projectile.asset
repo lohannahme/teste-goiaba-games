@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e0dbd77ee0ccf5a47a6fe50f65f1b052, type: 3}
+  m_Name: Projectile
+  m_EditorClassIdentifier: RubysGameStudio.MonsterAtelier::RubysGameStudio.MonsterAtelier.ProjectileDefinition
+  id: skeleton
+  displayName: Ivory bone
+  portrait: {fileID: 1227411693, guid: 6e13c2484c7a93e428bd18cec885059d, type: 3}
+  prefab: {fileID: 1792941426141249596, guid: 6365904af57bc804aadc872699a648e6, type: 3}

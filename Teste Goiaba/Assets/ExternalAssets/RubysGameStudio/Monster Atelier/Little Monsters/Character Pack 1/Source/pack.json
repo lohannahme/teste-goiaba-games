@@ -1,0 +1,1421 @@
+{
+  "name": "Monster Atelier — Pack 01",
+  "revision": 6,
+  "characters": [
+    {
+      "id": "skeleton",
+      "name": "Skeleton",
+      "atlas": "skeleton/skeleton-atlas-v4.png",
+      "mapping": "skeleton/skeleton-atlas-v4.json",
+      "idle": "skeleton/skeleton-idle.png",
+      "animations": [
+        {
+          "name": "idle",
+          "count": 6,
+          "fps": 4,
+          "sequence": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            4,
+            3,
+            2,
+            1
+          ],
+          "loop": true,
+          "holdLast": false
+        },
+        {
+          "name": "happy",
+          "count": 6,
+          "fps": 8,
+          "sequence": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "loop": true,
+          "holdLast": false
+        },
+        {
+          "name": "cry",
+          "count": 6,
+          "fps": 6,
+          "sequence": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "loop": true,
+          "holdLast": false
+        },
+        {
+          "name": "walk",
+          "count": 8,
+          "fps": 10,
+          "sequence": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "loop": true,
+          "holdLast": false
+        },
+        {
+          "name": "attack",
+          "count": 6,
+          "fps": 8,
+          "sequence": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "loop": true,
+          "holdLast": false
+        },
+        {
+          "name": "jump",
+          "count": 6,
+          "fps": 7,
+          "sequence": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "loop": true,
+          "holdLast": false
+        },
+        {
+          "name": "hit",
+          "count": 8,
+          "fps": 12,
+          "sequence": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "loop": true,
+          "holdLast": false
+        },
+        {
+          "name": "death",
+          "count": 8,
+          "fps": 8,
+          "sequence": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "loop": false,
+          "holdLast": true
+        }
+      ]
+    },
+    {
+      "id": "dragon",
+      "name": "Dragon",
+      "atlas": "dragon/dragon-atlas-v4.png",
+      "mapping": "dragon/dragon-atlas-v4.json",
+      "idle": "dragon/dragon-idle.png",
+      "animations": [
+        {
+          "name": "idle",
+          "count": 6,
+          "fps": 4,
+          "sequence": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            4,
+            3,
+            2,
+            1
+          ],
+          "loop": true,
+          "holdLast": false
+        },
+        {
+          "name": "happy",
+          "count": 6,
+          "fps": 8,
+          "sequence": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "loop": true,
+          "holdLast": false
+        },
+        {
+          "name": "cry",
+          "count": 6,
+          "fps": 6,
+          "sequence": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "loop": true,
+          "holdLast": false
+        },
+        {
+          "name": "walk",
+          "count": 8,
+          "fps": 10,
+          "sequence": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "loop": true,
+          "holdLast": false
+        },
+        {
+          "name": "attack",
+          "count": 6,
+          "fps": 8,
+          "sequence": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "loop": true,
+          "holdLast": false
+        },
+        {
+          "name": "jump",
+          "count": 6,
+          "fps": 7,
+          "sequence": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "loop": true,
+          "holdLast": false
+        },
+        {
+          "name": "hit",
+          "count": 8,
+          "fps": 12,
+          "sequence": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "loop": true,
+          "holdLast": false
+        },
+        {
+          "name": "death",
+          "count": 8,
+          "fps": 8,
+          "sequence": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "loop": false,
+          "holdLast": true
+        }
+      ]
+    },
+    {
+      "id": "ghost",
+      "name": "Ghost",
+      "atlas": "ghost/ghost-atlas-v4.png",
+      "mapping": "ghost/ghost-atlas-v4.json",
+      "idle": "ghost/ghost-idle.png",
+      "animations": [
+        {
+          "name": "idle",
+          "count": 6,
+          "fps": 4,
+          "sequence": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            4,
+            3,
+            2,
+            1
+          ],
+          "loop": true,
+          "holdLast": false
+        },
+        {
+          "name": "happy",
+          "count": 6,
+          "fps": 8,
+          "sequence": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "loop": true,
+          "holdLast": false
+        },
+        {
+          "name": "cry",
+          "count": 6,
+          "fps": 6,
+          "sequence": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "loop": true,
+          "holdLast": false
+        },
+        {
+          "name": "walk",
+          "count": 8,
+          "fps": 10,
+          "sequence": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "loop": true,
+          "holdLast": false
+        },
+        {
+          "name": "attack",
+          "count": 6,
+          "fps": 8,
+          "sequence": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "loop": true,
+          "holdLast": false
+        },
+        {
+          "name": "jump",
+          "count": 6,
+          "fps": 7,
+          "sequence": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "loop": true,
+          "holdLast": false
+        },
+        {
+          "name": "hit",
+          "count": 8,
+          "fps": 12,
+          "sequence": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "loop": true,
+          "holdLast": false
+        },
+        {
+          "name": "death",
+          "count": 8,
+          "fps": 8,
+          "sequence": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "loop": false,
+          "holdLast": true
+        }
+      ]
+    },
+    {
+      "id": "dog",
+      "name": "Dog",
+      "atlas": "dog/dog-atlas-v4.png",
+      "mapping": "dog/dog-atlas-v4.json",
+      "idle": "dog/dog-idle.png",
+      "animations": [
+        {
+          "name": "idle",
+          "count": 6,
+          "fps": 4,
+          "sequence": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            4,
+            3,
+            2,
+            1
+          ],
+          "loop": true,
+          "holdLast": false
+        },
+        {
+          "name": "happy",
+          "count": 6,
+          "fps": 8,
+          "sequence": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "loop": true,
+          "holdLast": false
+        },
+        {
+          "name": "cry",
+          "count": 6,
+          "fps": 6,
+          "sequence": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "loop": true,
+          "holdLast": false
+        },
+        {
+          "name": "walk",
+          "count": 8,
+          "fps": 10,
+          "sequence": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "loop": true,
+          "holdLast": false
+        },
+        {
+          "name": "attack",
+          "count": 6,
+          "fps": 8,
+          "sequence": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "loop": true,
+          "holdLast": false
+        },
+        {
+          "name": "jump",
+          "count": 6,
+          "fps": 7,
+          "sequence": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "loop": true,
+          "holdLast": false
+        },
+        {
+          "name": "hit",
+          "count": 8,
+          "fps": 12,
+          "sequence": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "loop": true,
+          "holdLast": false
+        },
+        {
+          "name": "death",
+          "count": 8,
+          "fps": 8,
+          "sequence": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "loop": false,
+          "holdLast": true
+        }
+      ]
+    },
+    {
+      "id": "cat",
+      "name": "Cat",
+      "atlas": "cat/cat-atlas-v4.png",
+      "mapping": "cat/cat-atlas-v4.json",
+      "idle": "cat/cat-idle.png",
+      "animations": [
+        {
+          "name": "idle",
+          "count": 6,
+          "fps": 4,
+          "sequence": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            4,
+            3,
+            2,
+            1
+          ],
+          "loop": true,
+          "holdLast": false
+        },
+        {
+          "name": "happy",
+          "count": 6,
+          "fps": 8,
+          "sequence": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "loop": true,
+          "holdLast": false
+        },
+        {
+          "name": "cry",
+          "count": 6,
+          "fps": 6,
+          "sequence": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "loop": true,
+          "holdLast": false
+        },
+        {
+          "name": "walk",
+          "count": 8,
+          "fps": 10,
+          "sequence": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "loop": true,
+          "holdLast": false
+        },
+        {
+          "name": "attack",
+          "count": 6,
+          "fps": 8,
+          "sequence": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "loop": true,
+          "holdLast": false,
+          "revision": 6
+        },
+        {
+          "name": "jump",
+          "count": 6,
+          "fps": 7,
+          "sequence": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "loop": true,
+          "holdLast": false
+        },
+        {
+          "name": "hit",
+          "count": 8,
+          "fps": 12,
+          "sequence": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "loop": true,
+          "holdLast": false
+        },
+        {
+          "name": "death",
+          "count": 8,
+          "fps": 8,
+          "sequence": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "loop": false,
+          "holdLast": true
+        }
+      ]
+    },
+    {
+      "id": "zombie",
+      "name": "Zombie",
+      "atlas": "zombie/zombie-atlas-v4.png",
+      "mapping": "zombie/zombie-atlas-v4.json",
+      "idle": "zombie/zombie-idle.png",
+      "animations": [
+        {
+          "name": "idle",
+          "count": 6,
+          "fps": 4,
+          "sequence": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            4,
+            3,
+            2,
+            1
+          ],
+          "loop": true,
+          "holdLast": false
+        },
+        {
+          "name": "happy",
+          "count": 6,
+          "fps": 8,
+          "sequence": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "loop": true,
+          "holdLast": false
+        },
+        {
+          "name": "cry",
+          "count": 6,
+          "fps": 6,
+          "sequence": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "loop": true,
+          "holdLast": false
+        },
+        {
+          "name": "walk",
+          "count": 8,
+          "fps": 10,
+          "sequence": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "loop": true,
+          "holdLast": false
+        },
+        {
+          "name": "attack",
+          "count": 6,
+          "fps": 8,
+          "sequence": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "loop": true,
+          "holdLast": false,
+          "revision": 6
+        },
+        {
+          "name": "jump",
+          "count": 6,
+          "fps": 7,
+          "sequence": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "loop": true,
+          "holdLast": false
+        },
+        {
+          "name": "hit",
+          "count": 8,
+          "fps": 12,
+          "sequence": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "loop": true,
+          "holdLast": false
+        },
+        {
+          "name": "death",
+          "count": 8,
+          "fps": 8,
+          "sequence": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "loop": false,
+          "holdLast": true
+        }
+      ]
+    },
+    {
+      "id": "elephant",
+      "name": "Elephant",
+      "atlas": "elephant/elephant-atlas-v4.png",
+      "mapping": "elephant/elephant-atlas-v4.json",
+      "idle": "elephant/elephant-idle.png",
+      "animations": [
+        {
+          "name": "idle",
+          "count": 6,
+          "fps": 4,
+          "sequence": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            4,
+            3,
+            2,
+            1
+          ],
+          "loop": true,
+          "holdLast": false
+        },
+        {
+          "name": "happy",
+          "count": 6,
+          "fps": 8,
+          "sequence": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "loop": true,
+          "holdLast": false
+        },
+        {
+          "name": "cry",
+          "count": 6,
+          "fps": 6,
+          "sequence": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "loop": true,
+          "holdLast": false
+        },
+        {
+          "name": "walk",
+          "count": 8,
+          "fps": 10,
+          "sequence": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "loop": true,
+          "holdLast": false
+        },
+        {
+          "name": "attack",
+          "count": 6,
+          "fps": 8,
+          "sequence": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "loop": true,
+          "holdLast": false,
+          "revision": 6
+        },
+        {
+          "name": "jump",
+          "count": 6,
+          "fps": 7,
+          "sequence": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "loop": true,
+          "holdLast": false
+        },
+        {
+          "name": "hit",
+          "count": 8,
+          "fps": 12,
+          "sequence": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "loop": true,
+          "holdLast": false
+        },
+        {
+          "name": "death",
+          "count": 8,
+          "fps": 8,
+          "sequence": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "loop": false,
+          "holdLast": true
+        }
+      ]
+    },
+    {
+      "id": "chicken",
+      "name": "Chicken",
+      "atlas": "chicken/chicken-atlas-v4.png",
+      "mapping": "chicken/chicken-atlas-v4.json",
+      "idle": "chicken/chicken-idle.png",
+      "animations": [
+        {
+          "name": "idle",
+          "count": 6,
+          "fps": 4,
+          "sequence": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            4,
+            3,
+            2,
+            1
+          ],
+          "loop": true,
+          "holdLast": false
+        },
+        {
+          "name": "happy",
+          "count": 6,
+          "fps": 8,
+          "sequence": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "loop": true,
+          "holdLast": false
+        },
+        {
+          "name": "cry",
+          "count": 6,
+          "fps": 6,
+          "sequence": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "loop": true,
+          "holdLast": false
+        },
+        {
+          "name": "walk",
+          "count": 8,
+          "fps": 10,
+          "sequence": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "loop": true,
+          "holdLast": false
+        },
+        {
+          "name": "attack",
+          "count": 6,
+          "fps": 8,
+          "sequence": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "loop": true,
+          "holdLast": false,
+          "revision": 6
+        },
+        {
+          "name": "jump",
+          "count": 6,
+          "fps": 7,
+          "sequence": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "loop": true,
+          "holdLast": false
+        },
+        {
+          "name": "hit",
+          "count": 8,
+          "fps": 12,
+          "sequence": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "loop": true,
+          "holdLast": false
+        },
+        {
+          "name": "death",
+          "count": 8,
+          "fps": 8,
+          "sequence": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "loop": false,
+          "holdLast": true
+        }
+      ]
+    },
+    {
+      "id": "slime",
+      "name": "Slime",
+      "atlas": "slime/slime-atlas-v4.png",
+      "mapping": "slime/slime-atlas-v4.json",
+      "idle": "slime/slime-idle.png",
+      "animations": [
+        {
+          "name": "idle",
+          "count": 6,
+          "fps": 4,
+          "sequence": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            4,
+            3,
+            2,
+            1
+          ],
+          "loop": true,
+          "holdLast": false
+        },
+        {
+          "name": "happy",
+          "count": 6,
+          "fps": 8,
+          "sequence": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "loop": true,
+          "holdLast": false
+        },
+        {
+          "name": "cry",
+          "count": 6,
+          "fps": 6,
+          "sequence": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "loop": true,
+          "holdLast": false
+        },
+        {
+          "name": "walk",
+          "count": 8,
+          "fps": 10,
+          "sequence": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "loop": true,
+          "holdLast": false
+        },
+        {
+          "name": "attack",
+          "count": 6,
+          "fps": 8,
+          "sequence": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "loop": true,
+          "holdLast": false
+        },
+        {
+          "name": "jump",
+          "count": 6,
+          "fps": 7,
+          "sequence": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "loop": true,
+          "holdLast": false
+        },
+        {
+          "name": "hit",
+          "count": 8,
+          "fps": 12,
+          "sequence": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "loop": true,
+          "holdLast": false
+        },
+        {
+          "name": "death",
+          "count": 8,
+          "fps": 8,
+          "sequence": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "loop": false,
+          "holdLast": true
+        }
+      ]
+    },
+    {
+      "id": "turtle",
+      "name": "Turtle",
+      "atlas": "turtle/turtle-atlas-v4.png",
+      "mapping": "turtle/turtle-atlas-v4.json",
+      "idle": "turtle/turtle-idle.png",
+      "animations": [
+        {
+          "name": "idle",
+          "count": 6,
+          "fps": 4,
+          "sequence": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            4,
+            3,
+            2,
+            1
+          ],
+          "loop": true,
+          "holdLast": false
+        },
+        {
+          "name": "happy",
+          "count": 6,
+          "fps": 8,
+          "sequence": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "loop": true,
+          "holdLast": false
+        },
+        {
+          "name": "cry",
+          "count": 6,
+          "fps": 6,
+          "sequence": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "loop": true,
+          "holdLast": false
+        },
+        {
+          "name": "walk",
+          "count": 8,
+          "fps": 10,
+          "sequence": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "loop": true,
+          "holdLast": false
+        },
+        {
+          "name": "attack",
+          "count": 6,
+          "fps": 8,
+          "sequence": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "loop": true,
+          "holdLast": false,
+          "revision": 6
+        },
+        {
+          "name": "jump",
+          "count": 6,
+          "fps": 7,
+          "sequence": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "loop": true,
+          "holdLast": false
+        },
+        {
+          "name": "hit",
+          "count": 8,
+          "fps": 12,
+          "sequence": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "loop": true,
+          "holdLast": false
+        },
+        {
+          "name": "death",
+          "count": 8,
+          "fps": 8,
+          "sequence": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "loop": false,
+          "holdLast": true
+        }
+      ]
+    }
+  ],
+  "characterCount": 10,
+  "animationCount": 80,
+  "atlasVersion": 4,
+  "cell": [
+    320,
+    320
+  ],
+  "grid": [
+    8,
+    8
+  ],
+  "transparentGutter": 16,
+  "pivotTopLeft": [
+    160,
+    272
+  ],
+  "pivotUnityNormalized": [
+    0.5,
+    0.15
+  ]
+}

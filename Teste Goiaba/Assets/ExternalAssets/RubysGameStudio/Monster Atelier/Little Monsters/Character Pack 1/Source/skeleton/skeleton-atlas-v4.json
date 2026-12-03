@@ -1,0 +1,1868 @@
+{
+  "version": 4,
+  "character": "skeleton",
+  "image": "skeleton-atlas-v4.png",
+  "cell": 320,
+  "columns": 8,
+  "rows": 8,
+  "pivot": [
+    160,
+    272
+  ],
+  "minimumPadding": 16,
+  "animations": [
+    {
+      "name": "idle",
+      "row": 0,
+      "count": 6,
+      "sequence": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        4,
+        3,
+        2,
+        1
+      ],
+      "fps": 4,
+      "loop": true,
+      "holdLast": false,
+      "frames": [
+        {
+          "frame": 0,
+          "source": "skeleton-sheet.png",
+          "sourceRect": [
+            0,
+            0,
+            212,
+            211
+          ],
+          "body": {
+            "left": 36,
+            "right": 180,
+            "top": 20,
+            "bottom": 200,
+            "artLeft": 35,
+            "artRight": 180,
+            "centerX": 108,
+            "headWidth": 142,
+            "bodyHeight": 181
+          },
+          "scale": 0.8351648351648352,
+          "offset": [
+            69.8021978021978,
+            104.96703296703296
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 1,
+          "source": "skeleton-sheet.png",
+          "sourceRect": [
+            212,
+            0,
+            209,
+            211
+          ],
+          "body": {
+            "left": 34,
+            "right": 176,
+            "top": 17,
+            "bottom": 199,
+            "artLeft": 33,
+            "artRight": 176,
+            "centerX": 105,
+            "headWidth": 140,
+            "bodyHeight": 183
+          },
+          "scale": 0.8351648351648352,
+          "offset": [
+            72.3076923076923,
+            105.80219780219781
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 2,
+          "source": "skeleton-sheet.png",
+          "sourceRect": [
+            421,
+            0,
+            210,
+            211
+          ],
+          "body": {
+            "left": 35,
+            "right": 177,
+            "top": 11,
+            "bottom": 198,
+            "artLeft": 34,
+            "artRight": 177,
+            "centerX": 106,
+            "headWidth": 140,
+            "bodyHeight": 188
+          },
+          "scale": 0.8351648351648352,
+          "offset": [
+            71.47252747252747,
+            106.63736263736263
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 3,
+          "source": "skeleton-sheet.png",
+          "sourceRect": [
+            631,
+            0,
+            211,
+            211
+          ],
+          "body": {
+            "left": 33,
+            "right": 176,
+            "top": 18,
+            "bottom": 199,
+            "artLeft": 32,
+            "artRight": 177,
+            "centerX": 104.5,
+            "headWidth": 141,
+            "bodyHeight": 182
+          },
+          "scale": 0.8351648351648352,
+          "offset": [
+            72.72527472527472,
+            105.80219780219781
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 4,
+          "source": "skeleton-sheet.png",
+          "sourceRect": [
+            842,
+            0,
+            210,
+            211
+          ],
+          "body": {
+            "left": 32,
+            "right": 175,
+            "top": 24,
+            "bottom": 199,
+            "artLeft": 32,
+            "artRight": 176,
+            "centerX": 104,
+            "headWidth": 141,
+            "bodyHeight": 176
+          },
+          "scale": 0.8351648351648352,
+          "offset": [
+            73.14285714285714,
+            105.80219780219781
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 5,
+          "source": "skeleton-sheet.png",
+          "sourceRect": [
+            1052,
+            0,
+            209,
+            211
+          ],
+          "body": {
+            "left": 33,
+            "right": 177,
+            "top": 24,
+            "bottom": 199,
+            "artLeft": 32,
+            "artRight": 177,
+            "centerX": 104.5,
+            "headWidth": 142,
+            "bodyHeight": 176
+          },
+          "scale": 0.8351648351648352,
+          "offset": [
+            72.72527472527472,
+            105.80219780219781
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        }
+      ]
+    },
+    {
+      "name": "happy",
+      "row": 1,
+      "count": 6,
+      "sequence": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 8,
+      "loop": true,
+      "holdLast": false,
+      "frames": [
+        {
+          "frame": 0,
+          "source": "skeleton-sheet.png",
+          "sourceRect": [
+            0,
+            211,
+            211,
+            224
+          ],
+          "body": {
+            "left": 34,
+            "right": 178,
+            "top": 37,
+            "bottom": 209,
+            "artLeft": 34,
+            "artRight": 178,
+            "centerX": 106,
+            "headWidth": 142,
+            "bodyHeight": 173
+          },
+          "scale": 0.8685714285714285,
+          "offset": [
+            67.93142857142857,
+            89.60000000000001
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 1,
+          "source": "skeleton-sheet.png",
+          "sourceRect": [
+            211,
+            211,
+            211,
+            224
+          ],
+          "body": {
+            "left": 35,
+            "right": 181,
+            "top": 30,
+            "bottom": 207,
+            "artLeft": 34,
+            "artRight": 182,
+            "centerX": 106.5,
+            "headWidth": 141,
+            "bodyHeight": 178
+          },
+          "scale": 0.8685714285714285,
+          "offset": [
+            67.49714285714286,
+            89.60000000000001
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 2,
+          "source": "skeleton-sheet.png",
+          "sourceRect": [
+            422,
+            211,
+            211,
+            224
+          ],
+          "body": {
+            "left": 29,
+            "right": 182,
+            "top": 18,
+            "bottom": 192,
+            "artLeft": 28,
+            "artRight": 183,
+            "centerX": 98,
+            "headWidth": 136,
+            "bodyHeight": 175
+          },
+          "scale": 0.8685714285714285,
+          "offset": [
+            74.88,
+            89.6
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 3,
+          "source": "skeleton-sheet.png",
+          "sourceRect": [
+            633,
+            211,
+            210,
+            224
+          ],
+          "body": {
+            "left": 28,
+            "right": 181,
+            "top": 11,
+            "bottom": 173,
+            "artLeft": 27,
+            "artRight": 181,
+            "centerX": 97,
+            "headWidth": 135,
+            "bodyHeight": 163
+          },
+          "scale": 0.8685714285714285,
+          "offset": [
+            75.74857142857142,
+            89.6
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 4,
+          "source": "skeleton-sheet.png",
+          "sourceRect": [
+            843,
+            211,
+            212,
+            224
+          ],
+          "body": {
+            "left": 28,
+            "right": 182,
+            "top": 33,
+            "bottom": 207,
+            "artLeft": 27,
+            "artRight": 182,
+            "centerX": 99,
+            "headWidth": 141,
+            "bodyHeight": 175
+          },
+          "scale": 0.8685714285714285,
+          "offset": [
+            74.01142857142857,
+            89.60000000000001
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 5,
+          "source": "skeleton-sheet.png",
+          "sourceRect": [
+            1055,
+            211,
+            206,
+            224
+          ],
+          "body": {
+            "left": 29,
+            "right": 173,
+            "top": 37,
+            "bottom": 210,
+            "artLeft": 28,
+            "artRight": 173,
+            "centerX": 100.5,
+            "headWidth": 143,
+            "bodyHeight": 174
+          },
+          "scale": 0.8685714285714285,
+          "offset": [
+            72.70857142857143,
+            89.6
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        }
+      ]
+    },
+    {
+      "name": "cry",
+      "row": 2,
+      "count": 6,
+      "sequence": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 6,
+      "loop": true,
+      "holdLast": false,
+      "frames": [
+        {
+          "frame": 0,
+          "source": "skeleton-sheet.png",
+          "sourceRect": [
+            0,
+            435,
+            212,
+            204
+          ],
+          "body": {
+            "left": 33,
+            "right": 179,
+            "top": 17,
+            "bottom": 195,
+            "artLeft": 33,
+            "artRight": 180,
+            "centerX": 106,
+            "headWidth": 144,
+            "bodyHeight": 179
+          },
+          "scale": 0.8539325842696629,
+          "offset": [
+            69.48314606741573,
+            105.48314606741573
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 1,
+          "source": "skeleton-sheet.png",
+          "sourceRect": [
+            212,
+            435,
+            209,
+            204
+          ],
+          "body": {
+            "left": 32,
+            "right": 177,
+            "top": 21,
+            "bottom": 193,
+            "artLeft": 31,
+            "artRight": 178,
+            "centerX": 104.5,
+            "headWidth": 144,
+            "bodyHeight": 173
+          },
+          "scale": 0.8539325842696629,
+          "offset": [
+            70.76404494382022,
+            107.19101123595507
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 2,
+          "source": "skeleton-sheet.png",
+          "sourceRect": [
+            421,
+            435,
+            205,
+            204
+          ],
+          "body": {
+            "left": 30,
+            "right": 182,
+            "top": 16,
+            "bottom": 193,
+            "artLeft": 30,
+            "artRight": 183,
+            "centerX": 103,
+            "headWidth": 144,
+            "bodyHeight": 178
+          },
+          "scale": 0.8539325842696629,
+          "offset": [
+            72.04494382022472,
+            107.19101123595507
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 3,
+          "source": "skeleton-sheet.png",
+          "sourceRect": [
+            626,
+            435,
+            226,
+            204
+          ],
+          "body": {
+            "left": 34,
+            "right": 184,
+            "top": 15,
+            "bottom": 193,
+            "artLeft": 20,
+            "artRight": 206,
+            "centerX": 107.5,
+            "headWidth": 146,
+            "bodyHeight": 179
+          },
+          "scale": 0.8539325842696629,
+          "offset": [
+            68.20224719101124,
+            107.19101123595507
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 4,
+          "source": "skeleton-sheet.png",
+          "sourceRect": [
+            852,
+            435,
+            199,
+            204
+          ],
+          "body": {
+            "left": 19,
+            "right": 165,
+            "top": 20,
+            "bottom": 194,
+            "artLeft": 19,
+            "artRight": 165,
+            "centerX": 91.5,
+            "headWidth": 144,
+            "bodyHeight": 175
+          },
+          "scale": 0.8539325842696629,
+          "offset": [
+            81.86516853932585,
+            106.3370786516854
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 5,
+          "source": "skeleton-sheet.png",
+          "sourceRect": [
+            1051,
+            435,
+            210,
+            204
+          ],
+          "body": {
+            "left": 33,
+            "right": 178,
+            "top": 20,
+            "bottom": 195,
+            "artLeft": 32,
+            "artRight": 178,
+            "centerX": 105,
+            "headWidth": 143,
+            "bodyHeight": 176
+          },
+          "scale": 0.8539325842696629,
+          "offset": [
+            70.3370786516854,
+            105.48314606741573
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        }
+      ]
+    },
+    {
+      "name": "walk",
+      "row": 3,
+      "count": 8,
+      "sequence": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 10,
+      "loop": true,
+      "holdLast": false,
+      "frames": [
+        {
+          "frame": 0,
+          "source": "skeleton-idle.png",
+          "sourceRect": [
+            0,
+            0,
+            320,
+            320
+          ],
+          "scale": 1,
+          "offset": [
+            0,
+            0
+          ],
+          "pivot": [
+            160,
+            272
+          ],
+          "body": {
+            "bottom": 272,
+            "centerX": 160
+          },
+          "rigPose": {
+            "near": {
+              "x": 5,
+              "y": 0,
+              "stance": true
+            },
+            "far": {
+              "x": -5,
+              "y": 0,
+              "stance": false
+            },
+            "bob": 0,
+            "hem": 0
+          }
+        },
+        {
+          "frame": 1,
+          "source": "skeleton-idle.png",
+          "sourceRect": [
+            0,
+            0,
+            320,
+            320
+          ],
+          "scale": 1,
+          "offset": [
+            0,
+            0
+          ],
+          "pivot": [
+            160,
+            272
+          ],
+          "body": {
+            "bottom": 272,
+            "centerX": 160
+          },
+          "rigPose": {
+            "near": {
+              "x": 2.5,
+              "y": 0,
+              "stance": true
+            },
+            "far": {
+              "x": -3.5355339059327378,
+              "y": 2.82842712474619,
+              "stance": false
+            },
+            "bob": 0.44999999999999996,
+            "hem": 0
+          }
+        },
+        {
+          "frame": 2,
+          "source": "skeleton-idle.png",
+          "sourceRect": [
+            0,
+            0,
+            320,
+            320
+          ],
+          "scale": 1,
+          "offset": [
+            0,
+            0
+          ],
+          "pivot": [
+            160,
+            272
+          ],
+          "body": {
+            "bottom": 272,
+            "centerX": 160
+          },
+          "rigPose": {
+            "near": {
+              "x": 0,
+              "y": 0,
+              "stance": true
+            },
+            "far": {
+              "x": -3.061616997868383e-16,
+              "y": 4,
+              "stance": false
+            },
+            "bob": 0.9,
+            "hem": 0
+          }
+        },
+        {
+          "frame": 3,
+          "source": "skeleton-idle.png",
+          "sourceRect": [
+            0,
+            0,
+            320,
+            320
+          ],
+          "scale": 1,
+          "offset": [
+            0,
+            0
+          ],
+          "pivot": [
+            160,
+            272
+          ],
+          "body": {
+            "bottom": 272,
+            "centerX": 160
+          },
+          "rigPose": {
+            "near": {
+              "x": -2.5,
+              "y": 0,
+              "stance": true
+            },
+            "far": {
+              "x": 3.5355339059327373,
+              "y": 2.8284271247461903,
+              "stance": false
+            },
+            "bob": 0.4500000000000001,
+            "hem": 0
+          }
+        },
+        {
+          "frame": 4,
+          "source": "skeleton-idle.png",
+          "sourceRect": [
+            0,
+            0,
+            320,
+            320
+          ],
+          "scale": 1,
+          "offset": [
+            0,
+            0
+          ],
+          "pivot": [
+            160,
+            272
+          ],
+          "body": {
+            "bottom": 272,
+            "centerX": 160
+          },
+          "rigPose": {
+            "near": {
+              "x": -5,
+              "y": 0,
+              "stance": false
+            },
+            "far": {
+              "x": 5,
+              "y": 0,
+              "stance": true
+            },
+            "bob": 0,
+            "hem": 0
+          }
+        },
+        {
+          "frame": 5,
+          "source": "skeleton-idle.png",
+          "sourceRect": [
+            0,
+            0,
+            320,
+            320
+          ],
+          "scale": 1,
+          "offset": [
+            0,
+            0
+          ],
+          "pivot": [
+            160,
+            272
+          ],
+          "body": {
+            "bottom": 272,
+            "centerX": 160
+          },
+          "rigPose": {
+            "near": {
+              "x": -3.5355339059327378,
+              "y": 2.82842712474619,
+              "stance": false
+            },
+            "far": {
+              "x": 2.5,
+              "y": 0,
+              "stance": true
+            },
+            "bob": 0.44999999999999984,
+            "hem": 0
+          }
+        },
+        {
+          "frame": 6,
+          "source": "skeleton-idle.png",
+          "sourceRect": [
+            0,
+            0,
+            320,
+            320
+          ],
+          "scale": 1,
+          "offset": [
+            0,
+            0
+          ],
+          "pivot": [
+            160,
+            272
+          ],
+          "body": {
+            "bottom": 272,
+            "centerX": 160
+          },
+          "rigPose": {
+            "near": {
+              "x": -3.061616997868383e-16,
+              "y": 4,
+              "stance": false
+            },
+            "far": {
+              "x": 0,
+              "y": 0,
+              "stance": true
+            },
+            "bob": 0.9,
+            "hem": 0
+          }
+        },
+        {
+          "frame": 7,
+          "source": "skeleton-idle.png",
+          "sourceRect": [
+            0,
+            0,
+            320,
+            320
+          ],
+          "scale": 1,
+          "offset": [
+            0,
+            0
+          ],
+          "pivot": [
+            160,
+            272
+          ],
+          "body": {
+            "bottom": 272,
+            "centerX": 160
+          },
+          "rigPose": {
+            "near": {
+              "x": 3.5355339059327373,
+              "y": 2.8284271247461903,
+              "stance": false
+            },
+            "far": {
+              "x": -2.5,
+              "y": 0,
+              "stance": true
+            },
+            "bob": 0.45000000000000023,
+            "hem": 0
+          }
+        }
+      ],
+      "implementation": "fixed-idle-rig",
+      "rig": {
+        "near": {
+          "bounds": [
+            118,
+            159
+          ],
+          "hip": 242,
+          "ankle": 254,
+          "stride": 5,
+          "lift": 4
+        },
+        "far": {
+          "bounds": [
+            159,
+            201
+          ],
+          "hip": 242,
+          "ankle": 254,
+          "stride": 5,
+          "lift": 4
+        }
+      }
+    },
+    {
+      "name": "attack",
+      "row": 4,
+      "count": 6,
+      "sequence": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 8,
+      "loop": true,
+      "holdLast": false,
+      "frames": [
+        {
+          "frame": 0,
+          "source": "skeleton-sheet.png",
+          "sourceRect": [
+            0,
+            834,
+            212,
+            189
+          ],
+          "body": {
+            "left": 35,
+            "right": 178,
+            "top": 10,
+            "bottom": 181,
+            "artLeft": 35,
+            "artRight": 179,
+            "centerX": 106.5,
+            "headWidth": 141,
+            "bodyHeight": 172
+          },
+          "scale": 0.8786127167630058,
+          "offset": [
+            66.42774566473989,
+            112.97109826589596
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 1,
+          "source": "skeleton-sheet.png",
+          "sourceRect": [
+            212,
+            834,
+            208,
+            189
+          ],
+          "body": {
+            "left": 36,
+            "right": 176,
+            "top": 8,
+            "bottom": 183,
+            "artLeft": 35,
+            "artRight": 176,
+            "centerX": 105.5,
+            "headWidth": 138,
+            "bodyHeight": 176
+          },
+          "scale": 0.8786127167630058,
+          "offset": [
+            67.30635838150289,
+            111.21387283236993
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 2,
+          "source": "skeleton-sheet.png",
+          "sourceRect": [
+            420,
+            834,
+            210,
+            189
+          ],
+          "body": {
+            "left": 32,
+            "right": 184,
+            "top": 9,
+            "bottom": 181,
+            "artLeft": 31,
+            "artRight": 185,
+            "centerX": 103.5,
+            "headWidth": 138,
+            "bodyHeight": 173
+          },
+          "scale": 0.8786127167630058,
+          "offset": [
+            69.0635838150289,
+            112.97109826589596
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 3,
+          "source": "skeleton-sheet.png",
+          "sourceRect": [
+            630,
+            834,
+            224,
+            189
+          ],
+          "body": {
+            "left": 25,
+            "right": 202,
+            "top": 9,
+            "bottom": 181,
+            "artLeft": 24,
+            "artRight": 203,
+            "centerX": 102.5,
+            "headWidth": 139,
+            "bodyHeight": 173
+          },
+          "scale": 0.8786127167630058,
+          "offset": [
+            69.94219653179191,
+            112.97109826589596
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 4,
+          "source": "skeleton-sheet.png",
+          "sourceRect": [
+            854,
+            834,
+            197,
+            189
+          ],
+          "body": {
+            "left": 23,
+            "right": 163,
+            "top": 12,
+            "bottom": 181,
+            "artLeft": 23,
+            "artRight": 163,
+            "centerX": 93,
+            "headWidth": 138,
+            "bodyHeight": 170
+          },
+          "scale": 0.8786127167630058,
+          "offset": [
+            78.28901734104046,
+            112.97109826589596
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 5,
+          "source": "skeleton-sheet.png",
+          "sourceRect": [
+            1051,
+            834,
+            210,
+            189
+          ],
+          "body": {
+            "left": 34,
+            "right": 178,
+            "top": 10,
+            "bottom": 179,
+            "artLeft": 33,
+            "artRight": 178,
+            "centerX": 106,
+            "headWidth": 142,
+            "bodyHeight": 170
+          },
+          "scale": 0.8786127167630058,
+          "offset": [
+            66.86705202312139,
+            114.72832369942196
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        }
+      ]
+    },
+    {
+      "name": "jump",
+      "row": 5,
+      "count": 6,
+      "sequence": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "fps": 7,
+      "loop": true,
+      "holdLast": false,
+      "frames": [
+        {
+          "frame": 0,
+          "source": "skeleton-sheet.png",
+          "sourceRect": [
+            0,
+            1023,
+            212,
+            224
+          ],
+          "body": {
+            "left": 35,
+            "right": 180,
+            "top": 63,
+            "bottom": 218,
+            "artLeft": 34,
+            "artRight": 180,
+            "centerX": 108.5,
+            "headWidth": 141,
+            "bodyHeight": 156
+          },
+          "scale": 0.9101796407185628,
+          "offset": [
+            61.24550898203593,
+            73.5808383233533
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 1,
+          "source": "skeleton-sheet.png",
+          "sourceRect": [
+            212,
+            1023,
+            208,
+            224
+          ],
+          "body": {
+            "left": 32,
+            "right": 179,
+            "top": 30,
+            "bottom": 212,
+            "artLeft": 31,
+            "artRight": 180,
+            "centerX": 102.5,
+            "headWidth": 139,
+            "bodyHeight": 183
+          },
+          "scale": 0.9101796407185628,
+          "offset": [
+            66.7065868263473,
+            73.5808383233533
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 2,
+          "source": "skeleton-sheet.png",
+          "sourceRect": [
+            420,
+            1023,
+            210,
+            224
+          ],
+          "body": {
+            "left": 27,
+            "right": 181,
+            "top": 11,
+            "bottom": 177,
+            "artLeft": 27,
+            "artRight": 182,
+            "centerX": 97.5,
+            "headWidth": 138,
+            "bodyHeight": 167
+          },
+          "scale": 0.9101796407185628,
+          "offset": [
+            71.25748502994013,
+            73.5808383233533
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 3,
+          "source": "skeleton-sheet.png",
+          "sourceRect": [
+            630,
+            1023,
+            209,
+            224
+          ],
+          "body": {
+            "left": 28,
+            "right": 178,
+            "top": 4,
+            "bottom": 160,
+            "artLeft": 27,
+            "artRight": 178,
+            "centerX": 96.5,
+            "headWidth": 134,
+            "bodyHeight": 157
+          },
+          "scale": 0.9101796407185628,
+          "offset": [
+            72.16766467065868,
+            73.5808383233533
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 4,
+          "source": "skeleton-sheet.png",
+          "sourceRect": [
+            839,
+            1023,
+            212,
+            224
+          ],
+          "body": {
+            "left": 30,
+            "right": 175,
+            "top": 27,
+            "bottom": 198,
+            "artLeft": 29,
+            "artRight": 175,
+            "centerX": 99.5,
+            "headWidth": 138,
+            "bodyHeight": 172
+          },
+          "scale": 0.9101796407185628,
+          "offset": [
+            69.437125748503,
+            73.5808383233533
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 5,
+          "source": "skeleton-sheet.png",
+          "sourceRect": [
+            1051,
+            1023,
+            210,
+            224
+          ],
+          "body": {
+            "left": 33,
+            "right": 176,
+            "top": 48,
+            "bottom": 213,
+            "artLeft": 33,
+            "artRight": 177,
+            "centerX": 104.5,
+            "headWidth": 142,
+            "bodyHeight": 166
+          },
+          "scale": 0.9101796407185628,
+          "offset": [
+            64.88622754491018,
+            73.58083832335332
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        }
+      ]
+    },
+    {
+      "name": "hit",
+      "row": 6,
+      "count": 8,
+      "sequence": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 12,
+      "loop": true,
+      "holdLast": false,
+      "frames": [
+        {
+          "frame": 0,
+          "source": "skeleton-combat-v3-source.png",
+          "sourceRect": [
+            0,
+            0,
+            313,
+            314
+          ],
+          "body": {
+            "left": 73,
+            "right": 258,
+            "top": 50,
+            "bottom": 288,
+            "artLeft": 72,
+            "artRight": 259,
+            "centerX": 166,
+            "headWidth": 181,
+            "bodyHeight": 239
+          },
+          "scale": 0.6359832635983264,
+          "offset": [
+            54.42677824267783,
+            88.836820083682
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 1,
+          "source": "skeleton-combat-v3-source.png",
+          "sourceRect": [
+            313,
+            0,
+            314,
+            314
+          ],
+          "body": {
+            "left": 67,
+            "right": 251,
+            "top": 55,
+            "bottom": 288,
+            "artLeft": 66,
+            "artRight": 252,
+            "centerX": 159,
+            "headWidth": 182,
+            "bodyHeight": 234
+          },
+          "scale": 0.6359832635983264,
+          "offset": [
+            58.87866108786611,
+            88.836820083682
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 2,
+          "source": "skeleton-combat-v3-source.png",
+          "sourceRect": [
+            627,
+            0,
+            312,
+            314
+          ],
+          "body": {
+            "left": 57,
+            "right": 249,
+            "top": 52,
+            "bottom": 288,
+            "artLeft": 57,
+            "artRight": 250,
+            "centerX": 147.5,
+            "headWidth": 176,
+            "bodyHeight": 237
+          },
+          "scale": 0.6359832635983264,
+          "offset": [
+            66.19246861924687,
+            88.836820083682
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 3,
+          "source": "skeleton-combat-v3-source.png",
+          "sourceRect": [
+            939,
+            0,
+            315,
+            314
+          ],
+          "body": {
+            "left": 50,
+            "right": 254,
+            "top": 45,
+            "bottom": 279,
+            "artLeft": 49,
+            "artRight": 254,
+            "centerX": 140.5,
+            "headWidth": 176,
+            "bodyHeight": 235
+          },
+          "scale": 0.6359832635983264,
+          "offset": [
+            70.64435146443515,
+            94.56066945606696
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 4,
+          "source": "skeleton-combat-v3-source.png",
+          "sourceRect": [
+            0,
+            314,
+            313,
+            313
+          ],
+          "body": {
+            "left": 67,
+            "right": 261,
+            "top": 45,
+            "bottom": 282,
+            "artLeft": 67,
+            "artRight": 262,
+            "centerX": 160.5,
+            "headWidth": 183,
+            "bodyHeight": 238
+          },
+          "scale": 0.6359832635983264,
+          "offset": [
+            57.92468619246863,
+            92.65271966527197
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 5,
+          "source": "skeleton-combat-v3-source.png",
+          "sourceRect": [
+            313,
+            314,
+            314,
+            313
+          ],
+          "body": {
+            "left": 67,
+            "right": 253,
+            "top": 48,
+            "bottom": 282,
+            "artLeft": 66,
+            "artRight": 254,
+            "centerX": 160.5,
+            "headWidth": 184,
+            "bodyHeight": 235
+          },
+          "scale": 0.6359832635983264,
+          "offset": [
+            57.92468619246863,
+            92.65271966527197
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 6,
+          "source": "skeleton-combat-v3-source.png",
+          "sourceRect": [
+            627,
+            314,
+            313,
+            313
+          ],
+          "body": {
+            "left": 61,
+            "right": 247,
+            "top": 47,
+            "bottom": 282,
+            "artLeft": 61,
+            "artRight": 248,
+            "centerX": 154.5,
+            "headWidth": 183,
+            "bodyHeight": 236
+          },
+          "scale": 0.6359832635983264,
+          "offset": [
+            61.74058577405857,
+            92.65271966527197
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 7,
+          "source": "skeleton-combat-v3-source.png",
+          "sourceRect": [
+            940,
+            314,
+            314,
+            313
+          ],
+          "body": {
+            "left": 58,
+            "right": 246,
+            "top": 47,
+            "bottom": 282,
+            "artLeft": 57,
+            "artRight": 246,
+            "centerX": 152,
+            "headWidth": 185,
+            "bodyHeight": 236
+          },
+          "scale": 0.6359832635983264,
+          "offset": [
+            63.3305439330544,
+            92.65271966527197
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        }
+      ]
+    },
+    {
+      "name": "death",
+      "row": 7,
+      "count": 8,
+      "sequence": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fps": 8,
+      "loop": false,
+      "holdLast": true,
+      "frames": [
+        {
+          "frame": 0,
+          "source": "skeleton-combat-v3-source.png",
+          "sourceRect": [
+            0,
+            627,
+            313,
+            314
+          ],
+          "body": {
+            "left": 71,
+            "right": 255,
+            "top": 54,
+            "bottom": 286,
+            "artLeft": 68,
+            "artRight": 256,
+            "centerX": 163,
+            "headWidth": 182,
+            "bodyHeight": 233
+          },
+          "scale": 0.6523605150214592,
+          "offset": [
+            53.66523605150215,
+            85.42489270386267
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 1,
+          "source": "skeleton-combat-v3-source.png",
+          "sourceRect": [
+            313,
+            627,
+            314,
+            314
+          ],
+          "body": {
+            "left": 65,
+            "right": 249,
+            "top": 56,
+            "bottom": 286,
+            "artLeft": 64,
+            "artRight": 249,
+            "centerX": 157,
+            "headWidth": 181,
+            "bodyHeight": 231
+          },
+          "scale": 0.6523605150214592,
+          "offset": [
+            57.5793991416309,
+            85.42489270386267
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 2,
+          "source": "skeleton-combat-v3-source.png",
+          "sourceRect": [
+            627,
+            627,
+            308,
+            314
+          ],
+          "body": {
+            "left": 63,
+            "right": 248,
+            "top": 65,
+            "bottom": 286,
+            "artLeft": 62,
+            "artRight": 249,
+            "centerX": 154.5,
+            "headWidth": 183,
+            "bodyHeight": 222
+          },
+          "scale": 0.6523605150214592,
+          "offset": [
+            59.21030042918456,
+            85.42489270386267
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 3,
+          "source": "skeleton-combat-v3-source.png",
+          "sourceRect": [
+            935,
+            627,
+            319,
+            314
+          ],
+          "body": {
+            "left": 46,
+            "right": 264,
+            "top": 88,
+            "bottom": 290,
+            "artLeft": 45,
+            "artRight": 266,
+            "centerX": 172.5,
+            "headWidth": 176,
+            "bodyHeight": 203
+          },
+          "scale": 0.6523605150214592,
+          "offset": [
+            47.467811158798284,
+            82.81545064377684
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 4,
+          "source": "skeleton-combat-v3-source.png",
+          "sourceRect": [
+            0,
+            941,
+            316,
+            313
+          ],
+          "body": {
+            "left": 47,
+            "right": 281,
+            "top": 91,
+            "bottom": 281,
+            "artLeft": 47,
+            "artRight": 282,
+            "centerX": 189.5,
+            "headWidth": 174,
+            "bodyHeight": 191
+          },
+          "scale": 0.6523605150214592,
+          "offset": [
+            36.37768240343348,
+            88.68669527896998
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 5,
+          "source": "skeleton-combat-v3-source.png",
+          "sourceRect": [
+            316,
+            941,
+            310,
+            313
+          ],
+          "body": {
+            "left": 33,
+            "right": 275,
+            "top": 118,
+            "bottom": 278,
+            "artLeft": 32,
+            "artRight": 276,
+            "centerX": 189,
+            "headWidth": 156,
+            "bodyHeight": 161
+          },
+          "scale": 0.6523605150214592,
+          "offset": [
+            36.70386266094421,
+            90.64377682403435
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 6,
+          "source": "skeleton-combat-v3-source.png",
+          "sourceRect": [
+            626,
+            941,
+            309,
+            313
+          ],
+          "body": {
+            "left": 32,
+            "right": 275,
+            "top": 125,
+            "bottom": 278,
+            "artLeft": 32,
+            "artRight": 275,
+            "centerX": 187.5,
+            "headWidth": 158,
+            "bodyHeight": 154
+          },
+          "scale": 0.6523605150214592,
+          "offset": [
+            37.682403433476395,
+            90.64377682403435
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        },
+        {
+          "frame": 7,
+          "source": "skeleton-combat-v3-source.png",
+          "sourceRect": [
+            935,
+            941,
+            319,
+            313
+          ],
+          "body": {
+            "left": 32,
+            "right": 273,
+            "top": 130,
+            "bottom": 278,
+            "artLeft": 32,
+            "artRight": 273,
+            "centerX": 185,
+            "headWidth": 155,
+            "bodyHeight": 149
+          },
+          "scale": 0.6523605150214592,
+          "offset": [
+            39.31330472103005,
+            90.64377682403435
+          ],
+          "pivot": [
+            160,
+            272
+          ]
+        }
+      ]
+    }
+  ]
+}

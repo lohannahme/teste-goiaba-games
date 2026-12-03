@@ -1,0 +1,92 @@
+[
+  {
+    "pack": "pack-01",
+    "character": "skeleton",
+    "projectile": "Ivory bone",
+    "sprite": "sprites/skeleton-projectile.png",
+    "atlas": "atlases/pack-01-projectiles.png",
+    "column": "0",
+    "rowFromTop": "0"
+  },
+  {
+    "pack": "pack-01",
+    "character": "dragon",
+    "projectile": "Emerald fireball",
+    "sprite": "sprites/dragon-projectile.png",
+    "atlas": "atlases/pack-01-projectiles.png",
+    "column": "1",
+    "rowFromTop": "0"
+  },
+  {
+    "pack": "pack-01",
+    "character": "ghost",
+    "projectile": "Soul wisp",
+    "sprite": "sprites/ghost-projectile.png",
+    "atlas": "atlases/pack-01-projectiles.png",
+    "column": "2",
+    "rowFromTop": "0"
+  },
+  {
+    "pack": "pack-01",
+    "character": "dog",
+    "projectile": "Fetch bone",
+    "sprite": "sprites/dog-projectile.png",
+    "atlas": "atlases/pack-01-projectiles.png",
+    "column": "3",
+    "rowFromTop": "0"
+  },
+  {
+    "pack": "pack-01",
+    "character": "cat",
+    "projectile": "Yarn bolt",
+    "sprite": "sprites/cat-projectile.png",
+    "atlas": "atlases/pack-01-projectiles.png",
+    "column": "4",
+    "rowFromTop": "0"
+  },
+  {
+    "pack": "pack-01",
+    "character": "zombie",
+    "projectile": "Toxic glob",
+    "sprite": "sprites/zombie-projectile.png",
+    "atlas": "atlases/pack-01-projectiles.png",
+    "column": "0",
+    "rowFromTop": "1"
+  },
+  {
+    "pack": "pack-01",
+    "character": "elephant",
+    "projectile": "Water splash",
+    "sprite": "sprites/elephant-projectile.png",
+    "atlas": "atlases/pack-01-projectiles.png",
+    "column": "1",
+    "rowFromTop": "1"
+  },
+  {
+    "pack": "pack-01",
+    "character": "chicken",
+    "projectile": "Egg shot",
+    "sprite": "sprites/chicken-projectile.png",
+    "atlas": "atlases/pack-01-projectiles.png",
+    "column": "2",
+    "rowFromTop": "1"
+  },
+  {
+    "pack": "pack-01",
+    "character": "slime",
+    "projectile": "Slime shot",
+    "sprite": "sprites/slime-projectile.png",
+    "atlas": "atlases/pack-01-projectiles.png",
+    "column": "3",
+    "rowFromTop": "1"
+  },
+  {
+    "pack": "pack-01",
+    "character": "turtle",
+    "projectile": "Shell disc",
+    "sprite": "sprites/turtle-projectile.png",
+    "atlas": "atlases/pack-01-projectiles.png",
+    "column": "4",
+    "rowFromTop": "1"
+  }
+]
