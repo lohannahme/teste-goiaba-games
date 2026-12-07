@@ -9,7 +9,7 @@ public class PlayerMovement : MonoBehaviour
     private PlayerInputHandling _playerInputHandling;
 
     public static Action<Vector2> OnMovePlayer;
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
+
     void Awake()
     {
         GetComponents();
