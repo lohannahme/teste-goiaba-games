@@ -27,11 +27,11 @@ public class PlayerAnimation : MonoBehaviour
 
     public void SetDirection(Vector2 direction)
     {
-        if (direction.x < 0)
+        if (direction.x > 0)
         {
             _spriteRenderer.flipX = true;
         }
-        else if (direction.x > 0)
+        else if (direction.x < 0)
         {
             _spriteRenderer.flipX = false;
         }
@@ -44,7 +44,7 @@ public class PlayerAnimation : MonoBehaviour
         {
             _animator.SetBool("isWalking", false);
         }
-
+ 
         UpdateWalkingAnimationFrameRate(direction);
     }
 
