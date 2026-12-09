@@ -7,11 +7,15 @@ public class PlayerInputHandling : MonoBehaviour
     private PlayerInput _playerInput;
     private InputAction _moveAction;
     private InputAction _interactAction;
+    private InputAction _changeItemAction;
 
     private bool _isMoving;
 
     public event Action<Vector2> PlayerMove;
     public event Action PlayerInteract;
+
+    public static Action<float> ChangeItem;
+
     void Start()
     {
         GetComponents();
@@ -29,6 +33,7 @@ public class PlayerInputHandling : MonoBehaviour
         _playerInput = GetComponent<PlayerInput>();
         _moveAction = _playerInput.actions.FindAction("Move");
         _interactAction = _playerInput.actions.FindAction("Interact");
+        _changeItemAction = _playerInput.actions.FindAction("ChangeItem");
     }
 
     private void AddButtonListeners()
@@ -36,6 +41,7 @@ public class PlayerInputHandling : MonoBehaviour
         _moveAction.performed += OnMovePerformed;
         _moveAction.canceled += OnMoveCanceled;
         _interactAction.performed += OnInteractPerformed;
+        _changeItemAction.performed += OnChangeItemPerformed;
     }
 
     private void OnMovePerformed(InputAction.CallbackContext ctx)
@@ -53,6 +59,12 @@ public class PlayerInputHandling : MonoBehaviour
     {
         PlayerInteract?.Invoke();
     }
+
+    private void OnChangeItemPerformed(InputAction.CallbackContext ctx)
+    {
+        ChangeItem?.Invoke(_changeItemAction.ReadValue<float>());
+    }
+
 
     private void VerifyMovement()
     {

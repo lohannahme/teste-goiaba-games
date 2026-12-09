@@ -6,6 +6,7 @@ Shader "Custom/URP/S_Spritev3"
         [PerRendererData] _MainTex("Sprite Texture", 2D) = "white" {}
 
         _Color("Tint", Color) = (1,1,1,1)
+        _LightingIntensity("Lighting Intensity", Range(0, 10)) = 1
 
         [HideInInspector] _RendererColor("RendererColor", Color) = (1,1,1,1)
         [HideInInspector] _Flip("Flip", Vector) = (1,1,1,1)
@@ -53,6 +54,7 @@ Shader "Custom/URP/S_Spritev3"
             CBUFFER_START(UnityPerMaterial)
                 float4 _MainTex_ST;
                 half4 _Color;
+                half _LightingIntensity;
                 half4 _RendererColor;
                 float4 _Flip;
                 half _Cutoff;
@@ -128,9 +130,14 @@ Shader "Custom/URP/S_Spritev3"
 
                 half shadow = mainLight.shadowAttenuation;
 
-                half3 lighting = ambient +
-                    mainLight.color * NdotL * shadow *
+
+                half3 directLighting =
+                    mainLight.color *
+                    NdotL *
+                    shadow *
                     mainLight.distanceAttenuation;
+
+                half3 lighting = ambient + directLighting * 1.3;
 
                 #ifdef _ADDITIONAL_LIGHTS
                 uint lightCount = GetAdditionalLightsCount();
@@ -151,7 +158,7 @@ Shader "Custom/URP/S_Spritev3"
                 #endif
 
                 half alpha = col.a;
-                half3 finalColor = col.rgb * lighting * alpha;
+                half3 finalColor = col.rgb * lighting * alpha * _LightingIntensity;
 
                 return half4(finalColor, alpha);
             }
