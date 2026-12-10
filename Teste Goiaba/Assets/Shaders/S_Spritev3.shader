@@ -8,6 +8,11 @@ Shader "Custom/URP/S_Spritev3"
         _Color("Tint", Color) = (1,1,1,1)
         _LightingIntensity("Lighting Intensity", Range(0, 10)) = 1
 
+        [Header(Outline)]
+        _OutlineColor("Outline Color", Color) = (0,0,0,1)
+        _OutlineThickness("Outline Thickness", Range(0, 10)) = 1
+        _OutlineAlpha("Outline Alpha", Range(0, 1)) = 1
+
         [HideInInspector] _RendererColor("RendererColor", Color) = (1,1,1,1)
         [HideInInspector] _Flip("Flip", Vector) = (1,1,1,1)
 
@@ -28,6 +33,149 @@ Shader "Custom/URP/S_Spritev3"
         Cull Off
         ZWrite Off
         Blend One OneMinusSrcAlpha
+
+        // =====================================================
+        // OUTLINE PASS
+        // =====================================================
+
+        Pass
+        {
+            Name "Outline"
+            Tags { "LightMode" = "SRPDefaultUnlit" }
+
+            HLSLPROGRAM
+
+            #pragma vertex OutlineVert
+            #pragma fragment OutlineFrag
+
+            #include "Packages/com.unity.render-pipelines.universal/ShaderLibrary/Core.hlsl"
+
+            TEXTURE2D(_MainTex);
+            SAMPLER(sampler_MainTex);
+
+            CBUFFER_START(UnityPerMaterial)
+                float4 _MainTex_ST;
+                float4 _MainTex_TexelSize;
+
+                half4 _Color;
+                half4 _RendererColor;
+                half4 _OutlineColor;
+
+                float4 _Flip;
+
+                half _OutlineThickness;
+                half _OutlineAlpha;
+                half _Cutoff;
+            CBUFFER_END
+
+            struct Attributes
+            {
+                float4 positionOS : POSITION;
+                float2 uv : TEXCOORD0;
+                half4 color : COLOR;
+            };
+
+            struct Varyings
+            {
+                float4 positionCS : SV_POSITION;
+                float2 uv : TEXCOORD0;
+                half4 color : COLOR;
+            };
+
+            Varyings OutlineVert(Attributes IN)
+            {
+                Varyings OUT;
+
+                IN.positionOS.xy *= _Flip.xy;
+
+                // Expande a geometria do sprite no espaço local.
+                float2 expandedPosition = IN.positionOS.xy;
+
+                expandedPosition +=
+                    sign(IN.positionOS.xy) *
+                    _OutlineThickness * 0.001;
+
+                IN.positionOS.xy = expandedPosition;
+
+                VertexPositionInputs positionInputs =
+                    GetVertexPositionInputs(IN.positionOS.xyz);
+
+                OUT.positionCS = positionInputs.positionCS;
+                OUT.uv = TRANSFORM_TEX(IN.uv, _MainTex);
+                OUT.color = IN.color * _Color * _RendererColor;
+
+                return OUT;
+            }
+
+            half4 OutlineFrag(Varyings IN) : SV_Target
+            {
+                float2 texelSize =
+                    _MainTex_TexelSize.xy * max(_OutlineThickness, 0.001);
+
+                half centerAlpha = SAMPLE_TEXTURE2D(
+                    _MainTex,
+                    sampler_MainTex,
+                    IN.uv
+                ).a * IN.color.a;
+
+                // Amostra os pixels vizinhos.
+                half neighborAlpha = 0;
+
+                neighborAlpha = max(neighborAlpha,
+                    SAMPLE_TEXTURE2D(_MainTex, sampler_MainTex,
+                    IN.uv + float2(texelSize.x, 0)).a);
+
+                neighborAlpha = max(neighborAlpha,
+                    SAMPLE_TEXTURE2D(_MainTex, sampler_MainTex,
+                    IN.uv - float2(texelSize.x, 0)).a);
+
+                neighborAlpha = max(neighborAlpha,
+                    SAMPLE_TEXTURE2D(_MainTex, sampler_MainTex,
+                    IN.uv + float2(0, texelSize.y)).a);
+
+                neighborAlpha = max(neighborAlpha,
+                    SAMPLE_TEXTURE2D(_MainTex, sampler_MainTex,
+                    IN.uv - float2(0, texelSize.y)).a);
+
+                neighborAlpha = max(neighborAlpha,
+                    SAMPLE_TEXTURE2D(_MainTex, sampler_MainTex,
+                    IN.uv + texelSize).a);
+
+                neighborAlpha = max(neighborAlpha,
+                    SAMPLE_TEXTURE2D(_MainTex, sampler_MainTex,
+                    IN.uv - texelSize).a);
+
+                neighborAlpha = max(neighborAlpha,
+                    SAMPLE_TEXTURE2D(_MainTex, sampler_MainTex,
+                    IN.uv + float2(texelSize.x, -texelSize.y)).a);
+
+                neighborAlpha = max(neighborAlpha,
+                    SAMPLE_TEXTURE2D(_MainTex, sampler_MainTex,
+                    IN.uv + float2(-texelSize.x, texelSize.y)).a);
+
+                // Não desenha outline sobre o próprio sprite.
+                half outlineMask =
+                    (centerAlpha < _Cutoff) &&
+                    (neighborAlpha >= _Cutoff);
+
+                half alpha = outlineMask *
+                    _OutlineColor.a *
+                    _OutlineAlpha;
+
+                clip(alpha - 0.001);
+
+                return half4(
+                    _OutlineColor.rgb * alpha,
+                    alpha
+                );
+            }
+
+            ENDHLSL
+        }
+
+        // =====================================================
+        // FORWARD LIT PASS
+        // =====================================================
 
         Pass
         {
@@ -53,10 +201,18 @@ Shader "Custom/URP/S_Spritev3"
 
             CBUFFER_START(UnityPerMaterial)
                 float4 _MainTex_ST;
+                float4 _MainTex_TexelSize;
+
                 half4 _Color;
                 half _LightingIntensity;
                 half4 _RendererColor;
+
                 float4 _Flip;
+
+                half4 _OutlineColor;
+                half _OutlineThickness;
+                half _OutlineAlpha;
+
                 half _Cutoff;
             CBUFFER_END
 
@@ -104,7 +260,7 @@ Shader "Custom/URP/S_Spritev3"
                 return OUT;
             }
 
-            half4 frag(Varyings IN, FRONT_FACE_TYPE face : FRONT_FACE_SEMANTIC) : SV_Target
+            half4 frag(Varyings IN) : SV_Target
             {
                 half4 tex = SAMPLE_TEXTURE2D(
                     _MainTex,
@@ -116,8 +272,6 @@ Shader "Custom/URP/S_Spritev3"
 
                 clip(col.a - _Cutoff);
 
-                //half faceSign = IS_FRONT_VFACE(face, 1.0, -1.0);
-                //half3 normalWS = normalize(IN.normalWS) * faceSign;
                 half3 normalWS = normalize(IN.normalWS);
 
                 half3 ambient = SampleSH(normalWS);
@@ -130,7 +284,6 @@ Shader "Custom/URP/S_Spritev3"
 
                 half shadow = mainLight.shadowAttenuation;
 
-
                 half3 directLighting =
                     mainLight.color *
                     NdotL *
@@ -140,6 +293,7 @@ Shader "Custom/URP/S_Spritev3"
                 half3 lighting = ambient + directLighting * 1.3;
 
                 #ifdef _ADDITIONAL_LIGHTS
+
                 uint lightCount = GetAdditionalLightsCount();
 
                 for (uint i = 0u; i < lightCount; i++)
@@ -155,10 +309,16 @@ Shader "Custom/URP/S_Spritev3"
                         light.distanceAttenuation *
                         light.shadowAttenuation;
                 }
+
                 #endif
 
                 half alpha = col.a;
-                half3 finalColor = col.rgb * lighting * alpha * _LightingIntensity;
+
+                half3 finalColor =
+                    col.rgb *
+                    lighting *
+                    alpha *
+                    _LightingIntensity;
 
                 return half4(finalColor, alpha);
             }
@@ -166,6 +326,9 @@ Shader "Custom/URP/S_Spritev3"
             ENDHLSL
         }
 
+        // =====================================================
+        // SHADOW CASTER PASS
+        // =====================================================
 
         Pass
         {

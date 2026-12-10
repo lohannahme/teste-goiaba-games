@@ -1,9 +1,12 @@
 using UnityEngine;
 using DG.Tweening;
+using TMPro;
+
 public class InteractUI : MonoBehaviour
 {
     [SerializeField] private RectTransform _interactRectTransform;
     [SerializeField] private CanvasGroup _canvasGroup;
+    [SerializeField] private TMP_Text _interactText;
 
     [SerializeField] private float _yUpPosition;
     [SerializeField] private float _timeToShow;
@@ -15,15 +18,17 @@ public class InteractUI : MonoBehaviour
         GetYInitialPosition();
     }
 
-    public void ShowInteractUI()
+    public void ShowInteractUI(string textToShow)
     {
-        _interactRectTransform.DOMoveY(_yUpPosition, _timeToShow).SetEase(Ease.OutSine);
+        _interactText.text = textToShow;
+        _interactRectTransform.DOAnchorPosY(_yUpPosition, _timeToShow).SetEase(Ease.OutSine);
         _canvasGroup.DOFade(1,_timeToShow);
+
     }
 
     public void HideInteractUI()
     {
-        _interactRectTransform.DOMoveY(_initialYPosition, _timeToShow).SetEase(Ease.OutSine);
+        _interactRectTransform.DOAnchorPosY(_initialYPosition, _timeToShow).SetEase(Ease.OutSine);
         _canvasGroup.DOFade(0, _timeToShow);
     }
 

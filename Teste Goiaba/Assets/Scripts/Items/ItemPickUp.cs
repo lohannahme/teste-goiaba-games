@@ -1,37 +1,44 @@
 using System;
 using UnityEngine;
 
-public class ItemPickUp : MonoBehaviour
+public class ItemPickUp : Interactable
 {
-    [SerializeField] private ItemData itemData;
-    public ItemData ItemData { get => itemData; set => itemData = value; }
+    [SerializeField] private ItemData _itemData;
+
+    private PlayerInventory _currentPlayerInventory;
+    protected override string interactionText => "Coletar";
 
     public event Action<bool> PlayerEnterCollectRange;
 
-
     public void Collect()
     {
+        _currentPlayerInventory.CollectItem(_itemData);
         UIManager.Instance.interactUI.HideInteractUI();
         Destroy(gameObject);
     }
 
-    private void OnTriggerEnter(Collider other)
+    public override void Interact()
     {
+        Collect();
+    }
+
+    protected override void OnTriggerEnter(Collider other)
+    {
+        base.OnTriggerEnter(other);
         if (other.TryGetComponent<PlayerInventory>(out PlayerInventory inventoryHold))
         {
             PlayerEnterCollectRange?.Invoke(true);
-            inventoryHold.CurrentItemInRange = this;
-            UIManager.Instance.interactUI.ShowInteractUI();
+            _currentPlayerInventory = inventoryHold;
         }
     }
 
-    private void OnTriggerExit(Collider other)
+    protected override void OnTriggerExit(Collider other)
     {
+        base.OnTriggerExit(other);
         if (other.TryGetComponent<PlayerInventory>(out PlayerInventory inventoryHold))
         {
             PlayerEnterCollectRange?.Invoke(false);
-            inventoryHold.CurrentItemInRange = null;
-            UIManager.Instance.interactUI.HideInteractUI();
+            _currentPlayerInventory = null;
         }
     }
 }

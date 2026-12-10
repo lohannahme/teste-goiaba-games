@@ -11,9 +11,8 @@ public class InventorySlotUI : MonoBehaviour
     private ItemData _currentItem = null;
 
     private float _initialYPosition;
-    private float _yUpPosition = 55;
+    private float _yUpPosition = 10;
     private float _timeToSelect = .5f;
-    private float _offset = 35.8f;
 
     public ItemData CurrentItem { get => _currentItem; set => _currentItem = value; }
 
@@ -42,17 +41,17 @@ public class InventorySlotUI : MonoBehaviour
 
     public void SelectInventorySlot()
     {
-        _slotRectTransform.DOMoveY(_yUpPosition, _timeToSelect).SetEase(Ease.OutSine);
+        _slotRectTransform.DOAnchorPosY(_yUpPosition, _timeToSelect).SetEase(Ease.OutSine);
     }
 
     public void UnselectInventorySlot()
     {
-        _slotRectTransform.DOMoveY(_initialYPosition, _timeToSelect).SetEase(Ease.OutSine);
+        _slotRectTransform.DOAnchorPosY(_initialYPosition, _timeToSelect).SetEase(Ease.OutSine);
     }
 
     private void GetComponents()
     {
         _slotRectTransform = GetComponent<RectTransform>();
-        _initialYPosition = _slotRectTransform.position.y + _offset;
+        _initialYPosition = _slotRectTransform.position.y;
     }
 }
