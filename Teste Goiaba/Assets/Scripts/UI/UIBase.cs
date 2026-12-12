@@ -1,6 +1,6 @@
 using UnityEngine;
 
-public class DialogueManager : MonoBehaviour
+public abstract class UIBase : MonoBehaviour
 {
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()

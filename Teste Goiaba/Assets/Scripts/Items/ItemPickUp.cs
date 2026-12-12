@@ -6,7 +6,7 @@ public class ItemPickUp : Interactable
     [SerializeField] private ItemData _itemData;
 
     private PlayerInventory _currentPlayerInventory;
-    protected override string interactionText => "Coletar";
+    protected override string interactionText => "Collect";
 
     public event Action<bool> PlayerEnterCollectRange;
 

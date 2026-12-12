@@ -11,7 +11,7 @@ public class InventorySlotUI : MonoBehaviour
     private ItemData _currentItem = null;
 
     private float _initialYPosition;
-    private float _yUpPosition = 10;
+    private float _yUpPosition = -8;
     private float _timeToSelect = .5f;
 
     public ItemData CurrentItem { get => _currentItem; set => _currentItem = value; }
@@ -52,6 +52,6 @@ public class InventorySlotUI : MonoBehaviour
     private void GetComponents()
     {
         _slotRectTransform = GetComponent<RectTransform>();
-        _initialYPosition = _slotRectTransform.position.y;
+        _initialYPosition = _slotRectTransform.localPosition.y;
     }
 }

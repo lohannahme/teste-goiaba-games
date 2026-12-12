@@ -1,15 +1,25 @@
+using NUnit.Framework.Interfaces;
 using System;
 using UnityEngine;
 
 public class NPCInteraction : Interactable
 {
-    protected override string interactionText =>  "Interagir";
+    [Header("Dialogue")]
+    [SerializeField] private DialogueManager _dialogueManager;
+    [SerializeField] private DialogueData _dialogueData;
+
+    //[Header("Quest")]
+    //[SerializeField] private QuestData questData;
+
+    protected override string interactionText =>  "Interact";
 
     public event Action<bool> PlayerEnterInteractionRadius;
 
     public override void Interact()
     {
-        Debug.Log("npc");
+        _dialogueManager.StartDialogue(_dialogueData);
+        PlayerEnterInteractionRadius?.Invoke(false);
+        UIManager.Instance.interactUI.HideInteractUI();
     }
 
     protected override void OnTriggerEnter(Collider other)
