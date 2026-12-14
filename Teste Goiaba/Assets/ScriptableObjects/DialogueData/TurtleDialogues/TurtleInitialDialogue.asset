@@ -10,7 +10,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 00d8ea8483f8f7d4c9a994e50d8ce9fe, type: 3}
-  m_Name: TurtleDialogue
+  m_Name: TurtleInitialDialogue
   m_EditorClassIdentifier: Assembly-CSharp::DialogueData
   NPCName: Turtle
   DialogueLines:

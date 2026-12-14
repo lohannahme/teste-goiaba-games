@@ -64,6 +64,57 @@ public class PlayerInventoryUI : MonoBehaviour
         }
     }
 
+    private void RemoveItem(ItemData item)
+    {
+        for (int i = 0; i < _slots.Count; i++)
+        {
+            if (_slots[i].CurrentItem == item)
+            {
+                _slots[i].Setup(null);
+
+                UpdateSlots();
+                return;
+            }
+        }
+    }
+    private void UpdateSlots()
+    {
+        List<ItemData> items = new();
+
+        foreach (InventorySlotUI slot in _slots)
+        {
+            if (!slot.IsEmpty())
+            {
+                items.Add(slot.CurrentItem);
+            }
+        }
+
+        for (int i = 0; i < _slots.Count; i++)
+        {
+            if (i < items.Count)
+            {
+                _slots[i].Setup(items[i]);
+            }
+            else
+            {
+                _slots[i].Setup(null);
+            }
+        }
+
+        _currentSelectedItemIndex = Mathf.Clamp(
+            _currentSelectedItemIndex,
+            0,
+            _slotSize - 1
+        );
+
+        _currentSelectedSlot = _slots[_currentSelectedItemIndex];
+
+        _currentSelectedSlot.SelectInventorySlot();
+
+        UpdateSelectedItem?.Invoke(_currentSelectedSlot.CurrentItem);
+    }
+
+
     private void ChangeItem(float index)
     {
         _currentSelectedItemIndex += (int)index;
@@ -87,12 +138,14 @@ public class PlayerInventoryUI : MonoBehaviour
     private void SubscribeEvents()
     {
         PlayerInventory.OnItemAdded += AddItemToUI;
+        PlayerInventory.OnItemRemoved += RemoveItem;
         PlayerInputHandling.ChangeItem += ChangeItem;
     }
 
     private void UnsubscribeEvents()
     {
         PlayerInventory.OnItemAdded -= AddItemToUI;
+        PlayerInventory.OnItemRemoved -= RemoveItem;
         PlayerInputHandling.ChangeItem -= ChangeItem;
     }
 }

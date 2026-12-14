@@ -7,12 +7,12 @@ public class PlayerInventory : MonoBehaviour
     [SerializeField] private SpriteRenderer _currentItemHolding;
 
     private List<ItemData> _items = new();
-    //private ItemPickUp _currentItemInRange;
-
-    //public ItemPickUp CurrentItemInRange { get => _currentItemInRange; set => _currentItemInRange = value; }
+    private ItemData _currentSelectedItem;
 
     public static Action<ItemData> OnItemAdded;
+    public static Action<ItemData> OnItemRemoved;
 
+    public ItemData CurrentSelectedItem { get => _currentSelectedItem; set => _currentSelectedItem = value; }
 
     private void OnEnable()
     {
@@ -32,6 +32,7 @@ public class PlayerInventory : MonoBehaviour
     public void RemoveItem(ItemData item)
     {
         _items.Remove(item);
+        OnItemRemoved?.Invoke(item);
     }
 
     private void SubscribeEvents()
@@ -49,10 +50,12 @@ public class PlayerInventory : MonoBehaviour
         if (item == null)
         {
             _currentItemHolding.sprite = null;
+            CurrentSelectedItem = null;
         }
         else
         {
             _currentItemHolding.sprite = item.icon;
+            CurrentSelectedItem = item;
         }
     }
 }

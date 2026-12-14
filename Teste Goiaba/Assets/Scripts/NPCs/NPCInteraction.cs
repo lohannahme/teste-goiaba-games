@@ -4,12 +4,18 @@ using UnityEngine;
 
 public class NPCInteraction : Interactable
 {
-    [Header("Dialogue")]
+    [Header("Managers")]
     [SerializeField] private DialogueManager _dialogueManager;
-    [SerializeField] private DialogueData _dialogueData;
+    [SerializeField] private QuestManager _questManager;
 
-    //[Header("Quest")]
-    //[SerializeField] private QuestData questData;
+    [Header("Quest")]
+    [SerializeField] private QuestData _questData;
+
+    [Header("Dialogues")]
+    [SerializeField] private DialogueData _initialDialogue;
+    [SerializeField] private DialogueData _inProgressDialogue;
+    [SerializeField] private DialogueData _completedDialogue;
+
 
     protected override string interactionText =>  "Interact";
 
@@ -17,9 +23,32 @@ public class NPCInteraction : Interactable
 
     public override void Interact()
     {
-        _dialogueManager.StartDialogue(_dialogueData);
         PlayerEnterInteractionRadius?.Invoke(false);
         UIManager.Instance.interactUI.HideInteractUI();
+        switch (_questManager.CurrentStatus)
+        {
+            case QuestStatus.NotStarted:
+                _dialogueManager.StartDialogue(_initialDialogue);
+                _questManager.StartQuest(_questData);
+                break;
+
+            case QuestStatus.InProgress:
+
+                if (_questManager.TryCompleteQuest())
+                {
+                    _dialogueManager.StartDialogue(_completedDialogue);
+                }
+                else
+                {
+                    _dialogueManager.StartDialogue(_inProgressDialogue);
+                }
+
+                break;
+
+            case QuestStatus.Completed:
+                _dialogueManager.StartDialogue(_completedDialogue);
+                break;
+        }
     }
 
     protected override void OnTriggerEnter(Collider other)

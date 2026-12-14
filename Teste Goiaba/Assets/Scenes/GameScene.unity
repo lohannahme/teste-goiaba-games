@@ -631,6 +631,51 @@ Transform:
   m_Children: []
   m_Father: {fileID: 700449847}
   m_LocalEulerAnglesHint: {x: 30, y: 0, z: 0}
+--- !u!1 &267973235
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 267973236}
+  - component: {fileID: 267973237}
+  m_Layer: 0
+  m_Name: QuestManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &267973236
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 267973235}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1529126433}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &267973237
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 267973235}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d877334300b7d284780b65e25936f1b4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::QuestManager
+  _playerInventory: {fileID: 76039309}
 --- !u!1 &330585543
 GameObject:
   m_ObjectHideFlags: 0
@@ -1502,7 +1547,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NPCInteraction
   _dialogueManager: {fileID: 973725265}
-  _dialogueData: {fileID: 11400000, guid: 211ee477edb795a4aa9a0744877bc00c, type: 2}
+  _questManager: {fileID: 267973237}
+  _questData: {fileID: 11400000, guid: 30674678c83eb484396c8119a34da3db, type: 2}
+  _initialDialogue: {fileID: 11400000, guid: 211ee477edb795a4aa9a0744877bc00c, type: 2}
+  _inProgressDialogue: {fileID: 0}
+  _completedDialogue: {fileID: 0}
 --- !u!114 &606871847
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2544,6 +2593,7 @@ Transform:
   - {fileID: 732506753}
   - {fileID: 369918113}
   - {fileID: 973725264}
+  - {fileID: 267973236}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1538606587
@@ -12323,7 +12373,7 @@ Transform:
   m_GameObject: {fileID: 1732260194}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: 0, y: -0.69, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 1
   m_Children: []
@@ -12336,7 +12386,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1732260194}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: d813e5b38a1949c4d9704af5c9d55aa1, type: 3}
   m_Name: 
@@ -12412,7 +12462,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: 323bf95a65be69046b3f73bb67bce760, type: 3}
+  m_Sprite: {fileID: 1006950149, guid: f712d41bb3da2bd4b8b027d92670b457, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 1
   m_FlipY: 0
