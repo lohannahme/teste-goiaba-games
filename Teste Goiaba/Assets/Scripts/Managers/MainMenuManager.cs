@@ -2,6 +2,7 @@ using UnityEngine;
 using UnityEngine.UI;
 using UnityEngine.SceneManagement;
 using UnityEngine.EventSystems;
+using System.Collections;
 
 public class MainMenuManager : MonoBehaviour
 {
@@ -28,6 +29,14 @@ public class MainMenuManager : MonoBehaviour
 
     private void StartGame()
     {
+        float timeToWait = TransitionUI.Instance.FadeInTransition();
+
+        StartCoroutine(WaitToLoadScene(timeToWait));
+    }
+
+    private IEnumerator WaitToLoadScene(float Time)
+    {
+        yield return new WaitForSeconds(Time);
         SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex + 1);
     }
 
