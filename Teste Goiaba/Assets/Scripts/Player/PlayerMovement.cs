@@ -8,6 +8,8 @@ public class PlayerMovement : MonoBehaviour
     private CharacterController _characterController;
     private PlayerInputHandling _playerInputHandling;
 
+    private bool _canMove = true;
+
     public static Action<Vector2> OnMovePlayer;
 
     void Awake()
@@ -43,8 +45,11 @@ public class PlayerMovement : MonoBehaviour
 
     private void MovePlayer(Vector2 direction)
     {
-        Vector3 move = new Vector3(direction.x, 0, direction.y);
-        _characterController.Move(move * Time.deltaTime * _speed);
-        OnMovePlayer?.Invoke(new Vector2(direction.x, direction.y));
+        if (_canMove)
+        {
+            Vector3 move = new Vector3(direction.x, 0, direction.y);
+            _characterController.Move(move * Time.deltaTime * _speed);
+            OnMovePlayer?.Invoke(new Vector2(direction.x, direction.y));
+        }
     }
 }

@@ -101,11 +101,7 @@ public class PlayerInventoryUI : MonoBehaviour
             }
         }
 
-        _currentSelectedItemIndex = Mathf.Clamp(
-            _currentSelectedItemIndex,
-            0,
-            _slotSize - 1
-        );
+        _currentSelectedItemIndex = Mathf.Clamp(_currentSelectedItemIndex,0,_slotSize - 1);
 
         _currentSelectedSlot = _slots[_currentSelectedItemIndex];
 
